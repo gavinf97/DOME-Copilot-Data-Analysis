@@ -102,6 +102,8 @@ def main():
         return
 
     print(f"pypdf caps raised: {len(g.raise_pypdf_caps())}", flush=True)
+    import nltk.redos  # NLTK stops a regex after 5 s; under parallel load sentence splitting of a long paper can pass that
+    nltk.redos.DEFAULT_TIMEOUT = 120.0
     inference = g.load_inference()
     patch_gate(inference)
     from llama_index.core.utils import globals_helper
