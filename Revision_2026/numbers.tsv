@@ -786,3 +786,19 @@ format_urls_existing	1.7619	rerun/analyse_runs.py	results/rerun/run1_vs_existing
 format_urls_runs_mean	1.8524	rerun/analyse_runs.py	results/rerun/run1_vs_existing.csv
 qc_json_file_equals_returned_texts	290 of 290	rerun/analyse_runs.py	raw/rerun (not committed)
 qc_fields_changed_by_registry_mapping	publication/tags	rerun/analyse_runs.py	raw/rerun (not committed)
+rj.runs	10	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.cb_min	7	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.cb_max	13	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.cb_median	10.5	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.suff_min	7	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.suff_max	13	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.fields_same_all	9	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.fields_same_8	13	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.dsflash.cb_min_pct	29	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.dsflash.cb_max_pct	48	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.luna.cb_min_pct	48	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.luna.cb_max_pct	76	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.glmflash.cb_min_pct	38	judges/rerun_scores.py	results/judges/rerun_scores.md
+rj.glmflash.cb_max_pct	52	judges/rerun_scores.py	results/judges/rerun_scores.md
+go.control_edit	0.34	rerun/gate_off_compare.py	gate_off/controls/controls.md
+go.control_rougel	0.69	rerun/gate_off_compare.py	gate_off/controls/controls.md

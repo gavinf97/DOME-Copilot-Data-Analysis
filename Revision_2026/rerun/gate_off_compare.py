@@ -46,6 +46,10 @@ def main(pmcids):
         "0.319 and 0.717 between runs, 0.372 and 0.672 for run 1 against the earlier final-system output.",
     ]
     (CTRL / "controls.md").write_text("\n".join(out) + "\n")
+    with (CTRL.parent / "numbers_gate_off.tsv").open("w") as f:
+        f.write("key\tvalue\tnote\tscript\tresult_file\n")
+        f.write(f"go.control_edit\t{sum(all_lev) / len(all_lev):.2f}\tmean edit distance, gate-off drafts of the control papers against their March outputs\tRevision_2026/rerun/gate_off_compare.py\tgate_off/controls/controls.md\n")
+        f.write(f"go.control_rougel\t{sum(all_rl) / len(all_rl):.2f}\tmean ROUGE-L F1, same pairs\tRevision_2026/rerun/gate_off_compare.py\tgate_off/controls/controls.md\n")
     print("\n".join(out))
 
 

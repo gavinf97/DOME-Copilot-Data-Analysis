@@ -240,7 +240,7 @@ def rounded_bar(ax, x0, y0, x1, y1, color, end: str = "right", radius: float = 0
 # Wording and size checks, then saving
 # ----------------------------------------------------------------------------------------------------------------
 _BANNED = [
-    (re.compile(r"\bv\d\b", re.I), "version label such as v0, v1 or v2"),
+    (re.compile(r"\bv\d\b"), "version label such as v0, v1 or v2 (lower case; model names such as V4 are allowed)"),
     (re.compile(r"version", re.I), "the word version"),
     (re.compile("[\u2012\u2013\u2014\u2015\u2212]"), "dash or minus sign (use a hyphen, or the word to for a range)"),
 ]

@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="179.832pt" viewBox="0 0 453.543307 179.832" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>DOME Copilot figure script</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 179.832 
+L 453.543307 179.832 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 3.6 28.8 
+L 103.305827 28.8 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #1757ac; stroke-width: 2"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 119.145827 28.8 
+L 218.851654 28.8 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #1757ac; stroke-width: 2"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 234.691654 28.8 
+L 334.39748 28.8 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #1757ac; stroke-width: 2"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 350.23748 28.8 
+L 449.943307 28.8 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #1757ac; stroke-width: 2"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 6.12 54.24 
+L 100.785827 54.24 
+Q 103.305827 54.24 103.305827 51.72 
+L 103.305827 41.4 
+Q 103.305827 38.88 100.785827 38.88 
+L 6.12 38.88 
+Q 3.6 38.88 3.6 41.4 
+L 3.6 51.72 
+Q 3.6 54.24 6.12 54.24 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 6.12 101.3808 
+L 100.785827 101.3808 
+Q 103.305827 101.3808 103.305827 98.8608 
+L 103.305827 63.96 
+Q 103.305827 61.44 100.785827 61.44 
+L 6.12 61.44 
+Q 3.6 61.44 3.6 63.96 
+L 3.6 98.8608 
+Q 3.6 101.3808 6.12 101.3808 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 121.665827 94.1616 
+L 216.331654 94.1616 
+Q 218.851654 94.1616 218.851654 91.6416 
+L 218.851654 41.4 
+Q 218.851654 38.88 216.331654 38.88 
+L 121.665827 38.88 
+Q 119.145827 38.88 119.145827 41.4 
+L 119.145827 91.6416 
+Q 119.145827 94.1616 121.665827 94.1616 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #1757ac; stroke: #0e3d7e; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 237.211654 78.8208 
+L 331.87748 78.8208 
+Q 334.39748 78.8208 334.39748 76.3008 
+L 334.39748 41.4 
+Q 334.39748 38.88 331.87748 38.88 
+L 237.211654 38.88 
+Q 234.691654 38.88 234.691654 41.4 
+L 234.691654 76.3008 
+Q 234.691654 78.8208 237.211654 78.8208 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 237.211654 125.9616 
+L 331.87748 125.9616 
+Q 334.39748 125.9616 334.39748 123.4416 
+L 334.39748 88.5408 
+Q 334.39748 86.0208 331.87748 86.0208 
+L 237.211654 86.0208 
+Q 234.691654 86.0208 234.691654 88.5408 
+L 234.691654 123.4416 
+Q 234.691654 125.9616 237.211654 125.9616 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 352.75748 71.1504 
+L 447.423307 71.1504 
+Q 449.943307 71.1504 449.943307 68.6304 
+L 449.943307 41.4 
+Q 449.943307 38.88 447.423307 38.88 
+L 352.75748 38.88 
+Q 350.23748 38.88 350.23748 41.4 
+L 350.23748 68.6304 
+Q 350.23748 71.1504 352.75748 71.1504 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 352.75748 110.6208 
+L 447.423307 110.6208 
+Q 449.943307 110.6208 449.943307 108.1008 
+L 449.943307 80.8704 
+Q 449.943307 78.3504 447.423307 78.3504 
+L 352.75748 78.3504 
+Q 350.23748 78.3504 350.23748 80.8704 
+L 350.23748 108.1008 
+Q 350.23748 110.6208 352.75748 110.6208 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 121.665827 175.512 
+L 331.87748 175.512 
+Q 334.39748 175.512 334.39748 172.992 
+L 334.39748 145.7616 
+Q 334.39748 143.2416 331.87748 143.2416 
+L 121.665827 143.2416 
+Q 119.145827 143.2416 119.145827 145.7616 
+L 119.145827 172.992 
+Q 119.145827 175.512 121.665827 175.512 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #ffffff; stroke-dasharray: 3.2,2; stroke-dashoffset: 0; stroke: #1757ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="3.6" y="22.82" transform="rotate(-0 3.6 22.82)">Author</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="119.145827" y="22.82" transform="rotate(-0 119.145827 22.82)">DOME Copilot service</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="234.691654" y="22.785" transform="rotate(-0 234.691654 22.785)">Official DOME Registry</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="350.23748" y="22.82" transform="rotate(-0 350.23748 22.82)">Where people read</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 104.745827 82.4208 
+Q 111.225827 82.4208 116.699596 82.4208 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 113.899596 81.0208 
+L 116.699596 82.4208 
+L 113.899596 83.8208 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #404040; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 220.291654 82.4208 
+Q 226.771654 82.4208 232.245423 82.4208 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 229.445423 81.0208 
+L 232.245423 82.4208 
+L 229.445423 83.8208 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #404040; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 335.83748 82.4208 
+Q 342.31748 82.4208 347.79125 82.4208 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 344.99125 81.0208 
+L 347.79125 82.4208 
+L 344.99125 83.8208 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #404040; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 53.452913 54.96 
+Q 53.452913 57.84 53.452913 59.713769 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 54.852913 56.913769 
+L 53.452913 59.713769 
+L 52.052913 56.913769 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #404040; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 284.544567 79.5408 
+Q 284.544567 82.4208 284.544567 84.294569 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 285.944567 81.494569 
+L 284.544567 84.294569 
+L 283.144567 81.494569 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #404040; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 400.090394 71.8704 
+Q 400.090394 74.7504 400.090394 76.624169 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 401.490394 73.824169 
+L 400.090394 76.624169 
+L 398.690394 73.824169 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #404040; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 168.99874 142.5216 
+Q 168.99874 118.7016 168.99874 95.887831 
+" clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 167.59874 98.687831 
+L 168.99874 95.887831 
+L 170.39874 98.687831 
+z
+" clip-path="url(#p69f5d3ec4a)" style="fill: #404040; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="7.92" y="48.272812" transform="rotate(-0 7.92 48.272812)">Signs in with ORCID</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="7.92" y="70.832812" transform="rotate(-0 7.92 70.832812)">Uploads</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(7.92 80.072813)">The manuscript PDF,</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(7.92 87.511231)">up to ten supplementary</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(7.92 94.94965)">PDFs and the DOI</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #ffffff" x="123.465827" y="48.272812" transform="rotate(-0 123.465827 48.272812)">Drafts the 21 DOME fields</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 57.512813)">Mistral Small 3.1 24B and</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 64.951231)">Qwen3-Embedding-4B on</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 72.38965)">the AI4EOSC platform at</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 79.828069)">IFCA-CSIC, Spain. Five</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 87.266488)">free runs a day per person</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="239.011654" y="48.272812" transform="rotate(-0 239.011654 48.272812)">Author reviews and edits</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(239.011654 57.512813)">Every field is checked in the</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(239.011654 64.951231)">entry editor, after a page</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(239.011654 72.38965)">that discloses the use of AI</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="239.011654" y="95.413612" transform="rotate(-0 239.011654 95.413612)">Entry saved</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(239.011654 104.653612)">Under the author's ORCID</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(239.011654 112.092031)">account, as a DOME report</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(239.011654 119.53045)">with a persistent entry</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="354.55748" y="48.272812" transform="rotate(-0 354.55748 48.272812)">EBI Search</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 57.512813)">Indexes the published</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 64.951231)">Registry entries</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="354.55748" y="87.743213" transform="rotate(-0 354.55748 87.743213)">Europe PMC</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 96.983213)">Adding links from articles to</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 104.421631)">their DOME Registry entries</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="123.465827" y="152.634412" transform="rotate(-0 123.465827 152.634412)">Open code and Docker image</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(123.465827 161.874412)">Institutions, publishers and national nodes</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(123.465827 169.312831)">can run their own copy of the service</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p69f5d3ec4a">
+   <rect x="0" y="0" width="453.543307" height="179.832"/>
+  </clipPath>
+ </defs>
+</svg>

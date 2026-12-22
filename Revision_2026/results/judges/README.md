@@ -24,7 +24,7 @@ Money checks (spend.py, before every call): STOP file, hard stop 12.00 USD on th
 
 ## Keys
 
-spend.py reads the OpenRouter key from the file named by OPENROUTER_API_KEY_FILE (default ~/.config/dome/openrouter.key) and the DeepSeek key, used only to report the account balance, from the file named by DEEPSEEK_API_KEY_FILE (default ~/.config/dome/deepseek.key). Keys are never printed or written to any output.
+spend.py reads the OpenRouter key from the file named by OPENROUTER_API_KEY_FILE (default ~/.config/dome/openrouter-bench.key) and the DeepSeek key, used only to report the account balance, from the file named by DEEPSEEK_API_KEY_FILE (default ~/.config/dome/deepseek.key). Keys are never printed or written to any output.
 
   OPENROUTER_API_KEY_FILE=/path/to/openrouter.key DEEPSEEK_API_KEY_FILE=/path/to/deepseek.key python3 run.py pilot
 

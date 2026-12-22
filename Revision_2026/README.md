@@ -28,7 +28,7 @@ judges compare both versions with the human Registry entries.
 | Free re-analyses | `stats/` | none | no |
 | Ten repeated runs on one paper | `rerun/official_copilot_runs.py` | `~/.config/dome/gradio-official.json` | no |
 | Drafts for the papers the relevance check refused | `rerun/gate_off_runs.py` | `~/.config/dome/ai4eosc.key` | no |
-| Three LLM judges | `judges/` | `~/.config/dome/openrouter.key`, `~/.config/dome/deepseek.key` | yes |
+| Three LLM judges | `judges/` | `~/.config/dome/openrouter-bench.key`, `~/.config/dome/deepseek.key` | yes |
 | Figures | `figures/` | none | no |
 
 Key files sit outside every repository and are read by path. `judges/spend.py` also takes the paths from the

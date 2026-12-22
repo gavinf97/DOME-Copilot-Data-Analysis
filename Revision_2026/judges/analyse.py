@@ -652,7 +652,7 @@ def write_readme(spend_md: list[str]) -> None:
               f"{', '.join(f'{k} {v:.2f}' for k, v in spend.JUDGE_CAP.items())} USD, call cap per stage (expected plus failed attempts already spent, plus 5%), and a check of "
              "the true OpenRouter key usage against the ledger every 25 calls (abort above 15%).", "",
              "## Keys", "",
-             "spend.py reads the OpenRouter key from the file named by OPENROUTER_API_KEY_FILE (default ~/.config/dome/openrouter.key) "
+             "spend.py reads the OpenRouter key from the file named by OPENROUTER_API_KEY_FILE (default ~/.config/dome/openrouter-bench.key) "
              "and the DeepSeek key, used only to report the account balance, from the file named by DEEPSEEK_API_KEY_FILE "
              "(default ~/.config/dome/deepseek.key). Keys are never printed or written to any output.", "",
              "  OPENROUTER_API_KEY_FILE=/path/to/openrouter.key DEEPSEEK_API_KEY_FILE=/path/to/deepseek.key python3 run.py pilot", ""]
