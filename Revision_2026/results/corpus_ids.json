@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "papers": 222,
+    "unique_pmcids": 222,
+    "entry_found": 222,
+    "entry_duplicated": 0,
+    "pmcid_equal": 222,
+    "pmid_equal": 222,
+    "doi_equal": 222,
+    "doi_equal_exact": 222,
+    "all_three_equal": 222,
+    "v2_json_present": 222,
+    "pdf_folder_present": 222,
+    "registry_entries_total": 258,
+    "registry_entries_without_pmcid": 30,
+    "registry_pmcids_not_in_list": [
+      "PMC11897427",
+      "PMC12262795",
+      "PMC12690466",
+      "PMC12824728",
+      "PMC4507953",
+      "PMC6902683"
+    ]
+  },
+  "mismatches": [],
+  "doi_equal_only_after_normalising": []
+}

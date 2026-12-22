@@ -1,0 +1,868 @@
+{
+  "reproduction": {
+    "n": 588,
+    "copilot_better": 343,
+    "human_better": 65,
+    "ties": 180,
+    "tie_high": 120,
+    "tie_low": 60,
+    "mean_preference": 0.47278911564625853,
+    "binomial_sign_p": 1.0162001518913398e-46,
+    "ttest_p": 1.5864459667379256e-51,
+    "matches_published": null
+  },
+  "paper_level": {
+    "n_papers": 28,
+    "paper_mean_preference_mean": 0.47278911564625853,
+    "paper_mean_preference_sd": 0.21838276966279163,
+    "paper_mean_min": -0.047619047619047616,
+    "paper_mean_max": 0.8571428571428571,
+    "papers_with_positive_mean": 27,
+    "wilcoxon_W": 1.0,
+    "wilcoxon_p_two_sided": 4.132488228528302e-06,
+    "bootstrap": {
+      "resamples": 10000,
+      "seed": 20261221,
+      "unit": "paper"
+    },
+    "cluster_bootstrap_ci": {
+      "mean_preference": {
+        "point": 0.47278911564625853,
+        "ci95": [
+          0.3945578231292517,
+          0.5510204081632653
+        ]
+      },
+      "copilot_win_rate": {
+        "point": 0.5833333333333334,
+        "ci95": [
+          0.5306122448979592,
+          0.6377551020408163
+        ]
+      },
+      "sufficiency_rate": {
+        "point": 0.7874149659863946,
+        "ci95": [
+          0.7363945578231292,
+          0.8367346938775511
+        ]
+      }
+    }
+  },
+  "sufficiency": {
+    "sufficiency_all_630": {
+      "k": 463,
+      "n": 588,
+      "rate": 0.7874149659863946,
+      "wilson95": [
+        0.7525346949307306,
+        0.8185641947508073
+      ]
+    },
+    "sufficiency_excl_low_ties": {
+      "k": 463,
+      "n": 528,
+      "rate": 0.8768939393939394,
+      "wilson95": [
+        0.8461157470865066,
+        0.9022275672585722
+      ]
+    },
+    "tie_high": {
+      "k": 120,
+      "n": 588,
+      "wilson95": [
+        0.17347563759486972,
+        0.23852905586910916
+      ]
+    },
+    "tie_low": {
+      "k": 60,
+      "n": 588,
+      "wilson95": [
+        0.08010030474638483,
+        0.1291473864637936
+      ]
+    },
+    "copilot_win": {
+      "k": 343,
+      "n": 588,
+      "wilson95": [
+        0.5430697718178691,
+        0.6225151133560679
+      ]
+    },
+    "human_win": {
+      "k": 65,
+      "n": 588,
+      "wilson95": [
+        0.08768344016149984,
+        0.13846066790316194
+      ]
+    }
+  },
+  "fields": [
+    {
+      "field": "optimization/regularization",
+      "copilot_wins": 24,
+      "human_wins": 0,
+      "tie_high": 3,
+      "tie_low": 1,
+      "n": 28,
+      "net_preference": 0.8571428571428571,
+      "sufficiency_pct": 96.42857142857143,
+      "sign_test_p": 1.1920928955078125e-07,
+      "published_ttest_p": 6.374176133655448e-13,
+      "q_bh": 2.5033950805664062e-06,
+      "p_holm": 2.5033950805664062e-06
+    },
+    {
+      "field": "evaluation/method",
+      "copilot_wins": 25,
+      "human_wins": 3,
+      "tie_high": 0,
+      "tie_low": 0,
+      "n": 28,
+      "net_preference": 0.7857142857142857,
+      "sufficiency_pct": 89.28571428571429,
+      "sign_test_p": 2.744048833847046e-05,
+      "published_ttest_p": 4.4256921571282056e-07,
+      "q_bh": 8.232146501541138e-05,
+      "p_holm": 0.0004116073250770569
+    },
+    {
+      "field": "optimization/encoding",
+      "copilot_wins": 24,
+      "human_wins": 2,
+      "tie_high": 1,
+      "tie_low": 1,
+      "n": 28,
+      "net_preference": 0.7857142857142857,
+      "sufficiency_pct": 89.28571428571429,
+      "sign_test_p": 1.049041748046875e-05,
+      "published_ttest_p": 7.154881302608615e-08,
+      "q_bh": 4.405975341796875e-05,
+      "p_holm": 0.00017833709716796875
+    },
+    {
+      "field": "dataset/provenance",
+      "copilot_wins": 21,
+      "human_wins": 0,
+      "tie_high": 6,
+      "tie_low": 1,
+      "n": 28,
+      "net_preference": 0.75,
+      "sufficiency_pct": 96.42857142857143,
+      "sign_test_p": 9.5367431640625e-07,
+      "published_ttest_p": 1.2942902808436195e-09,
+      "q_bh": 6.67572021484375e-06,
+      "p_holm": 1.9073486328125e-05
+    },
+    {
+      "field": "evaluation/comparison",
+      "copilot_wins": 22,
+      "human_wins": 1,
+      "tie_high": 3,
+      "tie_low": 2,
+      "n": 28,
+      "net_preference": 0.75,
+      "sufficiency_pct": 89.28571428571429,
+      "sign_test_p": 5.7220458984375e-06,
+      "published_ttest_p": 3.083485541617328e-08,
+      "q_bh": 3.0040740966796875e-05,
+      "p_holm": 0.000102996826171875
+    },
+    {
+      "field": "evaluation/confidence",
+      "copilot_wins": 21,
+      "human_wins": 0,
+      "tie_high": 3,
+      "tie_low": 4,
+      "n": 28,
+      "net_preference": 0.75,
+      "sufficiency_pct": 85.71428571428571,
+      "sign_test_p": 9.5367431640625e-07,
+      "published_ttest_p": 1.2942902808436195e-09,
+      "q_bh": 6.67572021484375e-06,
+      "p_holm": 1.9073486328125e-05
+    },
+    {
+      "field": "dataset/redundancy",
+      "copilot_wins": 20,
+      "human_wins": 1,
+      "tie_high": 3,
+      "tie_low": 4,
+      "n": 28,
+      "net_preference": 0.6785714285714286,
+      "sufficiency_pct": 82.14285714285714,
+      "sign_test_p": 2.09808349609375e-05,
+      "published_ttest_p": 4.999693277237022e-07,
+      "q_bh": 7.343292236328125e-05,
+      "p_holm": 0.000335693359375
+    },
+    {
+      "field": "optimization/fitting",
+      "copilot_wins": 22,
+      "human_wins": 3,
+      "tie_high": 0,
+      "tie_low": 3,
+      "n": 28,
+      "net_preference": 0.6785714285714286,
+      "sufficiency_pct": 78.57142857142857,
+      "sign_test_p": 0.00015652179718017578,
+      "published_ttest_p": 1.1528427809680309e-05,
+      "q_bh": 0.00032869577407836916,
+      "p_holm": 0.0018782615661621094
+    },
+    {
+      "field": "evaluation/measure",
+      "copilot_wins": 18,
+      "human_wins": 1,
+      "tie_high": 8,
+      "tie_low": 1,
+      "n": 28,
+      "net_preference": 0.6071428571428571,
+      "sufficiency_pct": 92.85714285714286,
+      "sign_test_p": 7.62939453125e-05,
+      "published_ttest_p": 5.114260778161092e-06,
+      "q_bh": 0.00017801920572916668,
+      "p_holm": 0.001068115234375
+    },
+    {
+      "field": "optimization/features",
+      "copilot_wins": 18,
+      "human_wins": 1,
+      "tie_high": 7,
+      "tie_low": 2,
+      "n": 28,
+      "net_preference": 0.6071428571428571,
+      "sufficiency_pct": 89.28571428571429,
+      "sign_test_p": 7.62939453125e-05,
+      "published_ttest_p": 5.114260778161092e-06,
+      "q_bh": 0.00017801920572916668,
+      "p_holm": 0.001068115234375
+    },
+    {
+      "field": "model/output",
+      "copilot_wins": 16,
+      "human_wins": 1,
+      "tie_high": 10,
+      "tie_low": 1,
+      "n": 28,
+      "net_preference": 0.5357142857142857,
+      "sufficiency_pct": 92.85714285714286,
+      "sign_test_p": 0.000274658203125,
+      "published_ttest_p": 3.779437342015116e-05,
+      "q_bh": 0.0005243474786931818,
+      "p_holm": 0.003021240234375
+    },
+    {
+      "field": "model/interpretability",
+      "copilot_wins": 14,
+      "human_wins": 2,
+      "tie_high": 8,
+      "tie_low": 4,
+      "n": 28,
+      "net_preference": 0.42857142857142855,
+      "sufficiency_pct": 78.57142857142857,
+      "sign_test_p": 0.004180908203125,
+      "published_ttest_p": 0.0013419874166546717,
+      "q_bh": 0.00731658935546875,
+      "p_holm": 0.04180908203125
+    },
+    {
+      "field": "dataset/availability",
+      "copilot_wins": 16,
+      "human_wins": 6,
+      "tie_high": 3,
+      "tie_low": 3,
+      "n": 28,
+      "net_preference": 0.35714285714285715,
+      "sufficiency_pct": 67.85714285714286,
+      "sign_test_p": 0.052478790283203125,
+      "published_ttest_p": 0.03022664032259851,
+      "q_bh": 0.07347030639648437,
+      "p_holm": 0.392333984375
+    },
+    {
+      "field": "model/duration",
+      "copilot_wins": 11,
+      "human_wins": 1,
+      "tie_high": 13,
+      "tie_low": 3,
+      "n": 28,
+      "net_preference": 0.35714285714285715,
+      "sufficiency_pct": 85.71428571428571,
+      "sign_test_p": 0.00634765625,
+      "published_ttest_p": 0.0022071530608025287,
+      "q_bh": 0.01025390625,
+      "p_holm": 0.05712890625
+    },
+    {
+      "field": "optimization/parameters",
+      "copilot_wins": 13,
+      "human_wins": 4,
+      "tie_high": 3,
+      "tie_low": 8,
+      "n": 28,
+      "net_preference": 0.32142857142857145,
+      "sufficiency_pct": 57.142857142857146,
+      "sign_test_p": 0.049041748046875,
+      "published_ttest_p": 0.02615977047533698,
+      "q_bh": 0.07347030639648437,
+      "p_holm": 0.392333984375
+    },
+    {
+      "field": "dataset/splits",
+      "copilot_wins": 11,
+      "human_wins": 3,
+      "tie_high": 9,
+      "tie_low": 5,
+      "n": 28,
+      "net_preference": 0.2857142857142857,
+      "sufficiency_pct": 71.42857142857143,
+      "sign_test_p": 0.057373046875,
+      "published_ttest_p": 0.02971438749579931,
+      "q_bh": 0.0753021240234375,
+      "p_holm": 0.392333984375
+    },
+    {
+      "field": "optimization/config",
+      "copilot_wins": 13,
+      "human_wins": 7,
+      "tie_high": 4,
+      "tie_low": 4,
+      "n": 28,
+      "net_preference": 0.21428571428571427,
+      "sufficiency_pct": 60.714285714285715,
+      "sign_test_p": 0.26317596435546875,
+      "published_ttest_p": 0.184463430633931,
+      "q_bh": 0.32509972067440257,
+      "p_holm": 1.0
+    },
+    {
+      "field": "optimization/algorithm",
+      "copilot_wins": 11,
+      "human_wins": 7,
+      "tie_high": 5,
+      "tie_low": 5,
+      "n": 28,
+      "net_preference": 0.14285714285714285,
+      "sufficiency_pct": 57.142857142857146,
+      "sign_test_p": 0.480682373046875,
+      "published_ttest_p": 0.3551112476471477,
+      "q_bh": 0.5607961018880209,
+      "p_holm": 1.0
+    },
+    {
+      "field": "evaluation/availability",
+      "copilot_wins": 8,
+      "human_wins": 7,
+      "tie_high": 9,
+      "tie_low": 4,
+      "n": 28,
+      "net_preference": 0.03571428571428571,
+      "sufficiency_pct": 60.714285714285715,
+      "sign_test_p": 1.0,
+      "published_ttest_p": 0.8015356470499552,
+      "q_bh": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "field": "model/availability",
+      "copilot_wins": 8,
+      "human_wins": 8,
+      "tie_high": 8,
+      "tie_low": 4,
+      "n": 28,
+      "net_preference": 0.0,
+      "sufficiency_pct": 57.142857142857146,
+      "sign_test_p": 1.0,
+      "published_ttest_p": 1.0,
+      "q_bh": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "field": "optimization/meta",
+      "copilot_wins": 7,
+      "human_wins": 7,
+      "tie_high": 14,
+      "tie_low": 0,
+      "n": 28,
+      "net_preference": 0.0,
+      "sufficiency_pct": 75.0,
+      "sign_test_p": 1.0,
+      "published_ttest_p": 1.0,
+      "q_bh": 1.0,
+      "p_holm": 1.0
+    }
+  ],
+  "fields_significant": {
+    "sign_test_raw": 14,
+    "bh_q_lt_0.05": 13,
+    "holm_lt_0.05": 12,
+    "published_ttest_raw": 16,
+    "published_ttest_bh": 16,
+    "published_ttest_holm": 13
+  },
+  "mixed_model": {
+    "model": "ordinal::clmm",
+    "formula": "y ~ 1 + (1|paper) + (1|field)",
+    "n": 588,
+    "thresholds": {
+      "human|tie": -2.46627898,
+      "tie|copilot": -0.4172142
+    },
+    "thresholds_se": {
+      "human|tie": 0.26692648,
+      "tie|copilot": 0.23851484
+    },
+    "var_components": {
+      "paper": 0.32774648,
+      "field": 0.75928353
+    },
+    "prob_at_zero_random_effects": {
+      "human": 0.07825622,
+      "tie": 0.31892734,
+      "copilot": 0.60281644
+    },
+    "prob_marginal_over_random_effects": {
+      "human": 0.11041679,
+      "tie": 0.30457719,
+      "copilot": 0.58500602
+    },
+    "logLik": -508.62793131,
+    "AIC": 1025.25586263,
+    "converged": true,
+    "loglik_paper_only": -536.54846162,
+    "loglik_field_only": -516.04543452,
+    "loglik_no_random": -541.10649628,
+    "ordinal_version": "2026.7.26",
+    "used": "R ordinal::clmm"
+  },
+  "power": {
+    "n": 28,
+    "alpha": 0.05,
+    "power": 0.8,
+    "ARE": 0.955,
+    "min_detectable_standardized_effect": 0.5417802082988119,
+    "observed_standardized_effect_dz": 2.1649561289853585,
+    "approx_power_at_observed": 1.0
+  },
+  "claimed_table_check": {
+    "rows": [
+      {
+        "claimed_name": "regularization",
+        "field": "optimization/regularization",
+        "claimed": [
+          25,
+          0,
+          4,
+          1
+        ],
+        "computed": [
+          24,
+          0,
+          3,
+          1
+        ],
+        "differs_in": [
+          "copilot_wins",
+          "HQ"
+        ]
+      },
+      {
+        "claimed_name": "encoding",
+        "field": "optimization/encoding",
+        "claimed": [
+          26,
+          2,
+          1,
+          1
+        ],
+        "computed": [
+          24,
+          2,
+          1,
+          1
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "evaluation/method",
+        "field": "evaluation/method",
+        "claimed": [
+          27,
+          3,
+          0,
+          0
+        ],
+        "computed": [
+          25,
+          3,
+          0,
+          0
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "confidence",
+        "field": "evaluation/confidence",
+        "claimed": [
+          23,
+          0,
+          3,
+          4
+        ],
+        "computed": [
+          21,
+          0,
+          3,
+          4
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "comparison",
+        "field": "evaluation/comparison",
+        "claimed": [
+          24,
+          1,
+          3,
+          2
+        ],
+        "computed": [
+          22,
+          1,
+          3,
+          2
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "provenance",
+        "field": "dataset/provenance",
+        "claimed": [
+          22,
+          0,
+          6,
+          2
+        ],
+        "computed": [
+          21,
+          0,
+          6,
+          1
+        ],
+        "differs_in": [
+          "copilot_wins",
+          "LQ"
+        ]
+      },
+      {
+        "claimed_name": "fitting",
+        "field": "optimization/fitting",
+        "claimed": [
+          24,
+          3,
+          0,
+          3
+        ],
+        "computed": [
+          22,
+          3,
+          0,
+          3
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "redundancy",
+        "field": "dataset/redundancy",
+        "claimed": [
+          21,
+          1,
+          3,
+          5
+        ],
+        "computed": [
+          20,
+          1,
+          3,
+          4
+        ],
+        "differs_in": [
+          "copilot_wins",
+          "LQ"
+        ]
+      },
+      {
+        "claimed_name": "features",
+        "field": "optimization/features",
+        "claimed": [
+          20,
+          1,
+          7,
+          2
+        ],
+        "computed": [
+          18,
+          1,
+          7,
+          2
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "measure",
+        "field": "evaluation/measure",
+        "claimed": [
+          20,
+          1,
+          8,
+          1
+        ],
+        "computed": [
+          18,
+          1,
+          8,
+          1
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "output",
+        "field": "model/output",
+        "claimed": [
+          18,
+          1,
+          10,
+          1
+        ],
+        "computed": [
+          16,
+          1,
+          10,
+          1
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "interpretability",
+        "field": "model/interpretability",
+        "claimed": [
+          16,
+          2,
+          8,
+          4
+        ],
+        "computed": [
+          14,
+          2,
+          8,
+          4
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "duration",
+        "field": "model/duration",
+        "claimed": [
+          13,
+          1,
+          13,
+          3
+        ],
+        "computed": [
+          11,
+          1,
+          13,
+          3
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "parameters",
+        "field": "optimization/parameters",
+        "claimed": [
+          15,
+          4,
+          3,
+          8
+        ],
+        "computed": [
+          13,
+          4,
+          3,
+          8
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "dataset/availability",
+        "field": "dataset/availability",
+        "claimed": [
+          17,
+          6,
+          3,
+          4
+        ],
+        "computed": [
+          16,
+          6,
+          3,
+          3
+        ],
+        "differs_in": [
+          "copilot_wins",
+          "LQ"
+        ]
+      },
+      {
+        "claimed_name": "splits",
+        "field": "dataset/splits",
+        "claimed": [
+          13,
+          3,
+          9,
+          5
+        ],
+        "computed": [
+          11,
+          3,
+          9,
+          5
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "algorithm",
+        "field": "optimization/algorithm",
+        "claimed": [
+          12,
+          7,
+          5,
+          6
+        ],
+        "computed": [
+          11,
+          7,
+          5,
+          5
+        ],
+        "differs_in": [
+          "copilot_wins",
+          "LQ"
+        ]
+      },
+      {
+        "claimed_name": "config",
+        "field": "optimization/config",
+        "claimed": [
+          13,
+          8,
+          4,
+          5
+        ],
+        "computed": [
+          13,
+          7,
+          4,
+          4
+        ],
+        "differs_in": [
+          "human_wins",
+          "LQ"
+        ]
+      },
+      {
+        "claimed_name": "evaluation/availability",
+        "field": "evaluation/availability",
+        "claimed": [
+          9,
+          7,
+          9,
+          5
+        ],
+        "computed": [
+          8,
+          7,
+          9,
+          4
+        ],
+        "differs_in": [
+          "copilot_wins",
+          "LQ"
+        ]
+      },
+      {
+        "claimed_name": "meta",
+        "field": "optimization/meta",
+        "claimed": [
+          9,
+          7,
+          14,
+          0
+        ],
+        "computed": [
+          7,
+          7,
+          14,
+          0
+        ],
+        "differs_in": [
+          "copilot_wins"
+        ]
+      },
+      {
+        "claimed_name": "model/availability",
+        "field": "model/availability",
+        "claimed": [
+          8,
+          9,
+          8,
+          5
+        ],
+        "computed": [
+          8,
+          8,
+          8,
+          4
+        ],
+        "differs_in": [
+          "human_wins",
+          "LQ"
+        ]
+      }
+    ],
+    "rows_differing": 21,
+    "claimed_BH_sig": 16,
+    "claimed_Holm_sig": 13,
+    "computed_BH_sig": 13,
+    "computed_Holm_sig": 12
+  }
+}

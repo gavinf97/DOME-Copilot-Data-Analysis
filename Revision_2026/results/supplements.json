@@ -1,0 +1,52 @@
+{
+  "222": {
+    "papers": 222,
+    "supp_0": 114,
+    "supp_1": 34,
+    "supp_2plus": 74,
+    "max_supp_pdfs": 16,
+    "total_supp_pdfs": 575,
+    "non_pdf_files_in_folders": 0,
+    "papers_without_main_pdf": []
+  },
+  "pos": {
+    "papers": 1012,
+    "supp_0": 823,
+    "supp_1": 127,
+    "supp_2plus": 62,
+    "max_supp_pdfs": 12,
+    "total_supp_pdfs": 311,
+    "non_pdf_files_in_folders": 0,
+    "papers_without_main_pdf": []
+  },
+  "neg": {
+    "papers": 1012,
+    "supp_0": 912,
+    "supp_1": 81,
+    "supp_2plus": 19,
+    "max_supp_pdfs": 10,
+    "total_supp_pdfs": 145,
+    "non_pdf_files_in_folders": 0,
+    "papers_without_main_pdf": [
+      "PMC10104773",
+      "PMC11423580",
+      "PMC3035313",
+      "PMC7297244",
+      "PMC7982044",
+      "PMC7984450"
+    ]
+  },
+  "download_scripts": {
+    "Download_Negative_1012_PDFs_PMCID_Full_Text_and_Supplementary": {
+      "script": "Download_1012_Negative_PMC_Full_Text_and_Supplementary.py",
+      "keep_extensions": "{'.pdf'}",
+      "drop_filename_keywords": "[r'review', r'comment', r'response', r'revision', r'original', r'author', r'letter', r'correction']"
+    },
+    "Download_Positive_1012_PDFs_PMCID_Full_Text_and_Supplementary": {
+      "script": "Download_1012_Positive_PMC_Full_Text_and_Supplementary.py",
+      "keep_extensions": "{'.pdf'}",
+      "drop_filename_keywords": "[r'review', r'comment', r'response', r'revision', r'original', r'author', r'letter', r'correction']"
+    }
+  },
+  "download_status_reports_found": []
+}

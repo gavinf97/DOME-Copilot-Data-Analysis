@@ -31,3 +31,14 @@ Negative_1012_PDFs_PMCID_Full_Text_and_Supplementary/
 Positive_1012_PDFs_PMCID_Full_Text_and_Supplementary/
 DOME_Registry_222_PMCID_PDFs_PMC_Full_Text_and_Supplementary/
 Human_30_Evaluation_Source_JSONs_Human_and_Copilot_Including_PDFs/
+
+# Revision 2026: never committed
+Revision_2026/archive/
+Revision_2026/cache/
+Revision_2026/raw/
+*.key
+.venv/
+__pycache__/
+Revision_2026/results/**/raw_replies/
+Revision_2026/results/judges/STOP
+Revision_2026/figures/.lint_names.txt

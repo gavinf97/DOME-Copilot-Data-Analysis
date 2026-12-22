@@ -1,0 +1,392 @@
+{
+  "counts": {
+    "222": {
+      "n": 222,
+      "rejected": 24,
+      "passed": 198
+    },
+    "pos": {
+      "n": 1012,
+      "rejected": 14,
+      "passed": 998
+    },
+    "neg": {
+      "n": 1012,
+      "rejected": 546,
+      "passed": 466
+    }
+  },
+  "metrics": {
+    "sensitivity_positives": {
+      "k": 998,
+      "n": 1012,
+      "rate": 0.9861660079051383,
+      "wilson95": [
+        0.9769133550052711,
+        0.9917417352706668
+      ]
+    },
+    "sensitivity_222": {
+      "k": 198,
+      "n": 222,
+      "rate": 0.8918918918918919,
+      "wilson95": [
+        0.8441832517300515,
+        0.9262687321908748
+      ]
+    },
+    "sensitivity_pooled": {
+      "k": 1196,
+      "n": 1234,
+      "rate": 0.9692058346839546,
+      "wilson95": [
+        0.9580161438413758,
+        0.9774833029967033
+      ]
+    },
+    "specificity_negatives": {
+      "k": 546,
+      "n": 1012,
+      "rate": 0.5395256916996047,
+      "wilson95": [
+        0.5087249121420505,
+        0.5700275342218468
+      ]
+    },
+    "precision_pooled": {
+      "k": 1196,
+      "n": 1662,
+      "rate": 0.7196149217809867,
+      "wilson95": [
+        0.6975321125378023,
+        0.740684859512342
+      ]
+    },
+    "npv_pooled": {
+      "k": 546,
+      "n": 584,
+      "rate": 0.934931506849315,
+      "wilson95": [
+        0.9119491984976373,
+        0.9522293863526567
+      ]
+    },
+    "f1_pooled": 0.8259668508287292,
+    "mcc_pooled": 0.5770514740696889,
+    "confusion_pooled": {
+      "TP": 1196,
+      "FN": 38,
+      "TN": 546,
+      "FP": 466
+    },
+    "mcc_pooled_ci95": [
+      0.5473843121423072,
+      0.6060236789413048
+    ],
+    "f1_pooled_ci95": [
+      0.8157804459691252,
+      0.8362369337979094
+    ],
+    "positives_vs_negatives_only": {
+      "precision": {
+        "k": 998,
+        "n": 1464,
+        "rate": 0.6816939890710383,
+        "wilson95": [
+          0.6573836484252241,
+          0.705053314233825
+        ]
+      },
+      "npv": {
+        "k": 546,
+        "n": 560,
+        "rate": 0.975,
+        "wilson95": [
+          0.9584769819438845,
+          0.9850506563264685
+        ]
+      },
+      "f1": 0.8061389337641357,
+      "mcc": 0.5875530437628357,
+      "mcc_ci95": [
+        0.5603970187070301,
+        0.6131863864322428
+      ],
+      "f1_ci95": [
+        0.795372724556693,
+        0.8167284921528615
+      ]
+    }
+  },
+  "falsely_rejected": [
+    {
+      "set": "222",
+      "pmcid": "PMC10087011",
+      "journal": "GigaScience",
+      "year": "2022",
+      "title": "Delineating regions of interest for mass spectrometry imaging by multimodally corroborated spatial segmentation."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC10646871",
+      "journal": "GigaScience",
+      "year": "2022",
+      "title": "Euler characteristic curves and profiles: a stable shape invariant for big data problems."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC10673642",
+      "journal": "GigaScience",
+      "year": "2022",
+      "title": "Imputation method for single-cell RNA-seq data using neural topic model."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC10821710",
+      "journal": "GigaScience",
+      "year": "2024",
+      "title": "MMV_Im2Im: an open-source microscopy machine vision toolbox for image-to-image transformation."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11238428",
+      "journal": "GigaScience",
+      "year": "2024",
+      "title": "Omada: robust clustering of transcriptomes through multiple testing."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11258913",
+      "journal": "GigaScience",
+      "year": "2024",
+      "title": "spatiAlign: an unsupervised contrastive learning model for data integration of spatially resolved transcriptomics."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11423353",
+      "journal": "GigaScience",
+      "year": "2024",
+      "title": "PhageGE: an interactive web platform for exploratory analysis and visualization of bacteriophage genomes."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11629979",
+      "journal": "GigaScience",
+      "year": "2024",
+      "title": "Stratum corneum nanotexture feature detection using deep learning and spatial analysis: a noninvasive tool for skin barrier assessment."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11653894",
+      "journal": "GigaScience",
+      "year": "2024",
+      "title": "A dataset profiling the multiomic landscape of the prefrontal cortex in amyotrophic lateral sclerosis."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11659980",
+      "journal": "GigaScience",
+      "year": "2024",
+      "title": "PlasGO: enhancing GO-based function prediction for plasmid-encoded proteins based on genetic structure."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11734293",
+      "journal": "GigaScience",
+      "year": "2024",
+      "title": "Learning a generalized graph transformer for protein function prediction in dissimilar sequences."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11816797",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "Unlocking the power of AI for phenotyping fruit morphology in Arabidopsis."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11912559",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "NanoMnT: an STR analysis tool for Oxford Nanopore sequencing data driven by a comprehensive analysis of error profile in STR regions."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11927397",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "Healthy microbiome-moving towards functional interpretation."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC11945317",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "High-fidelity wheat plant reconstruction using 3D Gaussian splatting and neural radiance fields."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC12056507",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "Image segmentation of treated and untreated tumor spheroids by fully convolutional networks."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC12087453",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "Multiomics analysis of umbilical cord hematopoietic stem cells from a multiethnic cohort of Hawaii reveals the intergenerational effect of maternal prepregnancy obesity and risks for cancers."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC12153353",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "The FIP 1.0 Data Set: Highly resolved annotated image time series of 4,000 wheat plots grown in 6 years."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC12206155",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "CellBinDB: a large-scale multimodal annotated dataset for cell segmentation with benchmarking of universal models."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC12365963",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "CODARFE: Unlocking the prediction of continuous environmental variables based on microbiome."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC12569769",
+      "journal": "GigaScience",
+      "year": "2025",
+      "title": "SurGen: 1020 H&amp;E-stained whole-slide images with survival and genetic markers."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC1847686",
+      "journal": "BMC genomics",
+      "year": "2007",
+      "title": "Predicting protein function by machine learning on amino acid sequences--a critical evaluation."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC5821114",
+      "journal": "Current biology : CB",
+      "year": "2017",
+      "title": "Neural Circuit Inference from Function to Structure."
+    },
+    {
+      "set": "222",
+      "pmcid": "PMC7721480",
+      "journal": "Frontiers in genetics",
+      "year": "2020",
+      "title": "Identifying 8-mRNAsi Based Signature for Predicting Survival in Patients With Head and Neck Squamous Cell Carcinoma via Machine Learning."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC10311696",
+      "journal": "Contemporary clinical trials",
+      "year": "2022",
+      "title": "Performance of EHR classifiers for patient eligibility in a clinical trial of precision screening."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC10549471",
+      "journal": "Annals of family medicine",
+      "year": "2023",
+      "title": "Explainable Machine Learning Model to Predict COVID-19 Severity Among Older Adults in the Province of Quebec."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC10837709",
+      "journal": "JSES international",
+      "year": "2024",
+      "title": "Evaluation of information from artificial intelligence on rotator cuff repair surgery."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC11227463",
+      "journal": "Clinical and experimental medicine",
+      "year": "2024",
+      "title": "Deciphering glutamine metabolism patterns for malignancy and tumor microenvironment in clear cell renal cell carcinoma."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC11278897",
+      "journal": "Molecular metabolism",
+      "year": "2024",
+      "title": "Autophagic signaling promotes systems-wide remodeling in skeletal muscle upon oncometabolic stress by D2-HG."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC11707953",
+      "journal": "Molecular medicine (Cambridge, Mass.)",
+      "year": "2025",
+      "title": "Multi\u2011omics identification of a novel signature for serous ovarian carcinoma in the context of 3P medicine and based on twelve programmed cell death patterns: a multi-cohort machine learning study."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC11711536",
+      "journal": "American journal of cancer research",
+      "year": "2024",
+      "title": "Predictive value of peripheral blood indicators plus procalcitonin clearance rate for mortality in cancer patients with sepsis."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC11747270",
+      "journal": "Frontiers in nutrition",
+      "year": "2024",
+      "title": "A data-driven machine learning algorithm to predict the effectiveness of inulin intervention against type II diabetes."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC11845296",
+      "journal": "Molecular cell",
+      "year": "2025",
+      "title": "Combinatorial mapping of E3 ubiquitin ligases to their target substrates."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC11872868",
+      "journal": "GeroScience",
+      "year": "2025",
+      "title": "Multiscale neural dynamics in sleep transition volatility across age scales: a multimodal EEG-EMG-EOG analysis of temazepam effects."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC6153696",
+      "journal": "Metabolomics : Official journal of the Metabolomic Society",
+      "year": "2018",
+      "title": "Characterization of missing values in untargeted MS-based metabolomics data and evaluation of missing data handling strategies."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC9586871",
+      "journal": "Nature cancer",
+      "year": "2022",
+      "title": "Multimodal integration of radiology, pathology and genomics for prediction of response to PD-(L)1 blockade in patients with non-small cell lung cancer."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC9789372",
+      "journal": "Food security",
+      "year": "2023",
+      "title": "Food insecurity and disasters: predicting disparities in total and first-time food pantry visits during the COVID-19 pandemic."
+    },
+    {
+      "set": "pos",
+      "pmcid": "PMC9962729",
+      "journal": "Vaccines",
+      "year": "2023",
+      "title": "Identification and Validation of a Novel Prognostic Signature Based on Ferroptosis-Related Genes in Ovarian Cancer."
+    }
+  ],
+  "negatives_passed": 466,
+  "sample_file": "results/negatives_passed_sample100.tsv",
+  "sample_seed": 20261221
+}

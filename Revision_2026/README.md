@@ -1,0 +1,97 @@
+# Revision 2026
+
+Scripts and results for the 2026 revision of the DOME Copilot manuscript. Everything here runs from this folder
+(`Revision_2026/`). Results are committed in `results/`. The folders `raw/`, `cache/` and `archive/` stay on the local
+machine and are never committed.
+
+## Names used in the files
+
+The files and folders use short version labels. The paper uses plain names.
+
+| In the files | In the paper |
+|---|---|
+| v0 | first development prototype |
+| v2 | final system |
+
+The human comparison of 30 papers used the first development prototype (`results/human_copilot_version.md`). The
+judges compare both versions with the human Registry entries.
+
+## Related code and data
+
+- The official DOME Registry: https://registry.dome-ml.org, code at https://github.com/BioComputingUP/dome-registry
+- The DOME Copilot code by IFCA: https://github.com/IFCA-Advanced-Computing/dome-copilot
+
+## What each part needs
+
+| Part | Folder | Key file | Paid |
+|---|---|---|---|
+| Free re-analyses | `stats/` | none | no |
+| Ten repeated runs on one paper | `rerun/official_copilot_runs.py` | `~/.config/dome/gradio-official.json` | no |
+| Drafts for the papers the relevance check refused | `rerun/gate_off_runs.py` | `~/.config/dome/ai4eosc.key` | no |
+| Three LLM judges | `judges/` | `~/.config/dome/openrouter.key`, `~/.config/dome/deepseek.key` | yes |
+| Figures | `figures/` | none | no |
+
+Key files sit outside every repository and are read by path. `judges/spend.py` also takes the paths from the
+variables `OPENROUTER_API_KEY_FILE` and `DEEPSEEK_API_KEY_FILE`. No script prints a key or writes one to any output.
+
+Python 3 with numpy, scipy, pandas and statsmodels runs the analyses. `stats/human30.py` also needs Rscript with the
+ordinal package (installed in `raw/Rlib`), and the text cache needs the `pdftotext` command.
+
+## How to rerun
+
+### Free re-analyses (`stats/`)
+
+Run in this order. Each script names its input and output at the top.
+
+    python3 stats/textcache.py              # pdftotext cache in raw/text (slow, once)
+    python3 stats/textcache_summary.py
+    python3 stats/human30.py
+    python3 stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28
+    python3 stats/check_human_side.py
+    python3 stats/human_copilot_version.py
+    python3 stats/corpus_ids.py
+    python3 stats/gate.py
+    python3 stats/v0v2.py
+    python3 stats/urls.py
+    python3 stats/urls_handcheck.py
+    python3 stats/extraction.py             # Europe PMC XML, cached in raw/epmc after the first run
+    python3 stats/supplements.py
+    python3 stats/observatory_curation.py
+    python3 stats/numbers_free.py           # results/numbers_free.tsv
+
+`results/free_analyses_check.md` compares these results with the first run of the same analyses.
+
+### Repeated runs on one paper (`rerun/`)
+
+    python3 rerun/official_copilot_runs.py  # 10 runs on the AlphaFold 2 paper through the official Registry hookup
+    python3 rerun/analyse_runs.py           # results/rerun/summary.md and numbers_rerun.tsv
+
+### Drafts for the papers the relevance check refused (`rerun/gate_off_runs.py`)
+
+The final system's relevance check refused 24 of the 222 Registry papers, so their output holds only the refusal
+text. These are machine learning papers in the DOME Registry. For them, drafts were made with the same IFCA code and the
+same models with that check switched off (`use_pre=False`, the code's own switch). The script header gives the commit
+and the settings, and `results/gate_off/README.md` describes the results once the runs are done. The refusals are still
+reported as false rejections of the relevance check.
+
+### Three LLM judges (`judges/`)
+
+The judges cost money. Before every call `judges/spend.py` checks a STOP file, a hard stop, stage caps, judge caps and
+call caps, and every 25 calls it compares the real key usage with the ledger. See `results/judges/README.md`.
+
+    python3 judges/run.py pilot             # then stage1, stage2 and rerun
+    python3 judges/analyse.py               # tables, numbers_judges.tsv and README.md in results/judges
+
+### Numbers for the paper
+
+    python3 stats/numbers_all.py            # numbers.tsv from the three number tables
+    python3 stats/check_numbers.py          # lists the paper's number tokens that it cannot trace to numbers.tsv
+
+`numbers.tsv` has one row per number with its key, value, script and result file. Rebuild it whenever
+`results/numbers_free.tsv`, `results/judges/numbers_judges.tsv` or `results/rerun/numbers_rerun.tsv` changes.
+`check_numbers.py` reads the number tokens of the paper build and for now only lists them; `--strict` makes it fail.
+
+### Figures (`figures/`)
+
+Each script draws one figure in the shared style of `figures/dome_style.py`, which also checks the wording of every
+figure. A local file `figures/.lint_names.txt`, which is not committed, can list further names that must not appear.

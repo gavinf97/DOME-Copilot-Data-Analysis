@@ -1,0 +1,395 @@
+{
+  "papers": [
+    {
+      "pmcid": "PMC10716825",
+      "title": "MLcps: machine learning cumulative performance score for classification problems.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC10730818",
+      "title": "Merizo: a rapid and accurate protein domain segmentation method using invariant point attention.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC10940896",
+      "title": "Julearn: an easy-to-use library for leakage-free evaluation and inspection of ML models.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 20,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC11258913",
+      "title": "spatiAlign: an unsupervised contrastive learning model for data integration of spatially resolved transcriptomics.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC11659980",
+      "title": "PlasGO: enhancing GO-based function prediction for plasmid-encoded proteins based on genetic structure.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC11899596",
+      "title": "Cerebellocerebral connectivity predicts body mass index: a new open-source Python-based framework for connectome-based predictive modeling.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC12366053",
+      "title": "NetStart 2.0: prediction of eukaryotic translation initiation sites using a protein language model.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 19,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC2752621",
+      "title": "PineSAP--sequence alignment and SNP identification pipeline.",
+      "fields": 21,
+      "exact_matches": 0,
+      "file_nonempty": 18,
+      "empty_in_file_filled_in_entry": 3,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 18,
+      "flagged": true,
+      "file_provenance_starts": "Regression data\n\nClass I MHC binding affinity data in IEDB\nBroken link\n\nClass II MHC binding affinity data in IEDB\nBroke",
+      "best_matching_other_entries": [
+        {
+          "pmcid": "PMC5860171",
+          "doi": "10.1093/bioinformatics/btx448",
+          "title": "Gating mass cytometry data by deep learning.",
+          "identical_nonempty_fields": 0,
+          "mean_similarity": 0.3336775990398418,
+          "fields_compared": 11
+        },
+        {
+          "pmcid": "PMC8093828",
+          "doi": "10.1016/j.csbj.2021.04.005",
+          "title": "Identifying the minimum amplicon sequence depth to adequately predict classes in eDNA-based marine biomonitoring using supervised machine learning.",
+          "identical_nonempty_fields": 1,
+          "mean_similarity": 0.33278638305553226,
+          "fields_compared": 8
+        },
+        {
+          "pmcid": null,
+          "doi": "10.1038/s41593-020-00733-0",
+          "title": "Modeling behaviorally relevant neural dynamics enabled by preferential subspace identification.",
+          "identical_nonempty_fields": 1,
+          "mean_similarity": 0.3254509964403944,
+          "fields_compared": 9
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC3292016",
+      "title": "Using support vector machine and evolutionary profiles to predict antifreeze protein sequences.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 20,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC3967921",
+      "title": "An integrated model of multiple-condition ChIP-Seq data reveals predeterminants of Cdx2 binding.",
+      "fields": 21,
+      "exact_matches": 2,
+      "file_nonempty": 14,
+      "empty_in_file_filled_in_entry": 7,
+      "filled_in_file_empty_in_entry": 1,
+      "differ_both_filled": 11,
+      "flagged": true,
+      "file_provenance_starts": "1208 peptide spectrum matches (PSMs) and 18149 mass spectra for validation",
+      "best_matching_other_entries": [
+        {
+          "pmcid": "PMC2665034",
+          "doi": "10.1093/bioinformatics/btn189",
+          "title": "Modeling peptide fragmentation with dynamic Bayesian networks for peptide identification.",
+          "identical_nonempty_fields": 8,
+          "mean_similarity": 0.9415384615384615,
+          "fields_compared": 13
+        },
+        {
+          "pmcid": null,
+          "doi": "10.1093/jac/dky514",
+          "title": "Supervised machine learning for the prediction of infection on admission to hospital: a prospective observational cohort study.",
+          "identical_nonempty_fields": 0,
+          "mean_similarity": 0.36187215048010224,
+          "fields_compared": 7
+        },
+        {
+          "pmcid": "PMC6690680",
+          "doi": "10.1371/journal.pone.0220294",
+          "title": "A modeling and machine learning approach to ECG feature engineering for the detection of ischemia using pseudo-ECG.",
+          "identical_nonempty_fields": 0,
+          "mean_similarity": 0.3347088740824172,
+          "fields_compared": 8
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC4058174",
+      "title": "enDNA-Prot: identification of DNA-binding proteins by applying ensemble learning.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC4289375",
+      "title": "What do all the (human) micro-RNAs do?",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 12,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC4315323",
+      "title": "Performance of case-control rare copy number variation annotation in classification of autism.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC4589233",
+      "title": "PATBox: A Toolbox for Classification and Analysis of P-Type ATPases.",
+      "fields": 21,
+      "exact_matches": 15,
+      "file_nonempty": 15,
+      "empty_in_file_filled_in_entry": 4,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 2,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC4606520",
+      "title": "KIR Genes and Patterns Given by the A Priori Algorithm: Immunity for Haematological Malignancies.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC4894951",
+      "title": "Cox process representation and inference for stochastic reaction-diffusion processes.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 8,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC5034704",
+      "title": "Molecular Properties of Drugs Interacting with SLC22 Transporters OAT1, OAT3, OCT1, and OCT2: A Machine-Learning Approach.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 20,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC5079830",
+      "title": "A D3R prospective evaluation of machine learning for protein-ligand scoring.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC5650527",
+      "title": "From flamingo dance to (desirable) drug discovery: a nature-inspired approach.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC5821114",
+      "title": "Neural Circuit Inference from Function to Structure.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC5910428",
+      "title": "Computational Protein Design with Deep Learning Neural Networks.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC6436896",
+      "title": "Learning protein constitutive motifs from sequence data.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC6548586",
+      "title": "Metabolome-based signature of disease pathology in MS.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 8,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC6679781",
+      "title": "Machine learning identifies unaffected first-degree relatives with functional network patterns and cognitive impairment similar to those of schizophrenia patients.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC6851483",
+      "title": "Ensembling multiple raw coevolutionary features with deep residual neural networks for contact-map prediction in CASP13.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 19,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC7035778",
+      "title": "A self-attention based message passing neural network for predicting molecular lipophilicity and aqueous solubility.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC7212484",
+      "title": "SPOT-Disorder2: Improved Protein Intrinsic Disorder Prediction by Ensembled Deep Learning.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 18,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC7692026",
+      "title": "NeProc predicts binding segments in intrinsically disordered regions without learning binding region sequences.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 18,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC7721480",
+      "title": "Identifying 8-mRNAsi Based Signature for Predicting Survival in Patients With Head and Neck Squamous Cell Carcinoma via Machine Learning.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    },
+    {
+      "pmcid": "PMC8230313",
+      "title": "Identification of Circulating Diagnostic Biomarkers for Coronary Microvascular Disease in Postmenopausal Women Using Machine-Learning Techniques.",
+      "fields": 21,
+      "exact_matches": 21,
+      "file_nonempty": 21,
+      "empty_in_file_filled_in_entry": 0,
+      "filled_in_file_empty_in_entry": 0,
+      "differ_both_filled": 0,
+      "flagged": false
+    }
+  ],
+  "flagged": [
+    "PMC2752621",
+    "PMC3967921"
+  ],
+  "n_papers": 30,
+  "papers_matching_all_fields": 27,
+  "flag_rule": "fewer than 50% of the fields equal the paper's own Registry entry"
+}

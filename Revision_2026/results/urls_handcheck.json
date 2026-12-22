@@ -1,0 +1,162 @@
+{
+  "population": {
+    "mentions": 3031,
+    "found_first_run": 1946,
+    "found_invisible_removed": 2425,
+    "not_found_first_run": 1085,
+    "not_found_invisible_removed": 606,
+    "distinct_pairs": 1472,
+    "distinct_found_invisible_removed": 1201,
+    "distinct_not_found": 271,
+    "papers_with_not_found": 149,
+    "largest_residual_paper": "PMC11590401",
+    "largest_residual_paper_mentions": 331,
+    "largest_residual_answers": [
+      {
+        "pmcid": "PMC11590401",
+        "field": "dataset/availability",
+        "mentions": 331,
+        "answer_chars": 35366
+      },
+      {
+        "pmcid": "PMC10541796",
+        "field": "dataset/availability",
+        "mentions": 10,
+        "answer_chars": 1400
+      },
+      {
+        "pmcid": "PMC10791584",
+        "field": "dataset/availability",
+        "mentions": 9,
+        "answer_chars": 2053
+      }
+    ]
+  },
+  "classes": {
+    "check_artefact": "The address is in the paper and the check missed it (invisible characters, a space, hyphen or page header at a line break, a lost dot, or Markdown syntax in the answer)",
+    "generic_or_truncated": "The home page of a resource, or a cut form of an address, that the paper names or gives",
+    "built_from_identifier": "The standard link built from an accession or DOI that the paper gives",
+    "copy_error": "The paper's address with a small mistake in the model's copy",
+    "only_in_supplement_or_figure": "The paper points to the resource; the exact address may sit in a figure or a non-PDF supplement",
+    "address_added": "A specific page for a resource or tool that the paper names but gives no address for; added by the model from its own knowledge",
+    "fabricated": "Nothing in the paper leads to the address and the resource is not named: added by the model"
+  },
+  "sets": {
+    "A": {
+      "name": "A: 30 random not-found mentions of the first run",
+      "n_cases": 30,
+      "counts": {
+        "check_artefact": 20,
+        "generic_or_truncated": 2,
+        "built_from_identifier": 2,
+        "copy_error": 0,
+        "only_in_supplement_or_figure": 0,
+        "address_added": 1,
+        "fabricated": 5
+      },
+      "groups": {
+        "In the paper, missed by the check": 20,
+        "Generic, cut or derivable from the paper": 4,
+        "Only in a supplement or figure": 0,
+        "Unsupported (likely fabrication)": 6
+      },
+      "unsupported": {
+        "k": 6,
+        "share": 0.2,
+        "wilson95": [
+          0.09505107177289873,
+          0.3730569641314826
+        ],
+        "share_of_all": {
+          "point": 0.07159353348729793,
+          "wilson95_scaled": [
+            0.034025210449882916,
+            0.133542331271085
+          ],
+          "denominator": "all 3,031 mentions"
+        }
+      },
+      "fabricated_only": {
+        "k": 5,
+        "share": 0.16666666666666666,
+        "wilson95": [
+          0.07336542371848548,
+          0.33564350506416035
+        ],
+        "share_of_all": {
+          "point": 0.059661277906081604,
+          "wilson95_scaled": [
+            0.026262449598995957,
+            0.12014952259802507
+          ],
+          "denominator": "all 3,031 mentions"
+        }
+      },
+      "unit": "mentions",
+      "not_found_population": 1085,
+      "papers_in_sample": 14,
+      "largest_paper_cases": 13,
+      "two_largest_papers_cases": 18,
+      "rule_agrees_with_hand": 28,
+      "rule_agrees_on_unsupported": 29
+    },
+    "B": {
+      "name": "B: 30 random of the distinct (paper, link) pairs still not found",
+      "n_cases": 30,
+      "counts": {
+        "check_artefact": 11,
+        "generic_or_truncated": 2,
+        "built_from_identifier": 10,
+        "copy_error": 1,
+        "only_in_supplement_or_figure": 0,
+        "address_added": 1,
+        "fabricated": 5
+      },
+      "groups": {
+        "In the paper, missed by the check": 11,
+        "Generic, cut or derivable from the paper": 13,
+        "Only in a supplement or figure": 0,
+        "Unsupported (likely fabrication)": 6
+      },
+      "unsupported": {
+        "k": 6,
+        "share": 0.2,
+        "wilson95": [
+          0.09505107177289873,
+          0.3730569641314826
+        ],
+        "share_of_all": {
+          "point": 0.036820652173913046,
+          "wilson95_scaled": [
+            0.01749921226253774,
+            0.06868100358670637
+          ],
+          "denominator": "all 1,472 distinct pairs"
+        }
+      },
+      "fabricated_only": {
+        "k": 5,
+        "share": 0.16666666666666666,
+        "wilson95": [
+          0.07336542371848548,
+          0.33564350506416035
+        ],
+        "share_of_all": {
+          "point": 0.0306838768115942,
+          "wilson95_scaled": [
+            0.01350681374165052,
+            0.06179306377200235
+          ],
+          "denominator": "all 1,472 distinct pairs"
+        }
+      },
+      "unit": "distinct pairs",
+      "not_found_population": 271,
+      "papers_in_sample": 25,
+      "largest_paper_cases": 2,
+      "two_largest_papers_cases": 4,
+      "rule_agrees_with_hand": 21,
+      "rule_agrees_on_unsupported": 24
+    }
+  }
+}

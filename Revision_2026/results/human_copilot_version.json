@@ -1,0 +1,27 @@
+{
+  "papers": 30,
+  "rows": 810,
+  "dome_fields_21": {
+    "rows": 630,
+    "v0": 630,
+    "v2": 0,
+    "both": 0,
+    "neither": 0
+  },
+  "publication_fields": {
+    "rows": 180,
+    "v0": 57,
+    "v2": 3,
+    "both": 20,
+    "neither": 100
+  },
+  "all_rows": {
+    "rows": 810,
+    "v0": 687,
+    "v2": 3,
+    "both": 20,
+    "neither": 100
+  },
+  "papers_with_a_v2_only_answer": 0,
+  "papers_with_a_neither_answer": 0
+}

@@ -1,0 +1,49 @@
+{
+  "ai_ml_methods_papers": 367348,
+  "date": "2026-12-21",
+  "generated": "2026-12-21T02:29:38.305Z",
+  "schema_version": "v1.10.0",
+  "corpus_total": 876324,
+  "last_classification": {
+    "timestamp": "2026-09-15T23:21:27.743026+00:00",
+    "enriched_timestamp": "2026-12-06T01:04:55.902686+00:00"
+  },
+  "supervised_papers": 299440,
+  "papers_linked_to_dome_registry": 1190,
+  "hours_per_year": {
+    "8-hour days, 220 working days a year": 1760,
+    "non-stop, 24 hours a day, 365 days a year": 8760
+  },
+  "estimate_all_ai_ml_papers": [
+    {
+      "hours_per_paper": 1,
+      "total_hours": 367348,
+      "years_8-hour days, 220 working days a year": 208.72045454545454,
+      "years_non-stop, 24 hours a day, 365 days a year": 41.93470319634703
+    },
+    {
+      "hours_per_paper": 3,
+      "total_hours": 1102044,
+      "years_8-hour days, 220 working days a year": 626.1613636363636,
+      "years_non-stop, 24 hours a day, 365 days a year": 125.80410958904109
+    }
+  ],
+  "estimate_supervised_papers": [
+    {
+      "hours_per_paper": 1,
+      "total_hours": 299440,
+      "years_8-hour days, 220 working days a year": 170.13636363636363,
+      "years_non-stop, 24 hours a day, 365 days a year": 34.182648401826484
+    },
+    {
+      "hours_per_paper": 3,
+      "total_hours": 898320,
+      "years_8-hour days, 220 working days a year": 510.40909090909093,
+      "years_non-stop, 24 hours a day, 365 days a year": 102.54794520547945
+    }
+  ],
+  "earlier_figure": {
+    "papers": 367348,
+    "date": "2026-12-06"
+  }
+}

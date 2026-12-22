@@ -93,6 +93,18 @@ The AI methods used in this project are formally registered and described on the
 The DOME Copilot itself is developed and maintained at:
 **[DOME Copilot (GitHub): IFCA-Advanced-Computing/dome-copilot](https://github.com/IFCA-Advanced-Computing/dome-copilot)**
 
+The DOME Registry code is at:
+**[DOME Registry (GitHub): BioComputingUP/dome-registry](https://github.com/BioComputingUP/dome-registry)**
+
+## Revision 2026
+
+The folder [Revision_2026/](Revision_2026/) holds the scripts and results of the 2026 revision of the manuscript: the
+re-analyses of the existing outputs, ten repeated runs on one paper, drafts for the Registry papers that the relevance
+check refused, and three LLM judges. Its [README](Revision_2026/README.md) explains how to rerun each part and which key
+files each part needs. It links the official [DOME Registry](https://registry.dome-ml.org)
+([code](https://github.com/BioComputingUP/dome-registry)) and the
+[IFCA DOME Copilot code](https://github.com/IFCA-Advanced-Computing/dome-copilot).
+
 ## 📜 License
 
 **DOME Copilot Data Analysis** © 2026 is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

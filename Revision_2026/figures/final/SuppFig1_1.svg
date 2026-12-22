@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="451.8pt" viewBox="0 0 453.543307 451.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>DOME Copilot figure script</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 451.8 
+L 453.543307 451.8 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 90.72 30.24 
+L 90.72 421.56 
+" clip-path="url(#p3f3ee710cc)" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 90.72 421.56 
+L 447.783307 421.56 
+" clip-path="url(#p3f3ee710cc)" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 90.72 421.56 
+L 90.72 425.16 
+" clip-path="url(#p3f3ee710cc)" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 447.783307 421.56 
+L 447.783307 425.16 
+" clip-path="url(#p3f3ee710cc)" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 92.52 17.64 
+L 98.28 17.64 
+Q 100.08 17.64 100.08 15.84 
+L 100.08 10.08 
+Q 100.08 8.28 98.28 8.28 
+L 92.52 8.28 
+Q 90.72 8.28 90.72 10.08 
+L 90.72 15.84 
+Q 90.72 17.64 92.52 17.64 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #1757ac"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="103.68" y="14.770156" transform="rotate(-0 103.68 14.770156)">DOME Copilot better</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 185.13 17.64 
+L 190.89 17.64 
+Q 192.69 17.64 192.69 15.84 
+L 192.69 10.08 
+Q 192.69 8.28 190.89 8.28 
+L 185.13 8.28 
+Q 183.33 8.28 183.33 10.08 
+L 183.33 15.84 
+Q 183.33 17.64 185.13 17.64 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="196.29" y="14.770156" transform="rotate(-0 196.29 14.770156)">Tie at high quality</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 267.865 17.64 
+L 273.625 17.64 
+Q 275.425 17.64 275.425 15.84 
+L 275.425 10.08 
+Q 275.425 8.28 273.625 8.28 
+L 267.865 8.28 
+Q 266.065 8.28 266.065 10.08 
+L 266.065 15.84 
+Q 266.065 17.64 267.865 17.64 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #f47230"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="279.025" y="14.770156" transform="rotate(-0 279.025 14.770156)">Human better</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 338.1 17.64 
+L 343.86 17.64 
+Q 345.66 17.64 345.66 15.84 
+L 345.66 10.08 
+Q 345.66 8.28 343.86 8.28 
+L 338.1 8.28 
+Q 336.3 8.28 336.3 10.08 
+L 336.3 15.84 
+Q 336.3 17.64 338.1 17.64 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #757575"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="349.26" y="14.770156" transform="rotate(-0 349.26 14.770156)">Tie at low quality</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="3.6" y="39.970156" transform="rotate(-0 3.6 39.970156)">Dataset</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="55.270156" transform="rotate(-0 83.52 55.270156)">provenance</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 90.72 58.86 
+L 444.903307 58.86 
+C 446.493931 58.86 447.783307 57.570624 447.783307 55.98 
+L 447.783307 50.94 
+C 447.783307 49.349376 446.493931 48.06 444.903307 48.06 
+L 90.72 48.06 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="70.030156" transform="rotate(-0 83.52 70.030156)">splits</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 90.72 73.62 
+L 444.903307 73.62 
+C 446.493931 73.62 447.783307 72.330624 447.783307 70.74 
+L 447.783307 65.7 
+C 447.783307 64.109376 446.493931 62.82 444.903307 62.82 
+L 90.72 62.82 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="84.790156" transform="rotate(-0 83.52 84.790156)">redundancy</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 90.72 88.38 
+L 444.903307 88.38 
+C 446.493931 88.38 447.783307 87.090624 447.783307 85.5 
+L 447.783307 80.46 
+C 447.783307 78.869376 446.493931 77.58 444.903307 77.58 
+L 90.72 77.58 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #1757ac"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="99.550156" transform="rotate(-0 83.52 99.550156)">availability</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 90.72 103.14 
+L 444.903307 103.14 
+C 446.493931 103.14 447.783307 101.850624 447.783307 100.26 
+L 447.783307 95.22 
+C 447.783307 93.629376 446.493931 92.34 444.903307 92.34 
+L 90.72 92.34 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="3.6" y="119.890156" transform="rotate(-0 3.6 119.890156)">Optimization</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="135.190156" transform="rotate(-0 83.52 135.190156)">algorithm</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 90.72 138.78 
+L 444.903307 138.78 
+C 446.493931 138.78 447.783307 137.490624 447.783307 135.9 
+L 447.783307 130.86 
+C 447.783307 129.269376 446.493931 127.98 444.903307 127.98 
+L 90.72 127.98 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #1757ac"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="149.950156" transform="rotate(-0 83.52 149.950156)">meta</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 90.72 153.54 
+L 444.903307 153.54 
+C 446.493931 153.54 447.783307 152.250624 447.783307 150.66 
+L 447.783307 145.62 
+C 447.783307 144.029376 446.493931 142.74 444.903307 142.74 
+L 90.72 142.74 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #f47230"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="164.710156" transform="rotate(-0 83.52 164.710156)">encoding</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 90.72 168.3 
+L 444.903307 168.3 
+C 446.493931 168.3 447.783307 167.010624 447.783307 165.42 
+L 447.783307 160.38 
+C 447.783307 158.789376 446.493931 157.5 444.903307 157.5 
+L 90.72 157.5 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #1757ac"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="179.470156" transform="rotate(-0 83.52 179.470156)">parameters</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 90.72 183.06 
+L 444.903307 183.06 
+C 446.493931 183.06 447.783307 181.770624 447.783307 180.18 
+L 447.783307 175.14 
+C 447.783307 173.549376 446.493931 172.26 444.903307 172.26 
+L 90.72 172.26 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="194.230156" transform="rotate(-0 83.52 194.230156)">features</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 90.72 197.82 
+L 444.903307 197.82 
+C 446.493931 197.82 447.783307 196.530624 447.783307 194.94 
+L 447.783307 189.9 
+C 447.783307 188.309376 446.493931 187.02 444.903307 187.02 
+L 90.72 187.02 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="208.990156" transform="rotate(-0 83.52 208.990156)">fitting</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 90.72 212.58 
+L 444.903307 212.58 
+C 446.493931 212.58 447.783307 211.290624 447.783307 209.7 
+L 447.783307 204.66 
+C 447.783307 203.069376 446.493931 201.78 444.903307 201.78 
+L 90.72 201.78 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #1757ac"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="223.750156" transform="rotate(-0 83.52 223.750156)">regularization</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 90.72 227.34 
+L 444.903307 227.34 
+C 446.493931 227.34 447.783307 226.050624 447.783307 224.46 
+L 447.783307 219.42 
+C 447.783307 217.829376 446.493931 216.54 444.903307 216.54 
+L 90.72 216.54 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #1757ac"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="238.510156" transform="rotate(-0 83.52 238.510156)">config</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 90.72 242.1 
+L 444.903307 242.1 
+C 446.493931 242.1 447.783307 240.810624 447.783307 239.22 
+L 447.783307 234.18 
+C 447.783307 232.589376 446.493931 231.3 444.903307 231.3 
+L 90.72 231.3 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="3.6" y="258.850156" transform="rotate(-0 3.6 258.850156)">Model</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="274.150156" transform="rotate(-0 83.52 274.150156)">interpretability</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 90.72 277.74 
+L 444.903307 277.74 
+C 446.493931 277.74 447.783307 276.450624 447.783307 274.86 
+L 447.783307 269.82 
+C 447.783307 268.229376 446.493931 266.94 444.903307 266.94 
+L 90.72 266.94 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #f47230"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="288.910156" transform="rotate(-0 83.52 288.910156)">output</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 90.72 292.5 
+L 444.903307 292.5 
+C 446.493931 292.5 447.783307 291.210624 447.783307 289.62 
+L 447.783307 284.58 
+C 447.783307 282.989376 446.493931 281.7 444.903307 281.7 
+L 90.72 281.7 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="303.670156" transform="rotate(-0 83.52 303.670156)">duration</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 90.72 307.26 
+L 444.903307 307.26 
+C 446.493931 307.26 447.783307 305.970624 447.783307 304.38 
+L 447.783307 299.34 
+C 447.783307 297.749376 446.493931 296.46 444.903307 296.46 
+L 90.72 296.46 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="318.430156" transform="rotate(-0 83.52 318.430156)">availability</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 90.72 322.02 
+L 444.903307 322.02 
+C 446.493931 322.02 447.783307 320.730624 447.783307 319.14 
+L 447.783307 314.1 
+C 447.783307 312.509376 446.493931 311.22 444.903307 311.22 
+L 90.72 311.22 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #f47230"/>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="3.6" y="338.770156" transform="rotate(-0 3.6 338.770156)">Evaluation</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="354.070156" transform="rotate(-0 83.52 354.070156)">method</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 90.72 357.66 
+L 444.903307 357.66 
+C 446.493931 357.66 447.783307 356.370624 447.783307 354.78 
+L 447.783307 349.74 
+C 447.783307 348.149376 446.493931 346.86 444.903307 346.86 
+L 90.72 346.86 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="368.830156" transform="rotate(-0 83.52 368.830156)">measure</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 90.72 372.42 
+L 444.903307 372.42 
+C 446.493931 372.42 447.783307 371.130624 447.783307 369.54 
+L 447.783307 364.5 
+C 447.783307 362.909376 446.493931 361.62 444.903307 361.62 
+L 90.72 361.62 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #f47230"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="383.590156" transform="rotate(-0 83.52 383.590156)">comparison</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 90.72 387.18 
+L 444.903307 387.18 
+C 446.493931 387.18 447.783307 385.890624 447.783307 384.3 
+L 447.783307 379.26 
+C 447.783307 377.669376 446.493931 376.38 444.903307 376.38 
+L 90.72 376.38 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="398.350156" transform="rotate(-0 83.52 398.350156)">confidence</text>
+   </g>
+   <g id="patch_25">
+    <path d="M 90.72 401.94 
+L 444.903307 401.94 
+C 446.493931 401.94 447.783307 400.650624 447.783307 399.06 
+L 447.783307 394.02 
+C 447.783307 392.429376 446.493931 391.14 444.903307 391.14 
+L 90.72 391.14 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="83.52" y="413.110156" transform="rotate(-0 83.52 413.110156)">availability</text>
+   </g>
+   <g id="patch_26">
+    <path d="M 90.72 416.7 
+L 444.903307 416.7 
+C 446.493931 416.7 447.783307 415.410624 447.783307 413.82 
+L 447.783307 408.78 
+C 447.783307 407.189376 446.493931 405.9 444.903307 405.9 
+L 90.72 405.9 
+z
+" clip-path="url(#p3f3ee710cc)" style="fill: #6aabf1"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #666666" x="90.72" y="432.392813" transform="rotate(-0 90.72 432.392813)">0</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #666666" x="447.783307" y="432.392813" transform="rotate(-0 447.783307 432.392813)">1</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #666666" x="269.251654" y="445.715156" transform="rotate(-0 269.251654 445.715156)">Number of publications</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="55.270156" transform="rotate(-0 95.76 55.270156)">Tie at high quality</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="70.030156" transform="rotate(-0 95.76 70.030156)">Tie at high quality</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #ffffff" x="95.76" y="84.790156" transform="rotate(-0 95.76 84.790156)">DOME Copilot better</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="99.550156" transform="rotate(-0 95.76 99.550156)">Tie at high quality</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #ffffff" x="95.76" y="135.190156" transform="rotate(-0 95.76 135.190156)">DOME Copilot better</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="149.950156" transform="rotate(-0 95.76 149.950156)">Human better</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #ffffff" x="95.76" y="164.710156" transform="rotate(-0 95.76 164.710156)">DOME Copilot better</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="179.470156" transform="rotate(-0 95.76 179.470156)">Tie at high quality</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="194.230156" transform="rotate(-0 95.76 194.230156)">Tie at high quality</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #ffffff" x="95.76" y="208.990156" transform="rotate(-0 95.76 208.990156)">DOME Copilot better</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #ffffff" x="95.76" y="223.750156" transform="rotate(-0 95.76 223.750156)">DOME Copilot better</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="238.510156" transform="rotate(-0 95.76 238.510156)">Tie at high quality</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="274.150156" transform="rotate(-0 95.76 274.150156)">Human better</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="288.910156" transform="rotate(-0 95.76 288.910156)">Tie at high quality</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="303.670156" transform="rotate(-0 95.76 303.670156)">Tie at high quality</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="318.430156" transform="rotate(-0 95.76 318.430156)">Human better</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="354.070156" transform="rotate(-0 95.76 354.070156)">Tie at high quality</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="368.830156" transform="rotate(-0 95.76 368.830156)">Human better</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="383.590156" transform="rotate(-0 95.76 383.590156)">Tie at high quality</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="398.350156" transform="rotate(-0 95.76 398.350156)">Tie at high quality</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="95.76" y="413.110156" transform="rotate(-0 95.76 413.110156)">Tie at high quality</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3f3ee710cc">
+   <rect x="0" y="0" width="453.543307" height="451.8"/>
+  </clipPath>
+ </defs>
+</svg>

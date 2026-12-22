@@ -1,0 +1,252 @@
+{
+  "paper": "PMC8371605",
+  "doi": "10.1038/s41586-021-03819-2",
+  "input_files": [
+    "PMC8371605_main.pdf",
+    "41586_2021_3819_MOESM1_ESM.pdf",
+    "41586_2021_3819_MOESM2_ESM.pdf"
+  ],
+  "max_parallel_runs": 2,
+  "runs": [
+    {
+      "run": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:09:09+00:00",
+          "end": "2026-12-21T21:14:00+00:00",
+          "seconds": 291.0,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:09:09+00:00",
+      "end": "2026-12-21T21:14:00+00:00",
+      "seconds": 291.0,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 291.0
+    },
+    {
+      "run": 2,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:14:40+00:00",
+          "end": "2026-12-21T21:19:15+00:00",
+          "seconds": 275.1,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:14:40+00:00",
+      "end": "2026-12-21T21:19:15+00:00",
+      "seconds": 275.1,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 275.2
+    },
+    {
+      "run": 3,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:14:40+00:00",
+          "end": "2026-12-21T21:23:38+00:00",
+          "seconds": 538.0,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:14:40+00:00",
+      "end": "2026-12-21T21:23:38+00:00",
+      "seconds": 538.0,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 538.0
+    },
+    {
+      "run": 4,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:19:15+00:00",
+          "end": "2026-12-21T21:28:12+00:00",
+          "seconds": 536.7,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:19:15+00:00",
+      "end": "2026-12-21T21:28:12+00:00",
+      "seconds": 536.7,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 536.8
+    },
+    {
+      "run": 5,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:23:38+00:00",
+          "end": "2026-12-21T21:33:00+00:00",
+          "seconds": 561.9,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:23:38+00:00",
+      "end": "2026-12-21T21:33:00+00:00",
+      "seconds": 561.9,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 561.9
+    },
+    {
+      "run": 6,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:28:12+00:00",
+          "end": "2026-12-21T21:37:36+00:00",
+          "seconds": 563.8,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:28:12+00:00",
+      "end": "2026-12-21T21:37:36+00:00",
+      "seconds": 563.8,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 563.9
+    },
+    {
+      "run": 7,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:33:00+00:00",
+          "end": "2026-12-21T21:42:15+00:00",
+          "seconds": 555.1,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:33:00+00:00",
+      "end": "2026-12-21T21:42:15+00:00",
+      "seconds": 555.1,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 555.1
+    },
+    {
+      "run": 8,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:37:36+00:00",
+          "end": "2026-12-21T21:46:37+00:00",
+          "seconds": 541.4,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:37:36+00:00",
+      "end": "2026-12-21T21:46:37+00:00",
+      "seconds": 541.4,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 541.4
+    },
+    {
+      "run": 9,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:42:15+00:00",
+          "end": "2026-12-21T21:50:59+00:00",
+          "seconds": 523.7,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:42:15+00:00",
+      "end": "2026-12-21T21:50:59+00:00",
+      "seconds": 523.7,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 523.7
+    },
+    {
+      "run": 10,
+      "attempts": [
+        {
+          "attempt": 1,
+          "start": "2026-12-21T21:46:37+00:00",
+          "end": "2026-12-21T21:55:31+00:00",
+          "seconds": 533.4,
+          "success": true,
+          "error": null,
+          "n_outputs": 30,
+          "filled_all": 29,
+          "filled_dome21": 21
+        }
+      ],
+      "success": true,
+      "start": "2026-12-21T21:46:37+00:00",
+      "end": "2026-12-21T21:55:31+00:00",
+      "seconds": 533.4,
+      "n_outputs": 30,
+      "filled_dome21": 21,
+      "retries": 0,
+      "wall_seconds": 533.4
+    }
+  ]
+}
