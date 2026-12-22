@@ -47,9 +47,10 @@ def similarity(a, b):
     return difflib.SequenceMatcher(None, a[:400], b[:400]).ratio() if len(a) >= 8 and len(b) >= 8 else None
 
 
-def compute():
-    """Return (rows, summary): one row per paper and field, and the per-paper summary with the flagged papers."""
-    ev = pd.read_csv(EVAL, sep="\t", dtype=str, keep_default_na=False)
+def compute(eval_path=EVAL):
+    """Return (rows, summary): one row per paper and field, and the per-paper summary with the flagged papers.
+    eval_path: the rating file to check (default the original evaluation_results.tsv)."""
+    ev = pd.read_csv(eval_path, sep="\t", dtype=str, keep_default_na=False)
     ev = ev[(ev.Rank != "") & ~ev.Field.str.startswith("publication/")]
     entries = json.loads(REVIEWS.read_text())
     own = {e["publication"]["pmcid"]: e for e in entries if isinstance(e["publication"].get("pmcid"), str)}
@@ -96,22 +97,23 @@ def compute():
     return rows, summary
 
 
-def data_check_md(summary, heading="## Data check", detail=False):
+def data_check_md(summary, heading="## Data check", detail=False, file_label="evaluation_results.tsv"):
     """The Data check section: match counts for all papers, the flagged papers and the entries that best match their text.
 
     detail=False is the short form repeated in results/human28.md; detail=True adds the top matching entries per flagged paper."""
     P = {r["pmcid"]: r for r in summary["papers"]}
     n = summary["n_papers"]; fields = summary["papers"][0]["fields"]
     out = [heading, "",
-           f"Test: is the human text in `evaluation_results.tsv` equal to the paper's own entry in `DOME_Registry_Human_Reviews_258_20260205.json` "
+           f"Test: is the human text in `{file_label}` equal to the paper's own entry in `DOME_Registry_Human_Reviews_258_20260205.json` "
            f"(identical after trimming and collapsing white space; an empty field equals an empty field)? "
            f"{summary['papers_matching_all_fields']} of {n} papers match in all {fields} fields. Papers with fewer matches:", ""]
     low = sorted((r for r in P.values() if r["exact_matches"] < r["fields"]), key=lambda r: r["exact_matches"])
     out.append(md_table(["PMCID", "Title", f"Fields equal (of {fields})", "Empty in file, filled in entry", "Filled in file, empty in entry", "Both filled, different", "Flagged"],
                         [[r["pmcid"], (r["title"] or "")[:70], r["exact_matches"], r["empty_in_file_filled_in_entry"], r["filled_in_file_empty_in_entry"],
                           r["differ_both_filled"], "yes" if r["flagged"] else "no"] for r in low]))
-    out += ["", f"A paper is flagged when {summary['flag_rule'].split(' when ')[-1] if ' when ' in summary['flag_rule'] else summary['flag_rule']}. "
-            "The flagged papers have human text that is about other papers:", ""]
+    rule = summary['flag_rule'].split(' when ')[-1] if ' when ' in summary['flag_rule'] else summary['flag_rule']
+    out += ["", f"A paper is flagged when {rule}. " + ("The flagged papers have human text that is about other papers:"
+            if summary["flagged"] else "No paper is flagged."), ""]
     for pmcid in summary["flagged"]:
         r = P[pmcid]; best = r["best_matching_other_entries"][0]
         start = squeeze(r["file_provenance_starts"])[:100]

@@ -64,3 +64,4 @@
 {"time": "2026-12-22T07:37:28Z", "openrouter_true_delta": 0.26011, "openrouter_ledger": 8.88816, "deepseek_balance": null, "deepseek_direct_ledger": 0.56511}
 {"time": "2026-12-22T07:38:51Z", "openrouter_true_delta": 0.54971, "openrouter_ledger": 9.0855, "deepseek_balance": null, "deepseek_direct_ledger": 0.56511}
 {"time": "2026-12-22T07:39:55Z", "openrouter_true_delta": 0.58778, "openrouter_ledger": 9.11397, "deepseek_balance": null, "deepseek_direct_ledger": 0.56511}
+{"time": "2026-12-22T12:20:52Z", "openrouter_true_delta": 8.65112, "openrouter_ledger": 9.20236, "deepseek_balance": 8.44, "deepseek_direct_ledger": 0.56511}

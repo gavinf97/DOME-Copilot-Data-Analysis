@@ -16,7 +16,7 @@ Gates: pilot (every reply parses, cost per call within 1.3 times the estimate in
 
 Prompt: paper text first (pdftotext of main paper and supplements, cut at 200,000 characters), then the rules, then the 21 fields with their DOME questions and answers A and B stripped of Markdown. Sides are random per paper (seed 20261221); the source of each answer is never named and Gavin's comments are never shown. Four verdicts as in Table 2 (A_BETTER, B_BETTER, TIE_HIGH, TIE_LOW) plus unsupported_A and unsupported_B per field. Up to four attempts on a reply that fails validation or on an HTTP 429 rate limit.
 
-Human side: for the prototype comparison, the exact values in Gavin's rating TSV for the 28 valid papers. For PMC2752621 and PMC3967921 the TSV human side is another paper's text, so their prototype comparison uses their own registry entry (the same source as the final-system comparison). For the final system, the published registry entry (DOME_Registry_Human_Reviews_258_20260205.json, matched by PMCID). Judge-based prototype results therefore cover all 30 papers (_p30). Agreement with Gavin's ratings uses the 28 valid papers (_p28), because Gavin's ratings for those two papers were made against the old human text.
+Human side: for the prototype comparison, the exact values in Gavin's rating TSV for the 28 valid papers. For PMC2752621 and PMC3967921 the TSV human side is another paper's text, so their prototype comparison uses their own registry entry (the same source as the final-system comparison). For the final system, the published registry entry (DOME_Registry_Human_Reviews_258_20260205.json, matched by PMCID). Judge-based prototype results therefore cover all 30 papers (_p30). Gavin's ratings for those two papers were first made against the old human text; he re-rated both against their own registry entries on 22 Dec 2026 (Revision_2026/rerate), so agreement with Gavin also covers all 30 papers (_p30), and _p28 leaves the two papers out as a sensitivity analysis.
 
 Baseline before the first call of the study (2026-12-21T21:15:32Z): OpenRouter key usage 0.011547956 USD, DeepSeek balance 9.37 USD.
 
@@ -32,9 +32,9 @@ spend.py reads the OpenRouter key from the file named by OPENROUTER_API_KEY_FILE
 
 | Stage | Judge | Calls (attempts) | Route(s) | Provider(s) | USD |
 |---|---|---|---|---|---|
-| flash_gateoff | DeepSeek V4 Flash | 28 | openrouter | Cohere | 0.1057 |
-| flash_gateoff | GLM 5.3 Flash | 29 | openrouter | Wafer | 0.0909 |
-| flash_gateoff | GPT-5.6 Luna | 28 | openrouter | OpenAI | 0.4070 |
+| flash_gateoff | DeepSeek V4 Flash | 32 | openrouter | Cohere | 0.1212 |
+| flash_gateoff | GLM 5.3 Flash | 33 | openrouter | Wafer | 0.1040 |
+| flash_gateoff | GPT-5.6 Luna | 32 | openrouter | OpenAI | 0.4667 |
 | flash_pilot | DeepSeek V4 Flash | 3 | openrouter | Cohere | 0.0091 |
 | flash_pilot | GLM 5.3 Flash | 7 | openrouter | Wafer | 0.0104 |
 | flash_pilot | GPT-5.6 Luna | 3 | openrouter | OpenAI | 0.0356 |
@@ -48,9 +48,9 @@ spend.py reads the OpenRouter key from the file named by OPENROUTER_API_KEY_FILE
 | flash_stage2 | GLM 5.3 Flash | 175 | openrouter | Wafer | 0.3358 |
 | flash_stage2 | GPT-5.6 Luna | 172 | openrouter | OpenAI | 1.4610 |
 
-Total 4.4109 USD: OpenRouter 4.4109, DeepSeek direct 0.0000.
+Total 4.4993 USD: OpenRouter 4.4993, DeepSeek direct 0.0000.
 
-Attempt statuses: {'http_error': 17, 'ok': 978, 'parse_fail': 34}.
+Attempt statuses: {'http_error': 17, 'ok': 990, 'parse_fail': 34}.
 Calls that failed for good: 0 ({}).
 
 ## Files

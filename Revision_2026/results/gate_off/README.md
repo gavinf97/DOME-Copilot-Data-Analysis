@@ -29,3 +29,7 @@ Two papers that the final system answered in March (PMC10316696, PMC10603766) we
 - mean ROUGE-L F1 0.694
 
 Ten runs of the official Copilot on the AlphaFold 2 paper differ from each other by 0.319 and 0.717, and from the earlier final-system output by 0.372 and 0.672. The gate-off drafts therefore differ from the March outputs about as much as two runs of the same system do.
+
+## Redo of three drafts (22 December 2026, afternoon)
+
+The PDF reader in this environment (pypdf 6.21.4) has a cap of 2,000,000 tokens per content stream and skipped the main PDF of PMC11258913, PMC12056507 and PMC12153353, so their first gate-off drafts were made without the main text. The caps are now raised tenfold (raise_pypdf_caps in rerun/gate_off_runs.py), and the three drafts were made again with the same code, models and inputs; no PDF was skipped. Their 12 judge calls were made again in stage flash_gateoff with the same prompt, judges and settings (0.0884 USD). The first drafts and their verdicts are kept outside the repository. No other gate-off draft lost a file.

@@ -28,7 +28,7 @@ NUMBERS = ROOT / "numbers.tsv"
 TOKEN = re.compile(r"⟦([^⟧|]+)(?:\|([^⟧]+))?⟧")
 KEY = re.compile(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+$")
 # The paper's short key prefixes and the result files their values come from.
-FAMILY = {"h": ("human28",), "h30": ("human30",), "ex": ("human28", "human30"), "g": ("gate",), "u": ("urls",),
+FAMILY = {"h": ("human30_corrected", "rerate/"), "h28": ("human28",), "h30": ("human30",), "ex": ("human28", "human30"), "g": ("gate",), "u": ("urls",),
           "x": ("extraction",), "s": ("supplements",), "p": ("v0v2",), "obs": ("observatory",),
           "hc": ("human_side_check",), "j": ("results/judges/",), "r": ("results/rerun/", "raw/rerun"),
           "reg": (), "s2": (), "s3": ()}

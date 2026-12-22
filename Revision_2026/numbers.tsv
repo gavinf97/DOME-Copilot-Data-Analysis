@@ -48,60 +48,107 @@ h30.clmm_p_copilot_typical_pct	61.6	stats/human30.py	results/human30.json
 h30.clmm_aic	1081.6	stats/human30.py	results/human30.json
 h30.mde_dz	0.523	stats/human30.py	results/human30.json
 h30.observed_dz	2.224	stats/human30.py	results/human30.json
-h.n_papers	28	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.n_ratings	588	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.copilot_better_n	343	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.copilot_better_pct	58.3	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.copilot_better_wilson95	54.3 to 62.3	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.copilot_better_cluster_ci95	53.1 to 63.8	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.human_better_n	65	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.human_better_pct	11.1	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.human_better_wilson95	8.8 to 13.8	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.ties_n	180	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.ties_pct	30.6	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.tie_high_n	120	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.tie_high_pct	20.4	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.tie_high_wilson95	17.3 to 23.9	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.tie_low_n	60	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.tie_low_pct	10.2	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.tie_low_wilson95	8.0 to 12.9	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.mean_preference	0.473	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.mean_preference_cluster_ci95	0.395 to 0.551	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.sufficiency_n	463	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.sufficiency_pct	78.7	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.sufficiency_wilson95	75.3 to 81.9	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.sufficiency_cluster_ci95	73.6 to 83.7	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.sufficiency_excl_low_ties_pct	87.7	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.sufficiency_excl_low_ties_wilson95	84.6 to 90.2	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.sign_test_p	1.02e-46	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.ttest_p	1.59e-51	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.paper_mean_preference_sd	0.218	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.paper_mean_min	-0.048	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.paper_mean_max	0.857	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.papers_above_zero	27	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.wilcoxon_W	1.0	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.wilcoxon_p	4.13e-06	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.fields_sig_raw	14	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.fields_sig_bh	13	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.fields_sig_holm	12	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_threshold_human_tie	-2.466	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_threshold_tie_copilot	-0.417	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_se_human_tie	0.267	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_se_tie_copilot	0.239	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_var_paper	0.328	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_var_field	0.759	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_p_copilot_marginal_pct	58.5	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_p_tie_marginal_pct	30.5	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_p_human_marginal_pct	11.0	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_p_copilot_typical_pct	60.3	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.clmm_aic	1025.3	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.mde_dz	0.542	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.observed_dz	2.165	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.excluded_papers	2	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.excluded_ratings	42	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.excluded_copilot_better	32	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.excluded_human_better	2	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
-h.excluded_ties	8	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h.n_papers	30	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.n_ratings	630	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.copilot_better_n	360	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.copilot_better_pct	57.1	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.copilot_better_wilson95	53.2 to 61.0	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.copilot_better_cluster_ci95	51.9 to 62.5	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.human_better_n	70	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.human_better_pct	11.1	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.human_better_wilson95	8.9 to 13.8	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.ties_n	200	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.ties_pct	31.7	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.tie_high_n	136	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.tie_high_pct	21.6	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.tie_high_wilson95	18.6 to 25.0	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.tie_low_n	64	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.tie_low_pct	10.2	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.tie_low_wilson95	8.0 to 12.8	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.mean_preference	0.460	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.mean_preference_cluster_ci95	0.383 to 0.537	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.sufficiency_n	496	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.sufficiency_pct	78.7	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.sufficiency_wilson95	75.4 to 81.7	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.sufficiency_cluster_ci95	74.0 to 83.3	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.sufficiency_excl_low_ties_pct	87.6	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.sufficiency_excl_low_ties_wilson95	84.7 to 90.1	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.sign_test_p	4.30e-48	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.ttest_p	9.65e-53	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.paper_mean_preference_sd	0.219	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.paper_mean_min	-0.048	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.paper_mean_max	0.857	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.papers_above_zero	29	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.wilcoxon_W	1.0	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.wilcoxon_p	1.87e-06	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.fields_sig_raw	15	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.fields_sig_bh	15	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.fields_sig_holm	12	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_threshold_human_tie	-2.440	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_threshold_tie_copilot	-0.352	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_se_human_tie	0.256	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_se_tie_copilot	0.229	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_var_paper	0.336	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_var_field	0.697	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_p_copilot_marginal_pct	57.3	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_p_tie_marginal_pct	31.6	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_p_human_marginal_pct	11.1	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_p_copilot_typical_pct	58.7	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.clmm_aic	1110.7	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.mde_dz	0.523	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h.observed_dz	2.100	stats/human30.py --source corrected --tag human30_corrected	results/human30_corrected.json
+h28.n_papers	28	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.n_ratings	588	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.copilot_better_n	343	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.copilot_better_pct	58.3	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.copilot_better_wilson95	54.3 to 62.3	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.copilot_better_cluster_ci95	53.1 to 63.8	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.human_better_n	65	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.human_better_pct	11.1	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.human_better_wilson95	8.8 to 13.8	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.ties_n	180	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.ties_pct	30.6	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.tie_high_n	120	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.tie_high_pct	20.4	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.tie_high_wilson95	17.3 to 23.9	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.tie_low_n	60	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.tie_low_pct	10.2	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.tie_low_wilson95	8.0 to 12.9	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.mean_preference	0.473	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.mean_preference_cluster_ci95	0.395 to 0.551	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.sufficiency_n	463	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.sufficiency_pct	78.7	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.sufficiency_wilson95	75.3 to 81.9	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.sufficiency_cluster_ci95	73.6 to 83.7	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.sufficiency_excl_low_ties_pct	87.7	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.sufficiency_excl_low_ties_wilson95	84.6 to 90.2	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.sign_test_p	1.02e-46	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.ttest_p	1.59e-51	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.paper_mean_preference_sd	0.218	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.paper_mean_min	-0.048	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.paper_mean_max	0.857	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.papers_above_zero	27	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.wilcoxon_W	1.0	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.wilcoxon_p	4.13e-06	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.fields_sig_raw	14	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.fields_sig_bh	13	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.fields_sig_holm	12	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_threshold_human_tie	-2.466	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_threshold_tie_copilot	-0.417	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_se_human_tie	0.267	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_se_tie_copilot	0.239	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_var_paper	0.328	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_var_field	0.759	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_p_copilot_marginal_pct	58.5	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_p_tie_marginal_pct	30.5	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_p_human_marginal_pct	11.0	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_p_copilot_typical_pct	60.3	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.clmm_aic	1025.3	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.mde_dz	0.542	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h28.observed_dz	2.165	stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28	results/human28.json
+h.rerated_papers	2	rerate/setup_rerate.py, rerate/merge_rerate.py	rerate/rerate_results.tsv
+h.rerated_fields	42	rerate/setup_rerate.py, rerate/merge_rerate.py	rerate/rerate_results.tsv
+h.rerated_kept_fields	0	rerate/setup_rerate.py, rerate/merge_rerate.py	rerate/rerate_results.tsv
 h30.claimed_table_rows_differing	0	stats/human30.py	results/human30.json
 h30.claimed_fields_sig_bh	16	stats/human30.py	results/human30.json
 h30.claimed_fields_sig_holm	13	stats/human30.py	results/human30.json
@@ -392,6 +439,51 @@ obs.curation.supervised.1h.years_nonstop	34.2	stats/observatory_curation.py	resu
 obs.curation.supervised.3h.hours	898320	stats/observatory_curation.py	results/observatory_count.json
 obs.curation.supervised.3h.years_8h_days	510.4	stats/observatory_curation.py	results/observatory_count.json
 obs.curation.supervised.3h.years_nonstop	102.5	stats/observatory_curation.py	results/observatory_count.json
+v0_vs_gavin.dsflash.both.raw_agreement_p30	0.4762	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.both.kappa_linear_p30	0.2375	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.both.kappa_quadratic_p30	0.2356	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.both.kappa_unweighted_p30	0.2389	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.both.kappa_wtl_p30	0.2604	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.both.raw_agreement_p30	0.5103	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_linear_p30	0.208	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_quadratic_p30	0.2072	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_unweighted_p30	0.2182	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_wtl_p30	0.2063	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.raw_agreement_p30	0.5794	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_linear_p30	0.278	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_quadratic_p30	0.2645	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_unweighted_p30	0.2993	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_wtl_p30	0.2932	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.primary.raw_agreement_p30	0.481	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.primary.kappa_linear_p30	0.2551	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.primary.kappa_quadratic_p30	0.2597	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.primary.kappa_unweighted_p30	0.2486	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.primary.kappa_wtl_p30	0.2688	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.raw_agreement_p30	0.5111	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_linear_p30	0.2056	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_quadratic_p30	0.2044	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_unweighted_p30	0.2181	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_wtl_p30	0.2026	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.raw_agreement_p30	0.5635	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_linear_p30	0.2573	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_quadratic_p30	0.2494	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_unweighted_p30	0.2714	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_wtl_p30	0.2695	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.other.raw_agreement_p30	0.4714	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.other.kappa_linear_p30	0.2194	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.other.kappa_quadratic_p30	0.2106	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.other.kappa_unweighted_p30	0.2291	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.dsflash.other.kappa_wtl_p30	0.252	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.other.raw_agreement_p30	0.5095	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_linear_p30	0.2104	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_quadratic_p30	0.21	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_unweighted_p30	0.2183	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_wtl_p30	0.21	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.raw_agreement_p30	0.5952	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_linear_p30	0.2985	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_quadratic_p30	0.2794	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_unweighted_p30	0.3271	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_wtl_p30	0.3168	judges/analyse.py	results/judges/agreement_vs_gavin.md
 v0_vs_gavin.dsflash.both.raw_agreement_p28	0.4762	judges/analyse.py	results/judges/agreement_vs_gavin.md
 v0_vs_gavin.dsflash.both.kappa_linear_p28	0.2405	judges/analyse.py	results/judges/agreement_vs_gavin.md
 v0_vs_gavin.dsflash.both.kappa_quadratic_p28	0.2375	judges/analyse.py	results/judges/agreement_vs_gavin.md
@@ -439,13 +531,13 @@ v0_vs_gavin.glmflash.other.kappa_unweighted_p28	0.3215	judges/analyse.py	results
 v0_vs_gavin.glmflash.other.kappa_wtl_p28	0.3123	judges/analyse.py	results/judges/agreement_vs_gavin.md
 v0_panel.fleiss_kappa_3judges_p30	0.3191	judges/analyse.py	results/judges/agreement_vs_gavin.md
 v0_panel.kripp_alpha_ordinal_3judges_p30	0.3484	judges/analyse.py	results/judges/agreement_vs_gavin.md
-v0_panel.kripp_alpha_ordinal_with_gavin_p30	0.3012	judges/analyse.py	results/judges/agreement_vs_gavin.md
-v0_panel.majority_vs_gavin_kappa_linear_p30	0.317	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_panel.kripp_alpha_ordinal_with_gavin_p30	0.3027	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v0_panel.majority_vs_gavin_kappa_linear_p30	0.3268	judges/analyse.py	results/judges/agreement_vs_gavin.md
 v0_panel.no_majority_pairs_p30	54	judges/analyse.py	results/judges/agreement_vs_gavin.md
-v0_rates.gavin.copilot_win_rate_p30	0.5833	judges/analyse.py	results/judges/rates.tsv
-v0_rates.gavin.human_win_rate_p30	0.1105	judges/analyse.py	results/judges/rates.tsv
-v0_rates.gavin.mean_preference_p30	0.4728	judges/analyse.py	results/judges/rates.tsv
-v0_rates.gavin.sufficiency_rate_p30	0.7874	judges/analyse.py	results/judges/rates.tsv
+v0_rates.gavin.copilot_win_rate_p30	0.5714	judges/analyse.py	results/judges/rates.tsv
+v0_rates.gavin.human_win_rate_p30	0.1111	judges/analyse.py	results/judges/rates.tsv
+v0_rates.gavin.mean_preference_p30	0.4603	judges/analyse.py	results/judges/rates.tsv
+v0_rates.gavin.sufficiency_rate_p30	0.7873	judges/analyse.py	results/judges/rates.tsv
 v0_rates.dsflash.copilot_win_rate_p30	0.3778	judges/analyse.py	results/judges/rates.tsv
 v0_rates.dsflash.human_win_rate_p30	0.3238	judges/analyse.py	results/judges/rates.tsv
 v0_rates.dsflash.mean_preference_p30	0.054	judges/analyse.py	results/judges/rates.tsv
@@ -488,15 +580,15 @@ v0_rates.majority.human_win_rate_p28	0.2929	judges/analyse.py	results/judges/rat
 v0_rates.majority.mean_preference_p28	0.2817	judges/analyse.py	results/judges/rates.tsv
 v0_rates.majority.sufficiency_rate_p28	0.694	judges/analyse.py	results/judges/rates.tsv
 order_swap.dsflash.v0_vs_human.consistency_p30	0.6508	judges/analyse.py	results/judges/order_swap.tsv
-order_swap.dsflash.v2_vs_human.consistency_p30	0.754	judges/analyse.py	results/judges/order_swap.tsv
+order_swap.dsflash.v2_vs_human.consistency_p30	0.7571	judges/analyse.py	results/judges/order_swap.tsv
 order_swap.luna.v0_vs_human.consistency_p30	0.7524	judges/analyse.py	results/judges/order_swap.tsv
-order_swap.luna.v2_vs_human.consistency_p30	0.7286	judges/analyse.py	results/judges/order_swap.tsv
+order_swap.luna.v2_vs_human.consistency_p30	0.7333	judges/analyse.py	results/judges/order_swap.tsv
 order_swap.glmflash.v0_vs_human.consistency_p30	0.7952	judges/analyse.py	results/judges/order_swap.tsv
 order_swap.glmflash.v2_vs_human.consistency_p30	0.8492	judges/analyse.py	results/judges/order_swap.tsv
 order_swap.dsflash.v0_vs_human.consistency_p28	0.6531	judges/analyse.py	results/judges/order_swap.tsv
-order_swap.dsflash.v2_vs_human.consistency_p28	0.7568	judges/analyse.py	results/judges/order_swap.tsv
+order_swap.dsflash.v2_vs_human.consistency_p28	0.7602	judges/analyse.py	results/judges/order_swap.tsv
 order_swap.luna.v0_vs_human.consistency_p28	0.7466	judges/analyse.py	results/judges/order_swap.tsv
-order_swap.luna.v2_vs_human.consistency_p28	0.7262	judges/analyse.py	results/judges/order_swap.tsv
+order_swap.luna.v2_vs_human.consistency_p28	0.7313	judges/analyse.py	results/judges/order_swap.tsv
 order_swap.glmflash.v0_vs_human.consistency_p28	0.7925	judges/analyse.py	results/judges/order_swap.tsv
 order_swap.glmflash.v2_vs_human.consistency_p28	0.8537	judges/analyse.py	results/judges/order_swap.tsv
 unsupported.dsflash.v0_vs_human.copilot_p30	0.1524	judges/analyse.py	results/judges/unsupported.tsv
@@ -511,68 +603,72 @@ unsupported.luna.v0_vs_human.copilot_p28	0.5816	judges/analyse.py	results/judges
 unsupported.luna.v0_vs_human.human_p28	0.2874	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.glmflash.v0_vs_human.copilot_p28	0.2602	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.glmflash.v0_vs_human.human_p28	0.1616	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.dsflash.v2_vs_human.copilot_heldout	0.1009	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.dsflash.v2_vs_human.copilot_heldout	0.1017	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.dsflash.v2_vs_human.human_heldout	0.0712	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.luna.v2_vs_human.copilot_heldout	0.3435	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.luna.v2_vs_human.human_heldout	0.3802	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.glmflash.v2_vs_human.copilot_heldout	0.224	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.luna.v2_vs_human.copilot_heldout	0.3423	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.luna.v2_vs_human.human_heldout	0.3805	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.glmflash.v2_vs_human.copilot_heldout	0.2237	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.glmflash.v2_vs_human.human_heldout	0.2369	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.dsflash.v2_vs_human.copilot	0.1068	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.dsflash.v2_vs_human.copilot	0.1077	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.dsflash.v2_vs_human.human	0.0701	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.luna.v2_vs_human.copilot	0.3443	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.luna.v2_vs_human.human	0.3758	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.glmflash.v2_vs_human.copilot	0.2244	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.luna.v2_vs_human.copilot	0.3432	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.luna.v2_vs_human.human	0.376	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.glmflash.v2_vs_human.copilot	0.2231	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.glmflash.v2_vs_human.human	0.2323	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.mean3.v0_vs_human.copilot_p30	0.3296	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.mean3.v0_vs_human.human_p30	0.1714	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.mean3.v0_vs_human.copilot_p28	0.3339	judges/analyse.py	results/judges/unsupported.tsv
 unsupported.mean3.v0_vs_human.human_p28	0.1616	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.mean3.v2_vs_human.copilot_heldout	0.2228	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.mean3.v2_vs_human.human_heldout	0.2294	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.mean3.v2_vs_human.copilot	0.2252	judges/analyse.py	results/judges/unsupported.tsv
-unsupported.mean3.v2_vs_human.human	0.2261	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.mean3.v2_vs_human.copilot_heldout	0.2226	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.mean3.v2_vs_human.human_heldout	0.2295	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.mean3.v2_vs_human.copilot	0.2247	judges/analyse.py	results/judges/unsupported.tsv
+unsupported.mean3.v2_vs_human.human	0.2262	judges/analyse.py	results/judges/unsupported.tsv
 judged.n_heldout	192	judges/analyse.py	results/judges/per_field_heldout.tsv
 judged.n_gate_off	24	judges/analyse.py	results/gate_off/runs.csv
 judged.n_text_cut	52	judges/analyse.py	results/judges/cost_estimate.md
-v2_rates.heldout.dsflash.copilot_win_rate	0.4127	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.dsflash.human_win_rate	0.2287	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.dsflash.mean_preference	0.184	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.dsflash.copilot_win_rate	0.412	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.dsflash.human_win_rate	0.2282	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.dsflash.mean_preference	0.1838	judges/analyse.py	results/judges/rates.tsv
 v2_rates.heldout.dsflash.sufficiency_rate	0.6562	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.luna.copilot_win_rate	0.6131	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.luna.human_win_rate	0.22	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.luna.mean_preference	0.3931	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.luna.sufficiency_rate	0.7262	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.glmflash.copilot_win_rate	0.5623	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.glmflash.human_win_rate	0.2401	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.glmflash.mean_preference	0.3222	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.glmflash.sufficiency_rate	0.7319	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.majority.copilot_win_rate	0.5925	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.majority.human_win_rate	0.2214	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.majority.mean_preference	0.371	judges/analyse.py	results/judges/rates.tsv
-v2_rates.heldout.majority.sufficiency_rate	0.7531	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.dsflash.copilot_win_rate	0.4095	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.dsflash.human_win_rate	0.2306	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.luna.copilot_win_rate	0.6119	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.luna.human_win_rate	0.2205	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.luna.mean_preference	0.3914	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.luna.sufficiency_rate	0.7252	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.glmflash.copilot_win_rate	0.5625	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.glmflash.human_win_rate	0.2393	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.glmflash.mean_preference	0.3232	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.glmflash.sufficiency_rate	0.7326	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.majority.copilot_win_rate	0.5922	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.majority.human_win_rate	0.2206	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.majority.mean_preference	0.3716	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.majority.sufficiency_rate	0.7536	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.majority.sufficiency_rate_all_fields	0.6972	judges/analyse.py	results/judges/rates.tsv
+v2_rates.heldout.majority.sufficiency_rate_vote	0.7436	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.dsflash.copilot_win_rate	0.4091	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.dsflash.human_win_rate	0.2302	judges/analyse.py	results/judges/rates.tsv
 v2_rates.judged.dsflash.mean_preference	0.1789	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.dsflash.sufficiency_rate	0.6585	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.luna.copilot_win_rate	0.61	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.luna.human_win_rate	0.2231	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.luna.mean_preference	0.387	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.luna.sufficiency_rate	0.7227	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.glmflash.copilot_win_rate	0.5624	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.glmflash.human_win_rate	0.2377	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.glmflash.mean_preference	0.3248	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.glmflash.sufficiency_rate	0.7334	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.majority.copilot_win_rate	0.5892	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.majority.human_win_rate	0.2211	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.majority.mean_preference	0.3681	judges/analyse.py	results/judges/rates.tsv
-v2_rates.judged.majority.sufficiency_rate	0.7522	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.dsflash.sufficiency_rate	0.657	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.luna.copilot_win_rate	0.6088	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.luna.human_win_rate	0.2233	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.luna.mean_preference	0.3855	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.luna.sufficiency_rate	0.722	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.glmflash.copilot_win_rate	0.5628	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.glmflash.human_win_rate	0.237	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.glmflash.mean_preference	0.3258	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.glmflash.sufficiency_rate	0.7338	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.majority.copilot_win_rate	0.5891	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.majority.human_win_rate	0.2203	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.majority.mean_preference	0.3688	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.majority.sufficiency_rate	0.7524	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.majority.sufficiency_rate_all_fields	0.6967	judges/analyse.py	results/judges/rates.tsv
+v2_rates.judged.majority.sufficiency_rate_vote	0.7435	judges/analyse.py	results/judges/rates.tsv
 v2_panel.fleiss_kappa_3judges_heldout	0.3661	judges/analyse.py	results/judges/agreement_vs_gavin.md
-v2_panel.kripp_alpha_ordinal_3judges_heldout	0.3699	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v2_panel.kripp_alpha_ordinal_3judges_heldout	0.371	judges/analyse.py	results/judges/agreement_vs_gavin.md
 v2_panel.no_majority_heldout	302	judges/analyse.py	results/judges/agreement_vs_gavin.md
-v2_panel.fleiss_kappa_3judges_judged	0.3692	judges/analyse.py	results/judges/agreement_vs_gavin.md
-v2_panel.kripp_alpha_ordinal_3judges_judged	0.3729	judges/analyse.py	results/judges/agreement_vs_gavin.md
-v2_panel.no_majority_judged	348	judges/analyse.py	results/judges/agreement_vs_gavin.md
-v2_field_heldout.dataset/provenance.sign_test_p_bh	0.000866	judges/analyse.py	results/judges/per_field_heldout.tsv
+v2_panel.fleiss_kappa_3judges_judged	0.3705	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v2_panel.kripp_alpha_ordinal_3judges_judged	0.3753	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v2_panel.no_majority_judged	345	judges/analyse.py	results/judges/agreement_vs_gavin.md
+v2_field_heldout.dataset/provenance.sign_test_p_bh	0.000812	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.dataset/splits.sign_test_p_bh	0.983871	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.dataset/redundancy.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.dataset/availability.sign_test_p_bh	1.0	judges/analyse.py	results/judges/per_field_heldout.tsv
@@ -580,7 +676,7 @@ v2_field_heldout.optimization/algorithm.sign_test_p_bh	0.0	judges/analyse.py	res
 v2_field_heldout.optimization/meta.sign_test_p_bh	0.58535	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.optimization/encoding.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.optimization/parameters.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_heldout.tsv
-v2_field_heldout.optimization/features.sign_test_p_bh	0.170053	judges/analyse.py	results/judges/per_field_heldout.tsv
+v2_field_heldout.optimization/features.sign_test_p_bh	0.124454	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.optimization/fitting.sign_test_p_bh	1e-06	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.optimization/regularization.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.optimization/config.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_heldout.tsv
@@ -592,7 +688,7 @@ v2_field_heldout.evaluation/method.sign_test_p_bh	0.0	judges/analyse.py	results/
 v2_field_heldout.evaluation/measure.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.evaluation/comparison.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.evaluation/confidence.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_heldout.tsv
-v2_field_heldout.evaluation/availability.sign_test_p_bh	0.000926	judges/analyse.py	results/judges/per_field_heldout.tsv
+v2_field_heldout.evaluation/availability.sign_test_p_bh	0.000613	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.n_sig_copilot	16	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field_heldout.n_sig_human	0	judges/analyse.py	results/judges/per_field_heldout.tsv
 v2_field.dataset/provenance.sign_test_p_bh	0.00017	judges/analyse.py	results/judges/per_field_222.tsv
@@ -603,36 +699,36 @@ v2_field.optimization/algorithm.sign_test_p_bh	0.0	judges/analyse.py	results/jud
 v2_field.optimization/meta.sign_test_p_bh	0.693476	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.optimization/encoding.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.optimization/parameters.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
-v2_field.optimization/features.sign_test_p_bh	0.219255	judges/analyse.py	results/judges/per_field_222.tsv
+v2_field.optimization/features.sign_test_p_bh	0.167287	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.optimization/fitting.sign_test_p_bh	1e-06	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.optimization/regularization.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.optimization/config.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.model/interpretability.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.model/output.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.model/duration.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
-v2_field.model/availability.sign_test_p_bh	0.121924	judges/analyse.py	results/judges/per_field_222.tsv
+v2_field.model/availability.sign_test_p_bh	0.085523	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.evaluation/method.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.evaluation/measure.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.evaluation/comparison.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.evaluation/confidence.sign_test_p_bh	0.0	judges/analyse.py	results/judges/per_field_222.tsv
-v2_field.evaluation/availability.sign_test_p_bh	9.2e-05	judges/analyse.py	results/judges/per_field_222.tsv
+v2_field.evaluation/availability.sign_test_p_bh	5.4e-05	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.n_sig_copilot	16	judges/analyse.py	results/judges/per_field_222.tsv
 v2_field.n_sig_human	0	judges/analyse.py	results/judges/per_field_222.tsv
-gateoff_sens.dsflash.all.copilot_better	0.413	judges/analyse.py	results/judges/analysis.md
+gateoff_sens.dsflash.all.copilot_better	0.412	judges/analyse.py	results/judges/analysis.md
 gateoff_sens.dsflash.nogateoff.copilot_better	0.426	judges/analyse.py	results/judges/analysis.md
-gateoff_sens.luna.all.copilot_better	0.613	judges/analyse.py	results/judges/analysis.md
+gateoff_sens.luna.all.copilot_better	0.612	judges/analyse.py	results/judges/analysis.md
 gateoff_sens.luna.nogateoff.copilot_better	0.605	judges/analyse.py	results/judges/analysis.md
 gateoff_sens.glmflash.all.copilot_better	0.562	judges/analyse.py	results/judges/analysis.md
 gateoff_sens.glmflash.nogateoff.copilot_better	0.569	judges/analyse.py	results/judges/analysis.md
-proto_vs_final.dsflash.pref_diff_p30	0.0873	judges/analyse.py	results/judges/proto_vs_final.tsv
-proto_vs_final.luna.pref_diff_p30	0.0786	judges/analyse.py	results/judges/proto_vs_final.tsv
-proto_vs_final.glmflash.pref_diff_p30	-0.0333	judges/analyse.py	results/judges/proto_vs_final.tsv
-proto_vs_final.dsflash.pref_diff_p28	0.0944	judges/analyse.py	results/judges/proto_vs_final.tsv
-proto_vs_final.luna.pref_diff_p28	0.0842	judges/analyse.py	results/judges/proto_vs_final.tsv
-proto_vs_final.glmflash.pref_diff_p28	-0.0153	judges/analyse.py	results/judges/proto_vs_final.tsv
-spend.flash_gateoff.dsflash	0.1057	judges/analyse.py	results/judges/ledger.csv
-spend.flash_gateoff.glmflash	0.0909	judges/analyse.py	results/judges/ledger.csv
-spend.flash_gateoff.luna	0.407	judges/analyse.py	results/judges/ledger.csv
+proto_vs_final.dsflash.pref_diff_p30	0.0817	judges/analyse.py	results/judges/proto_vs_final.tsv
+proto_vs_final.luna.pref_diff_p30	0.0802	judges/analyse.py	results/judges/proto_vs_final.tsv
+proto_vs_final.glmflash.pref_diff_p30	-0.0262	judges/analyse.py	results/judges/proto_vs_final.tsv
+proto_vs_final.dsflash.pref_diff_p28	0.0884	judges/analyse.py	results/judges/proto_vs_final.tsv
+proto_vs_final.luna.pref_diff_p28	0.0859	judges/analyse.py	results/judges/proto_vs_final.tsv
+proto_vs_final.glmflash.pref_diff_p28	-0.0077	judges/analyse.py	results/judges/proto_vs_final.tsv
+spend.flash_gateoff.dsflash	0.1212	judges/analyse.py	results/judges/ledger.csv
+spend.flash_gateoff.glmflash	0.104	judges/analyse.py	results/judges/ledger.csv
+spend.flash_gateoff.luna	0.4667	judges/analyse.py	results/judges/ledger.csv
 spend.flash_pilot.dsflash	0.0091	judges/analyse.py	results/judges/ledger.csv
 spend.flash_pilot.glmflash	0.0104	judges/analyse.py	results/judges/ledger.csv
 spend.flash_pilot.luna	0.0356	judges/analyse.py	results/judges/ledger.csv
@@ -645,8 +741,8 @@ spend.flash_stage1.luna	0.8872	judges/analyse.py	results/judges/ledger.csv
 spend.flash_stage2.dsflash	0.3485	judges/analyse.py	results/judges/ledger.csv
 spend.flash_stage2.glmflash	0.3358	judges/analyse.py	results/judges/ledger.csv
 spend.flash_stage2.luna	1.461	judges/analyse.py	results/judges/ledger.csv
-spend.total	4.4109	judges/analyse.py	results/judges/ledger.csv
-spend.flash_total	4.4109	judges/analyse.py	results/judges/ledger.csv
+spend.total	4.4993	judges/analyse.py	results/judges/ledger.csv
+spend.flash_total	4.4993	judges/analyse.py	results/judges/ledger.csv
 parse.failed_calls	0	judges/analyse.py	results/judges/failures.csv
 runs_planned	10	rerun/analyse_runs.py	results/rerun/run_log.json
 runs_recorded	10	rerun/analyse_runs.py	results/rerun/run_log.json

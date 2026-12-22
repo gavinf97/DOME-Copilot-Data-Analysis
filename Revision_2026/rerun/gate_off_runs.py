@@ -15,6 +15,7 @@ Docling imports are replaced by stand-ins; they do not take part in the computat
     raw/venv-ifca/bin/python rerun/gate_off_runs.py --papers refused      # the 24
     raw/venv-ifca/bin/python rerun/gate_off_runs.py --papers PMC1,PMC2    # chosen papers
 
+pypdf caps are raised tenfold (raise_pypdf_caps), because pypdf 6.21 otherwise skips some main PDFs.
 Needs ~/.config/dome/ai4eosc.key. Outputs: results/gate_off/<PMCID>.json and runs.csv.
 Raw logs stay in raw/gate_off/ (git-ignored). Papers already done are skipped.
 """
@@ -41,6 +42,27 @@ OUT = REV / "results" / "gate_off"
 RAW = REV / "raw" / "gate_off"
 REFUSAL = "Not a relevant AI or machine learning publication"
 MAX_WORKERS = 2  # AI4EOSC fails with more than 2 runs at once
+
+
+def raise_pypdf_caps(factor=10):
+    """pypdf 6.21 caps parsing and decompression work per stream. Several main PDFs of the corpus go over
+    the parsing cap (2,000,000 tokens per stream), and llama-index then skips the whole file, so the run
+    has no main text. The caps guard against hostile files; these are PMC PDFs. Raise them tenfold.
+    The March outputs of these papers show the main text was read, so this keeps the runs faithful."""
+    import dataclasses
+    import importlib
+    from pypdf import _configuration as c
+
+    base = c.get_configuration()
+    names = [f.name for f in dataclasses.fields(base) if f.name.endswith(
+        ("_output_length", "_work_maximum_count", "_work_maximum_length", "_recovery_input_length"))]
+    cfg = dataclasses.replace(base, **{n: getattr(base, n) * factor for n in names})
+    for m in ["pypdf._configuration", "pypdf.xmp", "pypdf.filters", "pypdf._doc_common", "pypdf._page",
+              "pypdf.generic._data_structures", "pypdf.generic._image_xobject"]:
+        mod = importlib.import_module(m)
+        if hasattr(mod, "get_configuration"):
+            mod.get_configuration = lambda: cfg  # noqa: E731
+    return names
 
 
 def install_stand_ins():
@@ -117,6 +139,7 @@ def main():
     RAW.mkdir(parents=True, exist_ok=True)
     todo = [p for p in papers if not (OUT / f"{p}.json").exists()]
     print(f"{len(papers)} papers, {len(todo)} to run", flush=True)
+    print(f"pypdf caps raised: {len(raise_pypdf_caps())}", flush=True)
     inference = load_inference()
     log = OUT / "runs.csv"
     new = not log.exists()

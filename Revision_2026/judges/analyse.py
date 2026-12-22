@@ -34,8 +34,11 @@ JUDGES = run.JUDGE_NAMES
 LABEL = {"dsflash": "DeepSeek V4 Flash", "luna": "GPT-5.6 Luna", "glmflash": "GLM 5.3 Flash",
          "gavin": "Gavin (human rater)", "majority": "Judge majority"}
 MISJOINED = ["PMC2752621", "PMC3967921"]  # TSV human side is another paper's text; prototype verdicts now use the registry entry
-# Judge-based comparisons use all 30 papers (_p30, primary). Agreement with Gavin's ratings uses the 28 papers with
-# valid ratings (_p28): Gavin rated the two papers above against the old, wrong human text.
+# Gavin re-rated the two papers above against their own Registry entries on 22 Dec 2026 (rerate/). His ratings are read
+# from rerate/evaluation_results_30_corrected.tsv, so agreement with Gavin uses all 30 papers (_p30, primary); the 28
+# papers without the two (_p28) are a sensitivity analysis. Without the corrected file the two papers are left out.
+GAVIN_CORRECTED = Path(__file__).resolve().parent.parent / "rerate" / "evaluation_results_30_corrected.tsv"
+GAVIN_EXCLUDE = () if GAVIN_CORRECTED.exists() else tuple(MISJOINED)
 SETS = (("p30", ()), ("p28", tuple(MISJOINED)))
 B = 10_000
 SEED = 20261221
@@ -61,7 +64,12 @@ def verdicts() -> dict:
 
 
 def gavin() -> dict:
-    return {(r["PMCID"], r["Field"]): run.GAVIN[r["Rank"]] for r in run.gavin_rows()}
+    """Gavin's ratings, from the corrected 30-paper file when it exists (see GAVIN_EXCLUDE)."""
+    if not GAVIN_CORRECTED.exists():
+        return {(r["PMCID"], r["Field"]): run.GAVIN[r["Rank"]] for r in run.gavin_rows()}
+    with GAVIN_CORRECTED.open() as handle:
+        rows = [r for r in csv.DictReader(handle, delimiter="\t") if not r["Field"].startswith("publication/")]
+    return {(r["PMCID"], r["Field"]): run.GAVIN[r["Rank"]] for r in rows if r["Rank"] in run.GAVIN}
 
 
 def gate_rejected() -> set:
@@ -226,11 +234,12 @@ def section_agreement(v: dict, g: dict) -> list[str]:
     md = ["## 1. Each judge against Gavin, prototype vs human", "",
           "Ordinal coding: Human better = 0 < Tie_Low = 1 < Tie_High = 2 < Copilot better = 3. Kappa weights: linear (quadratic in brackets). "
           "Both orders pools the two presentation orders; primary is the random order of each paper. "
-          f"Agreement with Gavin uses the 28 valid papers (_p28): Gavin's ratings for {', '.join(MISJOINED)} were made against "
-          "the old human text, which belongs to another paper. The prototype comparisons for those two papers now use the correct "
-          "registry entry and are included in the 30-paper results below.", ""]
+          f"Gavin's ratings for {', '.join(MISJOINED)} were first made against human text that belongs to another paper; he "
+          "re-rated both against their own Registry entries (rerate/evaluation_results_30_corrected.tsv), the same text the "
+          "judges saw. Agreement with Gavin uses all 30 papers (_p30); _p28 leaves the two papers out as a sensitivity analysis.", ""]
     conf_rows = []
-    for suffix, excl in (("p28", tuple(MISJOINED)),):
+    for suffix, excl in SETS:
+        excl = tuple(set(excl) | set(GAVIN_EXCLUDE))
         md += [f"### {suffix}", "", "| Judge | Orders | Pairs | Raw agreement | Weighted kappa linear (quadratic) | Unweighted kappa | Kappa win/tie/loss |",
                "|---|---|---|---|---|---|---|"]
         for mode in ("both", "primary", "other"):
@@ -252,7 +261,7 @@ def section_agreement(v: dict, g: dict) -> list[str]:
                         conf_rows.append(row)
         md.append("")
     write_tsv("confusion_vs_gavin.tsv", conf_rows)
-    return md + ["Confusion matrices (rows Gavin, columns judge, both orders, the 28 valid papers) are in confusion_vs_gavin.tsv.", ""]
+    return md + ["Confusion matrices (rows Gavin, columns judge, both orders, per set) are in confusion_vs_gavin.tsv.", ""]
 
 
 def primary_calls(v: dict, comparison: str, papers: list[str]) -> dict:
@@ -281,7 +290,7 @@ def section_panel(v: dict, g: dict, papers30: list[str], suffix: str) -> tuple[l
             items.append(vs)
             units3.append([ORD[x] for x in vs])
             m = majority(vs)
-            if (p, f) in g and p not in MISJOINED:
+            if (p, f) in g and p not in GAVIN_EXCLUDE:
                 units4.append([ORD[x] for x in vs] + [ORD[g[(p, f)]]])
                 if m != "NO_MAJORITY":
                     maj.append(m)
@@ -292,8 +301,8 @@ def section_panel(v: dict, g: dict, papers30: list[str], suffix: str) -> tuple[l
     kmaj = kappa(maj, gav, "linear")
     nomaj = sum(1 for it in items if majority(it) == "NO_MAJORITY")
     md += [f"Papers with all three judges: {len(papers)}. Fleiss kappa among the 3 judges (4 classes): {fk:.3f}. "
-           f"Krippendorff alpha, ordinal, 3 judges: {ka3:.3f}; with Gavin as a fourth rater (28 valid papers): {ka:.3f}. "
-           f"Judge majority vs Gavin (28 valid papers), weighted kappa (linear): {kmaj:.3f} on {len(maj)} pairs with a majority; "
+           f"Krippendorff alpha, ordinal, 3 judges: {ka3:.3f}; with Gavin as a fourth rater: {ka:.3f}. "
+           f"Judge majority vs Gavin, weighted kappa (linear): {kmaj:.3f} on {len(maj)} pairs with a majority; "
            f"{nomaj} of {len(items)} pairs had no majority.", ""]
     note(f"v0_panel.fleiss_kappa_3judges_{suffix}", round(fk, 4), "Fleiss kappa, 3 judges, prototype vs human, primary order", "agreement_vs_gavin.md")
     note(f"v0_panel.kripp_alpha_ordinal_3judges_{suffix}", round(ka3, 4), "Krippendorff alpha ordinal, 3 judges", "agreement_vs_gavin.md")
@@ -303,7 +312,7 @@ def section_panel(v: dict, g: dict, papers30: list[str], suffix: str) -> tuple[l
     # per rater rates with cluster bootstrap CIs
     md += [f"### Per rater, prototype vs human ({suffix}, primary order for judges)", "",
            "| Rater | Pairs | Copilot win rate | Human win rate | Mean preference | Sufficiency |", "|---|---|---|---|---|---|"]
-    raters = {"gavin": {p: [g[(p, f)] for f in common.FIELDS if (p, f) in g] for p in papers if p not in MISJOINED}}
+    raters = {"gavin": {p: [g[(p, f)] for f in common.FIELDS if (p, f) in g] for p in papers if p not in GAVIN_EXCLUDE}}
     for j in JUDGES:
         raters[j] = {p: [pc[j][p][f] for f in common.FIELDS] for p in papers}
     raters["majority"] = {p: [m for m in (majority([pc[j][p][f] for j in JUDGES]) for f in common.FIELDS) if m != "NO_MAJORITY"] for p in papers}
@@ -462,6 +471,15 @@ def section_222(v: dict, rejected: set) -> tuple[list[str], list[dict]]:
                       ("copilot_win_rate", "human_win_rate", "mean_preference", "sufficiency_rate")) + " |")
             for k in ("copilot_win_rate", "human_win_rate", "mean_preference", "sufficiency_rate"):
                 note(f"v2_rates.{subset}.{r}.{k}", s[k][0], f"95% cluster bootstrap CI {s[k][1]} to {s[k][2]}, n={s['n_pairs']} pairs, {s['n_papers']} papers", "rates.tsv")
+        # sensitivity of the majority sufficiency to the fields with no majority, over all fields
+        good = ("COPILOT_BETTER", "TIE_HIGH")
+        all_fields = {p: ["TIE_HIGH" if majority([pc[j][p][f] for j in JUDGES]) in good else "TIE_LOW" for f in common.FIELDS] for p in ps}
+        vote = {p: ["TIE_HIGH" if sum(pc[j][p][f] in good for j in JUDGES) >= 2 else "TIE_LOW" for f in common.FIELDS] for p in ps}
+        for name, data, text in (("sufficiency_rate_all_fields", all_fields, "majority sufficiency over all fields, a field with no majority counted as not sufficient"),
+                                 ("sufficiency_rate_vote", vote, "sufficient when at least two of the three judges rate the field sufficient, over all fields")):
+            s = cluster_ci(data)["sufficiency_rate"]
+            md.append(f"| Majority, sensitivity: {name} | {subset} | {len(ps) * len(common.FIELDS)} | | | | {s[0]:.3f} ({s[1]:.3f} to {s[2]:.3f}) |")
+            note(f"v2_rates.{subset}.majority.{name}", s[0], f"{text}; 95% cluster bootstrap CI {s[1]} to {s[2]}, n={len(ps) * len(common.FIELDS)} pairs, {len(ps)} papers", "rates.tsv")
     # agreement among the three judges, one order per paper
     md += ["", "### Agreement among the three judges, final system vs human (one order per paper)", "",
            "| Set | Pairs | Fleiss kappa | Krippendorff alpha (ordinal) | Pairs with no majority |", "|---|---|---|---|---|"]
@@ -643,8 +661,9 @@ def write_readme(spend_md: list[str]) -> None:
              "PMC2752621 and PMC3967921 the TSV human side is another paper's text, so their prototype comparison uses their own "
              "registry entry (the same source as the final-system comparison). For the final system, the published registry entry "
              "(DOME_Registry_Human_Reviews_258_20260205.json, matched by PMCID). Judge-based prototype results therefore cover all "
-             "30 papers (_p30). Agreement with Gavin's ratings uses the 28 valid papers (_p28), because Gavin's ratings for those "
-             "two papers were made against the old human text.", "",
+             "30 papers (_p30). Gavin's ratings for those two papers were first made against the old human text; he re-rated both "
+             "against their own registry entries on 22 Dec 2026 (Revision_2026/rerate), so agreement with Gavin also covers all 30 "
+             "papers (_p30), and _p28 leaves the two papers out as a sensitivity analysis.", "",
              f"Baseline before the first call of the study ({base.get('time', '')}): OpenRouter key usage {base.get('openrouter_usage', '')} USD, "
              f"DeepSeek balance {base.get('deepseek_balance', '')} USD.", "",
              f"Money checks (spend.py, before every call): STOP file, hard stop {spend.GLOBAL_CAP:.2f} USD on the ledger total, stage caps "

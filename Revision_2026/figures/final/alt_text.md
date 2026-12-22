@@ -21,3 +21,15 @@ Violin plots with box plots and one dot per held-out paper show the BERTScore be
 ## SuppFig4_2
 
 Box plots with outlier dots show the BLEU, METEOR and ROUGE-L scores between DOME Copilot and the human entries for each of the 21 DOME fields, in four panels for Dataset, Optimization, Model and Evaluation. BLEU scores are close to zero in almost every field, and the medians of METEOR and ROUGE-L stay below 20 percent.
+
+## Fig5
+
+Schematic in four columns: an author signs in to the official DOME Registry with ORCID and uploads the manuscript, supplements and DOI; the Copilot service on AI4EOSC drafts the 21 DOME fields; the author reviews, edits and saves the entry in the Registry; EBI Search indexes it, and Europe PMC will link to it from the article from 2027. A dashed box below notes that the open code and Docker image let others run their own copy of the service.
+
+## Fig6
+
+Top panel: 21 stacked horizontal bars, one per DOME field grouped by section, give the number of the 30 papers the curator rated DOME Copilot better, tie at high quality, human better or tie at low quality, with DOME Copilot better the largest part in most fields. Bottom panel: mean preference scores with 95% intervals for the curator, the three LLM judges and their majority, all above zero except DeepSeek V4 Flash, whose interval includes zero.
+
+## Fig7
+
+Left panel: 21 stacked horizontal bars give the number of the 192 held-out papers in each rating of the judge majority for the final system, plus papers without a majority, with DOME Copilot better the largest part in most fields. Right panel: one marker per judge and field shows its sufficiency, mostly between 50 and 90 percent.

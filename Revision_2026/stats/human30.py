@@ -21,8 +21,14 @@ Backs in the paper
     tie split, the per-field table (exact sign test, Benjamini-Hochberg q, Holm p; 16 / 16 / 13 fields significant),
     the cumulative link mixed model, the minimum detectable effect (0.52 against 2.22 observed) and the check of the
     earlier draft's per-field table.
+Corrected run (main analysis of the paper)
+    --source corrected --tag human30_corrected reads rerate/evaluation_results_30_corrected.tsv (rerate/merge_rerate.py):
+    the original ratings of 28 papers and the re-rating of PMC2752621 and PMC3967921 against their own Registry entries
+    (22 Dec 2026). All 30 papers count; the published-number check is skipped and the md ends with the Data check of the
+    corrected file.
 Run
-    python stats/human30.py                                                   (all 30 papers)
+    python stats/human30.py --source corrected --tag human30_corrected       (main: all 30 papers, corrected human side)
+    python stats/human30.py                                                   (all 30 papers as originally rated)
     python stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28     (28 papers with a verified human entry)
     Needs numpy, scipy, pandas, statsmodels; Rscript with the ordinal package in raw/Rlib.
 """
@@ -37,12 +43,15 @@ from common import DATA, ROOT, SEED, save, md_table
 
 ap = argparse.ArgumentParser(description="Human 30-paper evaluation; --exclude and --tag repeat it on a subset of the papers.")
 ap.add_argument("--exclude", default="", help="comma-separated PMCIDs to leave out, for example PMC2752621,PMC3967921")
+ap.add_argument("--source", default="original", choices=["original", "corrected"],
+                help="original: evaluation_results.tsv as rated; corrected: rerate/evaluation_results_30_corrected.tsv")
 ap.add_argument("--tag", default="human30", help="name of the outputs: results/<tag>.md and .json, raw/<tag>_long.csv")
 args = ap.parse_args()
 EXCLUDE = [x.strip() for x in args.exclude.split(",") if x.strip()]
-TAG, SUBSET = args.tag, bool(EXCLUDE)
+TAG, SUBSET, CORRECTED = args.tag, bool(EXCLUDE), args.source == "corrected"
 
-SRC = DATA / "Human_30_Copilot_vs_Human_Evaluations_Interface" / "evaluation_results.tsv"
+SRC = (ROOT / "rerate" / "evaluation_results_30_corrected.tsv" if CORRECTED
+       else DATA / "Human_30_Copilot_vs_Human_Evaluations_Interface" / "evaluation_results.tsv")
 MAP = {"A_Better": -1, "B_Better": 1, "Tie_High": 0, "Tie_Low": 0}
 
 df = pd.read_csv(SRC, sep="\t").dropna(subset=["Rank"])
@@ -67,8 +76,8 @@ repro = {"n": n, "copilot_better": int(W), "human_better": int(H), "ties": int(T
 expected = {"n": 630, "copilot_better": 375, "human_better": 67, "ties": 188, "tie_high": 121, "tie_low": 67}
 ok = all(repro[k] == v for k, v in expected.items()) and round(repro["mean_preference"], 3) == 0.489 \
     and f"{binom_p:.2e}" == "5.27e-53"
-repro["matches_published"] = None if SUBSET else bool(ok)   # the published numbers are for all 30 papers
-if not SUBSET and not ok:
+repro["matches_published"] = None if (SUBSET or CORRECTED) else bool(ok)   # the published numbers: original file, 30 papers
+if not SUBSET and not CORRECTED and not ok:
     print("MISMATCH", repro); sys.exit(1)
 
 def wilson(k, m):
@@ -194,7 +203,14 @@ def pct(x): return f"{100*x:.1f}%"
 def ci(x): return f"[{100*x[0]:.1f}, {100*x[1]:.1f}]"
 counts_line = (f"n={n}, Copilot better {W} ({pct(W/n)}), human better {H} ({pct(H/n)}), ties {TH+TL} (high {TH}, low {TL}), "
                f"mean preference {repro['mean_preference']:.3f}, binomial sign test p = {binom_p:.3g} (one-sample t-test p = {repro['ttest_p']:.3g}).")
-if SUBSET:
+if CORRECTED:
+    head = [f"# {n_papers} papers, corrected human side (main analysis)", "",
+            f"Source: `rerate/evaluation_results_30_corrected.tsv`, {n_papers} papers x 21 DOME fields (publication/* excluded). "
+            "The original ratings of 28 papers, and the re-rating (22 Dec 2026) of PMC2752621 and PMC3967921 against their own "
+            "Registry entries, whose human side in the first rating was another paper's text (Data check at the end)."
+            + (f" Left out: {', '.join(EXCLUDE)} ({n_excluded} ratings)." if SUBSET else ""), "",
+            "## Counts", counts_line + " All 30 papers as originally rated: n=630, Copilot better 375, human better 67, ties 188, mean preference 0.489.", ""]
+elif SUBSET:
     head = [f"# {n_papers} papers with a verified human entry", "",
             f"Source: `evaluation_results.tsv`, {n_papers} papers x 21 DOME fields (publication/* excluded). "
             f"Left out: {', '.join(EXCLUDE)} ({n_excluded} ratings), because the human text filed under them is about other papers (Data check at the end).", "",
@@ -245,7 +261,10 @@ else:
 md += ["", "## e. Power, paper-level Wilcoxon",
        f"n = {n_papers}, two-sided alpha 0.05, power 0.80, ARE 0.955: minimum detectable standardized effect = {mde:.3f}. "
        f"Observed standardized effect (mean / SD of paper means) = {obs_d:.3f}."]
-if SUBSET:
+if CORRECTED:
+    from check_human_side import compute, data_check_md   # the Data check of the corrected file
+    md += ["", data_check_md(compute(SRC)[1], heading="## Data check of the corrected file", file_label="rerate/evaluation_results_30_corrected.tsv").rstrip("\n")]
+elif SUBSET:
     from check_human_side import compute, data_check_md   # the Data check: why the excluded papers are left out
     md += ["", data_check_md(compute()[1]).rstrip("\n")]
 else:

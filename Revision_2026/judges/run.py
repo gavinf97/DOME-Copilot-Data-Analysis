@@ -428,7 +428,15 @@ def _set_call_cap(kind: str) -> None:
     if spend.LEDGER.exists():
         with spend.LEDGER.open() as handle:
             failed = sum(1 for r in csv.DictReader(handle) if r["stage"] == stage and r["status"] != "ok")
-    spend.STAGE_CALLS[stage] = max(1, expected + failed)
+    # Calls of this stage that were made, then set aside because their input was replaced (their verdicts are
+    # in archive/), so a redo of exactly those calls fits under the cap.
+    current = _verdict_keys()
+    superseded = 0
+    if spend.LEDGER.exists():
+        with spend.LEDGER.open() as handle:
+            superseded = sum(1 for r in csv.DictReader(handle) if r["stage"] == stage and r["status"] == "ok"
+                             and (r["judge"], r["comparison"], r["paper"], r["order"]) not in current)
+    spend.STAGE_CALLS[stage] = max(1, expected + failed + superseded)
 
 
 def _verdict_keys() -> set:

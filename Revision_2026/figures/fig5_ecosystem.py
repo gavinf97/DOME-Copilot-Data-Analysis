@@ -99,12 +99,12 @@ cols = [
     [("Signs in with ORCID", None, "panel"),
      ("Uploads", "The manuscript PDF, up to ten supplementary PDFs and the DOI", "panel")],
     [("Drafts the 21 DOME fields", "Mistral Small 3.1 24B and Qwen3-Embedding-4B on the AI4EOSC platform at IFCA-CSIC, "
-      "Spain. Five free runs a day per person", "dev")],
+      "Spain. Currently five free runs a day per ORCID account", "dev")],
     [("Author reviews and edits", "Every field is checked in the entry editor, after a page that discloses the use of AI",
       "panel"),
      ("Entry saved", "Under the author's ORCID account, as a DOME report with a persistent entry", "panel")],
-    [("EBI Search", "Indexes the published Registry entries", "panel"),
-     ("Europe PMC", "Adding links from articles to their DOME Registry entries", "panel")],
+    [("EBI Search", "Indexes the published Registry entries now", "panel"),
+     ("Europe PMC", "Links from articles to their DOME Registry entries, planned for 2027", "panel")],
 ]
 mids = []
 bottom = T0

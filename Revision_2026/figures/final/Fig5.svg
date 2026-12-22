@@ -75,15 +75,15 @@ z
 " clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 121.665827 94.1616 
-L 216.331654 94.1616 
-Q 218.851654 94.1616 218.851654 91.6416 
+    <path d="M 121.665827 101.832 
+L 216.331654 101.832 
+Q 218.851654 101.832 218.851654 99.312 
 L 218.851654 41.4 
 Q 218.851654 38.88 216.331654 38.88 
 L 121.665827 38.88 
 Q 119.145827 38.88 119.145827 41.4 
-L 119.145827 91.6416 
-Q 119.145827 94.1616 121.665827 94.1616 
+L 119.145827 99.312 
+Q 119.145827 101.832 121.665827 101.832 
 z
 " clip-path="url(#p69f5d3ec4a)" style="fill: #1757ac; stroke: #0e3d7e; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
@@ -127,15 +127,15 @@ z
 " clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
-    <path d="M 352.75748 110.6208 
-L 447.423307 110.6208 
-Q 449.943307 110.6208 449.943307 108.1008 
+    <path d="M 352.75748 118.2912 
+L 447.423307 118.2912 
+Q 449.943307 118.2912 449.943307 115.7712 
 L 449.943307 80.8704 
 Q 449.943307 78.3504 447.423307 78.3504 
 L 352.75748 78.3504 
 Q 350.23748 78.3504 350.23748 80.8704 
-L 350.23748 108.1008 
-Q 350.23748 110.6208 352.75748 110.6208 
+L 350.23748 115.7712 
+Q 350.23748 118.2912 352.75748 118.2912 
 z
 " clip-path="url(#p69f5d3ec4a)" style="fill: #e3f0fe; stroke: #9dc8f7; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
@@ -226,11 +226,11 @@ z
    </g>
    <g id="patch_16">
     <path d="M 168.99874 142.5216 
-Q 168.99874 118.7016 168.99874 95.887831 
+Q 168.99874 122.5368 168.99874 103.558231 
 " clip-path="url(#p69f5d3ec4a)" style="fill: none; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 167.59874 98.687831 
-L 168.99874 95.887831 
-L 170.39874 98.687831 
+    <path d="M 167.59874 106.358231 
+L 168.99874 103.558231 
+L 170.39874 106.358231 
 z
 " clip-path="url(#p69f5d3ec4a)" style="fill: #404040; stroke: #404040; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
@@ -250,10 +250,11 @@ z
    </g>
    <g id="text_9">
     <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 57.512813)">Mistral Small 3.1 24B and</text>
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 64.951231)">Qwen3-Embedding-4B on</text>
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 72.38965)">the AI4EOSC platform at</text>
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 79.828069)">IFCA-CSIC, Spain. Five</text>
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 87.266488)">free runs a day per person</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 64.951231)">Qwen3-Embedding-4B</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 72.38965)">on the AI4EOSC platform</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 79.828069)">at IFCA-CSIC, Spain.</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 87.266488)">Currently five free runs a</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #ffffff" transform="translate(123.465827 94.704906)">day per ORCID account</text>
    </g>
    <g id="text_10">
     <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="239.011654" y="48.272812" transform="rotate(-0 239.011654 48.272812)">Author reviews and edits</text>
@@ -276,14 +277,15 @@ z
    </g>
    <g id="text_15">
     <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 57.512813)">Indexes the published</text>
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 64.951231)">Registry entries</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 64.951231)">Registry entries now</text>
    </g>
    <g id="text_16">
     <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="354.55748" y="87.743213" transform="rotate(-0 354.55748 87.743213)">Europe PMC</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 96.983213)">Adding links from articles to</text>
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 104.421631)">their DOME Registry entries</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 96.983213)">Links from articles to</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 104.421631)">their DOME Registry</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; fill: #191919" transform="translate(354.55748 111.86005)">entries, planned for 2027</text>
    </g>
    <g id="text_18">
     <text style="font-weight: 700; font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #191919" x="123.465827" y="152.634412" transform="rotate(-0 123.465827 152.634412)">Open code and Docker image</text>

@@ -45,8 +45,10 @@ Run in this order. Each script names its input and output at the top.
 
     python3 stats/textcache.py              # pdftotext cache in raw/text (slow, once)
     python3 stats/textcache_summary.py
-    python3 stats/human30.py
+    python3 stats/human30.py                # all 30 papers as originally rated
     python3 stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28
+    python3 rerate/merge_rerate.py          # corrected 30-paper file (after the re-rating, see below)
+    python3 stats/human30.py --source corrected --tag human30_corrected   # main manual-review analysis
     python3 stats/check_human_side.py
     python3 stats/human_copilot_version.py
     python3 stats/corpus_ids.py
@@ -90,8 +92,23 @@ call caps, and every 25 calls it compares the real key usage with the ledger. Se
 `numbers.tsv` has one row per number with its key, value, script and result file. Rebuild it whenever
 `results/numbers_free.tsv`, `results/judges/numbers_judges.tsv` or `results/rerun/numbers_rerun.tsv` changes.
 `check_numbers.py` reads the number tokens of the paper build and for now only lists them; `--strict` makes it fail.
+`results/paper_number_trace.tsv` is the trace written by the paper build: every number in the submitted text, its value and the result key or derivation it comes from.
 
 ### Figures (`figures/`)
 
 Each script draws one figure in the shared style of `figures/dome_style.py`, which also checks the wording of every
 figure. A local file `figures/.lint_names.txt`, which is not committed, can list further names that must not appear.
+
+## Re-rating of two papers (`rerate/`)
+
+In the 30-paper review the human text shown for PMC2752621 and PMC3967921 belonged to other papers
+(`stats/check_human_side.py`); their DOME Copilot answers were right. The curator rated all 21 DOME fields of both
+papers again on 22 December 2026 against their own Registry entries, with the same Copilot answers and PDFs.
+
+    python3 -I rerate/setup_rerate.py       # corrected source folders in raw/rerate_source (git-ignored)
+    python3 -I rerate/rerate_app.py         # the rating window, a copy of the original app; saves rerate/rerate_results.tsv
+    python3 -I rerate/merge_rerate.py       # rerate/evaluation_results_30_corrected.tsv
+
+The original `evaluation_results.tsv` is never changed. The main manual-review analysis (`results/human30_corrected`)
+and the agreement of the judges with the curator (`judges/analyse.py`) use the corrected file; `human28` and `human30`
+are kept as sensitivity analyses.

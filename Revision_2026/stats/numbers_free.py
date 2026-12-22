@@ -1,7 +1,7 @@
 """Collect every number from the free re-analyses that the paper can quote into one table.
 
 Input
-    The JSON files that the other scripts in stats/ write to results/: human30.json, human28.json, human_side_check.json,
+    The JSON files that the other scripts in stats/ write to results/: human30_corrected.json, human30.json, human28.json, human_side_check.json,
     human_copilot_version.json, gate.json, v0v2.json, urls.json, urls_handcheck.json, extraction.json, supplements.json, text_cache.json,
     observatory_count.json. Run those scripts first (the order is in README.md).
 Output
@@ -9,8 +9,10 @@ Output
     One row per number. The value is formatted as it would be quoted: percentages are written without the % sign and
     with one decimal, intervals as "low to high", p-values in scientific notation, counts as integers.
 Key prefixes
-    h        the 28 papers with a verified human entry (the primary human analysis)
-    h30      all 30 papers, as in the first draft
+    h        all 30 papers with the corrected human side (the primary human analysis): the original ratings of 28 papers
+             and the re-rating of PMC2752621 and PMC3967921 against their own Registry entries (rerate/, 22 Dec 2026)
+    h28      the 28 papers without the two re-rated papers (sensitivity analysis)
+    h30      all 30 papers, as originally rated in the first draft
     gate     relevance gate of the final system
     v0v2     first development prototype (v0) and final system (v2), answer style on the 222 and the 1,012 positives
     urls     links and identifiers in the final system's answers against the paper text
@@ -110,15 +112,18 @@ def human(pre, name, script, scope):
 
 
 def human_all():
-    d30 = human("h30", "human30", "stats/human30.py", "all 30 papers of the first draft")
-    d28 = human("h", "human28", "stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28", "28 papers with a verified human entry")
-    r30, r28 = d30["reproduction"], d28["reproduction"]
-    f, s = "results/human28.json", "stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28"
-    add("h.excluded_papers", 30 - d28["paper_level"]["n_papers"], "papers left out: PMC2752621 (PineSAP) and PMC3967921 (Cdx2 ChIP-seq), whose human text in the table is about other papers", s, f)
-    add("h.excluded_ratings", r30["n"] - r28["n"], "ratings left out (2 papers x 21 fields)", s, f)
-    add("h.excluded_copilot_better", r30["copilot_better"] - r28["copilot_better"], "of the left-out ratings, Copilot better", s, f)
-    add("h.excluded_human_better", r30["human_better"] - r28["human_better"], "of the left-out ratings, human better", s, f)
-    add("h.excluded_ties", r30["ties"] - r28["ties"], "of the left-out ratings, ties", s, f)
+    d30 = human("h30", "human30", "stats/human30.py", "all 30 papers as originally rated in the first draft")
+    human("h", "human30_corrected", "stats/human30.py --source corrected --tag human30_corrected",
+          "all 30 papers, corrected human side (main analysis)")
+    human("h28", "human28", "stats/human30.py --exclude PMC2752621,PMC3967921 --tag human28",
+          "28 papers without the two re-rated papers (sensitivity analysis)")
+    rr = list(csv.DictReader((ROOT / "rerate" / "rerate_results.tsv").open(), delimiter="\t"))
+    rr = [r for r in rr if not r["Field"].startswith("publication/")]
+    new = [r for r in rr if r["Timestamp"].startswith("2026-12-22")]
+    s, f = "rerate/setup_rerate.py, rerate/merge_rerate.py", "rerate/rerate_results.tsv"
+    add("h.rerated_papers", len({r["PMCID"] for r in rr}), "papers re-rated against their own Registry entries: PMC2752621 (PineSAP) and PMC3967921 (Cdx2 ChIP-seq), whose first human text was about other papers", s, f)
+    add("h.rerated_fields", len(new), "fields of those two papers rated again on 22 Dec 2026", s, f)
+    add("h.rerated_kept_fields", len(rr) - len(new), "fields whose first human text already equalled the paper's own entry, so the first rating stands", s, f)
     add("h30.claimed_table_rows_differing", d30["claimed_table_check"]["rows_differing"], "rows of the first draft's per-field table (of 21) that differ from the recomputed table", "stats/human30.py", "results/human30.json")
     add("h30.claimed_fields_sig_bh", d30["claimed_table_check"]["claimed_BH_sig"], "fields significant after BH in the first draft's table", "stats/human30.py", "results/human30.json")
     add("h30.claimed_fields_sig_holm", d30["claimed_table_check"]["claimed_Holm_sig"], "fields significant after Holm in the first draft's table", "stats/human30.py", "results/human30.json")
