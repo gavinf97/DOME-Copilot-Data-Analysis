@@ -41,6 +41,7 @@ OUT = REV / "results" / "repeat"
 RAW = REV / "raw" / "repeat"
 MAX_LIMIT = 8
 MAX_FAILS_IN_A_ROW = 3
+RETRY_WAITS = (60, 180, 600)  # AI4EOSC breaks off streams in bursts of a few minutes; a run gets up to 4 attempts
 
 _local = threading.local()
 
@@ -135,7 +136,7 @@ def main():
         started = time.strftime("%Y-%m-%dT%H:%M:%S")
         res, secs, n, gate, err, att = None, 0.0, 0, None, "", 0
         try:
-            for att in (1, 2):
+            for att in range(1, len(RETRY_WAITS) + 2):
                 try:
                     res, secs, n, gate = run_one(inference, p)
                     err = ""
@@ -143,8 +144,8 @@ def main():
                 except Exception as e:
                     err = f"{type(e).__name__}: {str(e)[:200]}"
                     (RAW / f"{p}_run_{r:02d}.error.txt").write_text(err)
-                    if att == 1:
-                        time.sleep(60)
+                    if att <= len(RETRY_WAITS):
+                        time.sleep(RETRY_WAITS[att - 1])
         finally:
             with cond:
                 state["active"] -= 1

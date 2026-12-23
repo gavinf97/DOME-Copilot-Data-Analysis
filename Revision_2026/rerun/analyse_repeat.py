@@ -251,7 +251,9 @@ def main() -> None:
     ok_rows = [r for r in csv_log if r["status"] == "ok"]
     secs = sorted(float(r["seconds"]) for r in ok_rows)
     med_secs = secs[len(secs) // 2] if secs else float("nan")
-    failed_rows = sum(1 for r in csv_log if r["status"] != "ok")
+    failed_rows = sum(1 for r in csv_log if r["status"] != "ok")  # runs whose attempts all failed (then run again)
+    ok_keys = {(r["pmcid"], r["run"]) for r in ok_rows}
+    still_failed = len({(r["pmcid"], r["run"]) for r in csv_log if r["status"] != "ok"} - ok_keys)
     retried = sum(1 for r in ok_rows if r["attempts"] != "1")
 
     # ---------------------------------------------------------------- files
@@ -279,7 +281,8 @@ def main() -> None:
     add("rep_k", K, "runs per paper used", rf)
     add("rep_runs_used", len(papers) * K, "runs analysed", rf)
     add("rep_runs_ok", len(ok_rows), "successful runs in the log", rf)
-    add("rep_runs_failed", failed_rows, "runs failed after the retry", rf)
+    add("rep_runs_failed", failed_rows, "runs whose attempts all failed, later run again", rf)
+    add("rep_runs_never_ok", still_failed, "runs with no successful attempt at all", rf)
     add("rep_runs_retried", retried, "successful runs that needed the retry", rf)
     add("rep_secs_median", med_secs, "median seconds per run", rf)
     add("rep_lev_mean", lev_mean, "mean pairwise edit distance, mean over papers", rf)
@@ -332,7 +335,7 @@ def main() -> None:
         "",
         "## In short",
         "",
-        f"- {len(ok_rows)} runs succeeded and {failed_rows} failed after a retry; a run took {med_secs / 60:.1f} minutes at the median.",
+        f"- {len(ok_rows)} runs succeeded; {retried} of them needed more than one attempt, and {failed_rows} runs whose attempts all failed were run again ({still_failed} still missing). A run took {med_secs / 60:.1f} minutes at the median.",
         f"- Mean pairwise edit distance {f3(lev_mean)} (95% CI {f3(lev_ci[0])} to {f3(lev_ci[1])}); mean pairwise ROUGE-L F1 {f3(rl_mean)} ({f3(rl_ci[0])} to {f3(rl_ci[1])}).",
         f"- Papers range from {f3(min(paper_lev.values()))} to {f3(max(paper_lev.values()))} in edit distance (SD between papers {f3(between_sd)}).",
         f"- {ident} of {n_items} paper and field pairs have the same text in all {K} runs ({ident_norm} after removing format).",
