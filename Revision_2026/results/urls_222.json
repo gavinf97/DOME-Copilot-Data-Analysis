@@ -1,0 +1,68 @@
+{
+  "total": {
+    "mentions": 761,
+    "verbatim": 642,
+    "pct_verbatim": 84.36268068331144,
+    "clean": 666,
+    "pct_clean": 87.51642575558476
+  },
+  "by_kind": {
+    "doi": {
+      "mentions": 15,
+      "verbatim": 15,
+      "pct_verbatim": 100.0,
+      "clean": 15,
+      "pct_clean": 100.0
+    },
+    "figshare": {
+      "mentions": 6,
+      "verbatim": 4,
+      "pct_verbatim": 66.66666666666667,
+      "clean": 4,
+      "pct_clean": 66.66666666666667
+    },
+    "geo": {
+      "mentions": 123,
+      "verbatim": 123,
+      "pct_verbatim": 100.0,
+      "clean": 123,
+      "pct_clean": 100.0
+    },
+    "github": {
+      "mentions": 191,
+      "verbatim": 179,
+      "pct_verbatim": 93.717277486911,
+      "clean": 186,
+      "pct_clean": 97.38219895287958
+    },
+    "pdb": {
+      "mentions": 8,
+      "verbatim": 8,
+      "pct_verbatim": 100.0,
+      "clean": 8,
+      "pct_clean": 100.0
+    },
+    "sra": {
+      "mentions": 2,
+      "verbatim": 2,
+      "pct_verbatim": 100.0,
+      "clean": 2,
+      "pct_clean": 100.0
+    },
+    "url_other": {
+      "mentions": 393,
+      "verbatim": 297,
+      "pct_verbatim": 75.57251908396947,
+      "clean": 311,
+      "pct_clean": 79.13486005089058
+    },
+    "zenodo": {
+      "mentions": 23,
+      "verbatim": 14,
+      "pct_verbatim": 60.869565217391305,
+      "clean": 17,
+      "pct_clean": 73.91304347826087
+    }
+  },
+  "papers_with_any_item": 152
+}

@@ -1,0 +1,81 @@
+{
+  "population": {
+    "mentions": 761,
+    "found_first_run": 642,
+    "found_invisible_removed": 666,
+    "not_found_invisible_removed": 95,
+    "distinct_pairs": 520,
+    "distinct_not_found": 89,
+    "largest_residual_paper": "PMC10541796",
+    "largest_residual_paper_mentions": 10,
+    "papers": 152
+  },
+  "sets": {
+    "A": {
+      "n_cases": 30,
+      "counts": {
+        "check_artefact": 5,
+        "generic_or_truncated": 6,
+        "built_from_identifier": 11,
+        "copy_error": 0,
+        "only_in_supplement_or_figure": 0,
+        "address_added": 8,
+        "fabricated": 0
+      },
+      "groups": {
+        "In the paper, missed by the check": 5,
+        "Generic, cut or derivable from the paper": 17,
+        "Only in a supplement or figure": 0,
+        "Unsupported (likely fabrication)": 8
+      },
+      "unsupported_k": 8,
+      "unsupported_wilson95": [
+        0.1418266331959632,
+        0.44447961695188887
+      ],
+      "share_of_all": {
+        "point": 0.04169951817783618,
+        "wilson95_scaled": [
+          0.022177883508961396,
+          0.06950469700036108
+        ]
+      },
+      "not_found_population": 119,
+      "denominator": 761,
+      "papers_in_sample": 18
+    },
+    "B": {
+      "n_cases": 30,
+      "counts": {
+        "check_artefact": 5,
+        "generic_or_truncated": 4,
+        "built_from_identifier": 10,
+        "copy_error": 0,
+        "only_in_supplement_or_figure": 0,
+        "address_added": 8,
+        "fabricated": 3
+      },
+      "groups": {
+        "In the paper, missed by the check": 5,
+        "Generic, cut or derivable from the paper": 14,
+        "Only in a supplement or figure": 0,
+        "Unsupported (likely fabrication)": 11
+      },
+      "unsupported_k": 11,
+      "unsupported_wilson95": [
+        0.2187392080610071,
+        0.5448643634520512
+      ],
+      "share_of_all": {
+        "point": 0.06275641025641025,
+        "wilson95_scaled": [
+          0.037438056764287755,
+          0.0932556314369857
+        ]
+      },
+      "not_found_population": 89,
+      "denominator": 520,
+      "papers_in_sample": 19
+    }
+  }
+}
