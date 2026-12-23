@@ -14,10 +14,10 @@ from pathlib import Path
 from statistics import median
 
 RES = Path(__file__).resolve().parents[1] / "results" / "judges"
-JUDGES = {"dsflash": "DeepSeek V4 Flash", "luna": "GPT-5.6 Luna", "glmflash": "GLM 5.3 Flash"}
+JUDGES = {"ds41low": "DeepSeek V4.1 Flash", "luna": "GPT-5.6 Luna", "glmflash": "GLM 5.3 Flash"}
 SUFF = {"COPILOT_BETTER", "TIE_HIGH"}
 
-rows = [r for r in csv.DictReader((RES / "verdicts.csv").open()) if r["stage"] == "flash_rerun"]
+rows = [r for r in csv.DictReader((RES / "verdicts.csv").open()) if r["stage"] in ("flash_rerun", "flash_ds41_af")]
 runs = sorted({r["comparison"] for r in rows})
 fields = sorted({r["field"] for r in rows})
 assert len(runs) == 10 and len(fields) == 21, (len(runs), len(fields))

@@ -31,7 +31,7 @@ n_papers = {sum(int(r[f"majority_{c}"]) for c in list(COL.values()) + ["NO_MAJOR
 assert len(n_papers) == 1
 N = n_papers.pop()
 
-JUDGES = [("dsflash", "DeepSeek V4 Flash", "o", S.BLUE[700], "none"),
+JUDGES = [("ds41low", "DeepSeek V4.1 Flash", "o", S.BLUE[700], "none"),
           ("luna", "GPT-5.6 Luna", "s", S.INK, S.INK),
           ("glmflash", "GLM 5.3 Flash", "^", S.GREEN, S.GREEN)]
 
@@ -87,9 +87,9 @@ labels = [S.RATING[k]["label"] for k in S.RATING_ORDER] + [NOMAJ["label"]]
 ax.legend(handles, labels, ncol=3, loc="lower left", bbox_to_anchor=(-0.02, 1.0), frameon=False,
           handlelength=1.0, columnspacing=1.0)
 
-axb.set_xlim(0.3, 1.0)
-axb.set_xticks([0.4, 0.6, 0.8, 1.0])
-axb.set_xticklabels(["40%", "60%", "80%", "100%"])
+axb.set_xlim(0.2, 1.0)
+axb.set_xticks([0.2, 0.4, 0.6, 0.8, 1.0])
+axb.set_xticklabels(["20%", "40%", "60%", "80%", "100%"])
 axb.set_xlabel("Sufficiency per judge")
 axb.xaxis.grid(True, zorder=0)
 axb.set_axisbelow(True)

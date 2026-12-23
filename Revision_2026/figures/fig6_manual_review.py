@@ -38,7 +38,7 @@ rates = {}
 for r in csv.DictReader((RES / "judges/rates.tsv").open(), delimiter="\t"):
     if r["comparison"] == "v0_vs_human_p30":
         rates[r["rater"]] = ast.literal_eval(r["mean_preference"])
-RATERS = [("gavin", "Curator"), ("dsflash", "DeepSeek V4 Flash"), ("luna", "GPT-5.6 Luna"),
+RATERS = [("gavin", "Curator"), ("ds41low", "DeepSeek V4.1 Flash"), ("luna", "GPT-5.6 Luna"),
           ("glmflash", "GLM 5.3 Flash"), ("majority", "Judge majority")]
 assert all(k in rates for k, _ in RATERS)
 

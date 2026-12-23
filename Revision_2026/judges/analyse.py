@@ -31,7 +31,7 @@ ORD = {c: i for i, c in enumerate(CLASSES)}
 PREF = {"HUMAN_BETTER": -1, "TIE_LOW": 0, "TIE_HIGH": 0, "COPILOT_BETTER": 1}
 WTL = {"HUMAN_BETTER": "loss", "TIE_LOW": "tie", "TIE_HIGH": "tie", "COPILOT_BETTER": "win"}
 JUDGES = run.JUDGE_NAMES
-LABEL = {"dsflash": "DeepSeek V4 Flash", "luna": "GPT-5.6 Luna", "glmflash": "GLM 5.3 Flash",
+LABEL = {"ds41low": "DeepSeek V4.1 Flash", "dsflash": "DeepSeek V4 Flash (superseded)", "luna": "GPT-5.6 Luna", "glmflash": "GLM 5.3 Flash",
          "gavin": "Gavin (human rater)", "majority": "Judge majority"}
 MISJOINED = ["PMC2752621", "PMC3967921"]  # TSV human side is another paper's text; prototype verdicts now use the registry entry
 # Gavin re-rated the two papers above against their own Registry entries on 22 Dec 2026 (rerate/). His ratings are read
@@ -543,7 +543,9 @@ def section_proto_vs_final(v: dict, papers30: list[str], suffix: str) -> list[st
 
 def section_spend() -> list[str]:
     # The tracked ledger holds the flash-tier stages that made these results; the stopped earlier run is archived.
-    led = [r for r in spend.ledger(tracked_only=True) if r["stage"].startswith("flash_")]
+    # Not in the paper: the superseded DeepSeek V4 Flash judge (dsflash) and the cut test on the 52 cut papers.
+    led = [r for r in spend.ledger(tracked_only=True) if r["stage"].startswith("flash_")
+           and r["judge"] != "dsflash" and r["stage"] not in ("flash_uncut_full", "flash_uncut_ctrl")]
     t = spend.totals(led)
     md = ["## Spend", "", "| Stage | Judge | Calls (attempts) | Route(s) | Provider(s) | USD |", "|---|---|---|---|---|---|"]
     for stage in sorted({r["stage"] for r in led}):

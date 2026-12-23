@@ -1,0 +1,91 @@
+{
+ "calls_new": 60,
+ "shares": {
+  "dsflash": {
+   "copilot_better": 0.3825396825396825,
+   "human_better": 0.30952380952380953,
+   "tie": 0.30793650793650795,
+   "sufficient": 0.623015873015873,
+   "unsupported_copilot": 0.15158730158730158,
+   "unsupported_human": 0.05
+  },
+  "ds41low": {
+   "copilot_better": 0.5817460317460318,
+   "human_better": 0.2388888888888889,
+   "tie": 0.17936507936507937,
+   "sufficient": 0.6952380952380952,
+   "unsupported_copilot": 0.3531746031746032,
+   "unsupported_human": 0.2515873015873016
+  },
+  "luna": {
+   "copilot_better": 0.5523809523809524,
+   "human_better": 0.30396825396825394,
+   "tie": 0.14365079365079364,
+   "sufficient": 0.6365079365079365,
+   "unsupported_copilot": 0.5769841269841269,
+   "unsupported_human": 0.3
+  },
+  "glmflash": {
+   "copilot_better": 0.5984126984126984,
+   "human_better": 0.24761904761904763,
+   "tie": 0.15396825396825398,
+   "sufficient": 0.7261904761904762,
+   "unsupported_copilot": 0.2626984126984127,
+   "unsupported_human": 0.18174603174603174
+  }
+ },
+ "wilcoxon_new_vs_old": {
+  "copilot_better": {
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  "human_better": {
+   "p": 0.027,
+   "p_holm": 0.0415
+  },
+  "tie": {
+   "p": 0.0003,
+   "p_holm": 0.0008
+  },
+  "sufficient": {
+   "p": 0.0207,
+   "p_holm": 0.0415
+  },
+  "unsupported_copilot": {
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  "unsupported_human": {
+   "p": 0.0,
+   "p_holm": 0.0
+  }
+ },
+ "kappa_linear_vs_gavin": {
+  "dsflash": 0.2375,
+  "ds41low": 0.2287,
+  "luna": 0.208,
+  "glmflash": 0.278
+ },
+ "kappa_change_new_minus_old": {
+  "estimate": -0.0088,
+  "ci95": [
+   -0.0852,
+   0.0623
+  ]
+ },
+ "order_consistency": {
+  "dsflash": 0.6508,
+  "ds41low": 0.8413,
+  "luna": 0.7524,
+  "glmflash": 0.7952
+ },
+ "gavin_shares": {
+  "COPILOT_BETTER": 0.5714,
+  "HUMAN_BETTER": 0.1111,
+  "TIE_HIGH": 0.2159,
+  "TIE_LOW": 0.1016
+ },
+ "significant": true,
+ "cost_usd": 0.3592,
+ "reasoning_tokens_median": 7198
+}

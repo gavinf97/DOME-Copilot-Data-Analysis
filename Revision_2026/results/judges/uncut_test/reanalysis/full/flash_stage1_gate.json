@@ -1,0 +1,34 @@
+{
+ "kappa_linear_vs_gavin_both_orders_p28": {
+  "dsflash": 0.2405,
+  "luna": 0.2148,
+  "glmflash": 0.2779
+ },
+ "kappa_linear_vs_gavin_both_orders_p30": {
+  "dsflash": 0.2312,
+  "luna": 0.2078,
+  "glmflash": 0.2639
+ },
+ "n_pairs_p28": {
+  "dsflash": 1176,
+  "luna": 1176,
+  "glmflash": 1176
+ },
+ "parse_failures": {
+  "dsflash": 0,
+  "luna": 0,
+  "glmflash": 0
+ },
+ "parse_failure_rate": {
+  "dsflash": 0.0,
+  "luna": 0.0,
+  "glmflash": 0.0
+ },
+ "kappa_below_0.15": [],
+ "kappa_ok": true,
+ "parse_ok": true,
+ "stage1_spent_usd_with_pilot": 1.4066,
+ "stage1_projected_usd": 1.4983,
+ "cost_within_1.3x": true,
+ "passed": true
+}

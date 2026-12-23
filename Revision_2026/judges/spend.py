@@ -36,7 +36,7 @@ DS_KEY = Path(os.environ.get("DEEPSEEK_API_KEY_FILE", "~/.config/dome/deepseek.k
 OR_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 # The hard stop counts the archived rows of the stopped earlier run too (5.27 USD).
-GLOBAL_CAP = 12.00  # hard stop on the ledger total, archived rows included
+GLOBAL_CAP = 15.00  # hard stop on the ledger total, archived rows included; 12.00, then 12.75, then 15.00 for the DeepSeek V4.1 redo, each raise approved by Gavin on 23 Dec 2026
 CHARS_PER_TOKEN_RESERVE = 3.0  # conservative token count for the reservation before a call
 VERIFY_EVERY = 25
 VERIFY_TOLERANCE = 0.15
@@ -44,12 +44,18 @@ VERIFY_SLACK_USD = 0.02  # OpenRouter rounds usage; avoids a false stop on the f
 
 # Stage caps in USD and expected calls. The call cap is expected calls plus 5%, rounded up.
 STAGE_CAP = {"flash_smoke": 0.02, "flash_pilot": 0.20, "flash_stage1": 3.00, "flash_stage2": 5.00, "flash_rerun": 1.00,
-             "flash_gateoff": 1.00}
+             "flash_gateoff": 1.00,
+             "flash_uncut_full": 1.40, "flash_uncut_ctrl": 0.80,
+             "flash_ds41_p30": 1.20,
+             "flash_ds41_ho": 2.60, "flash_ds41_v2p30": 0.80, "flash_ds41_af": 0.25}  # DeepSeek V4.1 Flash low reasoning, judges/ds41_test.py
 # flash_pilot: 9 expected calls plus the 3 zero-cost HTTP 400 attempts of the first pilot (GLM reasoning off).
 STAGE_CALLS = {"flash_smoke": 6, "flash_pilot": 12, "flash_stage1": 336, "flash_stage2": 516, "flash_rerun": 30,
-               "flash_gateoff": 84}  # 4 of the 30 in both orders and 20 held-out in one, 3 judges
+               "flash_gateoff": 84,
+               "flash_uncut_full": 128, "flash_uncut_ctrl": 128,
+               "flash_ds41_p30": 60,
+               "flash_ds41_ho": 192, "flash_ds41_v2p30": 60, "flash_ds41_af": 10}  # 4 of the 30 in both orders and 20 held-out in one, 3 judges
 # Each judge at most half of what the hard stop leaves after the earlier run: (12.00 - 5.27) / 2.
-JUDGE_CAP = {"dsflash": 3.36, "luna": 3.36, "glmflash": 3.36}
+JUDGE_CAP = {"dsflash": 3.36, "luna": 3.36, "glmflash": 3.36, "ds41low": 4.00}
 
 # Three judges from three model families, small and fast tiers, all through OpenRouter, each pinned to one
 # endpoint (no fallbacks, every parameter supported). USD per token, list prices read on 2026-12-21.
@@ -57,6 +63,10 @@ JUDGES = {
     "dsflash": {"model": "deepseek/deepseek-v4-flash", "endpoint": "cohere/fp8", "quant": "fp8", "max_tokens": 4000,
                 "price": {"in": 0.07e-6, "hit": 0.014e-6, "out": 0.14e-6},
                 "extra": {"reasoning": {"enabled": False}, "temperature": 0}},
+    # Test judge (23 Dec 2026, Gavin's choice): DeepSeek V4.1 Flash 1214 with reasoning at its lowest effort, low.
+    "ds41low": {"model": "deepseek/deepseek-v4.1-flash-1214", "endpoint": "cohere/fp8", "quant": "fp8", "max_tokens": 16000,
+                "price": {"in": 0.10e-6, "hit": 0.0025e-6, "out": 0.50e-6},
+                "extra": {"reasoning": {"effort": "low"}, "temperature": 0}},
     "luna": {"model": "openai/gpt-5.6-luna", "endpoint": "openai", "quant": "unknown", "max_tokens": 6000,
              "price": {"in": 0.20e-6, "hit": 0.02e-6, "out": 1.20e-6},
              "extra": {"reasoning": {"effort": "minimal"}}},  # temperature is not a supported parameter

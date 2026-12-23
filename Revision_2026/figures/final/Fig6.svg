@@ -1240,8 +1240,8 @@ L 313.806614 360.382154
 " clip-path="url(#p06908a99cd)" style="fill: none; stroke: #1757ac; stroke-width: 1.4"/>
    </g>
    <g id="line2d_30">
-    <path d="M 134.557228 373.259077 
-L 229.583622 373.259077 
+    <path d="M 239.951622 373.259077 
+L 292.199811 373.259077 
 " clip-path="url(#p06908a99cd)" style="fill: none; stroke: #666666; stroke-width: 1.4"/>
    </g>
    <g id="line2d_31">
@@ -1255,8 +1255,8 @@ L 298.26822 399.012923
 " clip-path="url(#p06908a99cd)" style="fill: none; stroke: #666666; stroke-width: 1.4"/>
    </g>
    <g id="line2d_33">
-    <path d="M 212.684598 411.889846 
-L 288.036283 411.889846 
+    <path d="M 247.734425 411.889846 
+L 302.540598 411.889846 
 " clip-path="url(#p06908a99cd)" style="fill: none; stroke: #191919; stroke-width: 1.4"/>
    </g>
    <g id="line2d_34">
@@ -1296,7 +1296,7 @@ z
     <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="319.249134" y="362.19231" transform="rotate(-0 319.249134 362.19231)">0.46</text>
    </g>
    <g id="line2d_36">
-    <path d="M 182.505827 373.259077 
+    <path d="M 265.422614 373.259077 
 " clip-path="url(#p06908a99cd)" style="fill: none; stroke: #666666; stroke-width: 1.5; stroke-linecap: round"/>
     <defs>
      <path id="m8ef9384064" d="M -2.25 2.25 
@@ -1307,14 +1307,14 @@ z
 " style="stroke: #666666; stroke-linejoin: miter"/>
     </defs>
     <g clip-path="url(#p06908a99cd)">
-     <use xlink:href="#m8ef9384064" x="182.505827" y="373.259077" style="fill: #666666; stroke: #666666; stroke-linejoin: miter"/>
+     <use xlink:href="#m8ef9384064" x="265.422614" y="373.259077" style="fill: #666666; stroke: #666666; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_113">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="69.845669" y="375.069233" transform="rotate(-0 69.845669 375.069233)">DeepSeek V4 Flash</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #666666" x="69.845669" y="375.069233" transform="rotate(-0 69.845669 375.069233)">DeepSeek V4.1 Flash</text>
    </g>
    <g id="text_114">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="235.026142" y="375.069233" transform="rotate(-0 235.026142 375.069233)">0.05</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="297.642331" y="375.069233" transform="rotate(-0 297.642331 375.069233)">0.36</text>
    </g>
    <g id="line2d_37">
     <path d="M 235.189417 386.136 
@@ -1343,7 +1343,7 @@ z
     <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="303.71074" y="400.823079" transform="rotate(-0 303.71074 400.823079)">0.36</text>
    </g>
    <g id="line2d_39">
-    <path d="M 250.482898 411.889846 
+    <path d="M 274.947024 411.889846 
 " clip-path="url(#p06908a99cd)" style="fill: none; stroke: #191919; stroke-width: 1.5; stroke-linecap: round"/>
     <defs>
      <path id="mc72f25a3fa" d="M -0 3.181981 
@@ -1354,14 +1354,14 @@ z
 " style="stroke: #191919; stroke-linejoin: miter"/>
     </defs>
     <g clip-path="url(#p06908a99cd)">
-     <use xlink:href="#mc72f25a3fa" x="250.482898" y="411.889846" style="fill: #191919; stroke: #191919; stroke-linejoin: miter"/>
+     <use xlink:href="#mc72f25a3fa" x="274.947024" y="411.889846" style="fill: #191919; stroke: #191919; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_119">
     <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: end; fill: #191919" x="69.845669" y="413.700002" transform="rotate(-0 69.845669 413.700002)">Judge majority</text>
    </g>
    <g id="text_120">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="293.478803" y="413.700002" transform="rotate(-0 293.478803 413.700002)">0.30</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #666666" x="307.983118" y="413.700002" transform="rotate(-0 307.983118 413.700002)">0.39</text>
    </g>
   </g>
   <g id="text_121">

@@ -4,11 +4,11 @@ Three judges from three model families, none from Mistral (the system under test
 
 ## Judges and settings
 
-- DeepSeek V4 Flash (`dsflash`): OpenRouter model `deepseek/deepseek-v4-flash`, pinned to the endpoint cohere/fp8 (fp8) with allow_fallbacks false and require_parameters true; reasoning {'enabled': False}, temperature 0; JSON output; max_tokens 4000. List price per million tokens: 0.07 input, 0.014 cached input, 0.14 output.
+- DeepSeek V4.1 Flash (`ds41low`): OpenRouter model `deepseek/deepseek-v4.1-flash-1214`, pinned to the endpoint cohere/fp8 (fp8) with allow_fallbacks false and require_parameters true; reasoning {'effort': 'low'}, temperature 0; JSON output; max_tokens 16000. List price per million tokens: 0.1 input, 0.0025 cached input, 0.5 output.
 - GPT-5.6 Luna (`luna`): OpenRouter model `openai/gpt-5.6-luna`, pinned to the endpoint openai (unknown) with allow_fallbacks false and require_parameters true; reasoning {'effort': 'minimal'}; JSON output; max_tokens 6000. List price per million tokens: 0.2 input, 0.02 cached input, 1.2 output.
 - GLM 5.3 Flash (`glmflash`): OpenRouter model `z-ai/glm-5.3-flash`, pinned to the endpoint wafer/us (nvfp4) with allow_fallbacks false and require_parameters true; reasoning {'effort': 'minimal'}, temperature 0; JSON output; max_tokens 16000. List price per million tokens: 0.042 input, 0.041 cached input, 0.184 output.
 
-Pilot (3 papers, prototype vs human, one order): DeepSeek V4 Flash 0.009064 USD, 40880 prompt and 1142 completion tokens per call, provider Cohere; GPT-5.6 Luna 0.035602 USD, 41196 prompt and 1307 completion tokens per call, provider OpenAI; GLM 5.3 Flash 0.010442 USD, 43708 prompt and 4050 completion tokens per call, provider Wafer. All replies parsed: True. Gate passed: True.
+Pilot (3 papers, prototype vs human, one order): DeepSeek V4 Flash (superseded) 0.009064 USD, 40880 prompt and 1142 completion tokens per call, provider Cohere; GPT-5.6 Luna 0.035602 USD, 41196 prompt and 1307 completion tokens per call, provider OpenAI; GLM 5.3 Flash 0.010442 USD, 43708 prompt and 4050 completion tokens per call, provider Wafer. All replies parsed: True. Gate passed: True.
 
 Gate refusals: the relevance gate refused 24 of the 222 registry papers in March 2026. A refusal is not a draft, so these papers were judged on drafts made with the same code and models and the gate switched off (results/gate_off/README.md, stage flash_gateoff). The gate itself is evaluated separately. Section 5b repeats the held-out result without these papers.
 
@@ -20,7 +20,7 @@ Human side: for the prototype comparison, the exact values in Gavin's rating TSV
 
 Baseline before the first call of the study (2026-12-21T21:15:32Z): OpenRouter key usage 0.011547956 USD, DeepSeek balance 9.37 USD.
 
-Money checks (spend.py, before every call): STOP file, hard stop 12.00 USD on the ledger total, stage caps flash_smoke 0.02, flash_pilot 0.20, flash_stage1 3.00, flash_stage2 5.00, flash_rerun 1.00, flash_gateoff 1.00 USD, judge caps dsflash 3.36, luna 3.36, glmflash 3.36 USD, call cap per stage (expected plus failed attempts already spent, plus 5%), and a check of the true OpenRouter key usage against the ledger every 25 calls (abort above 15%).
+Money checks (spend.py, before every call): STOP file, hard stop 15.00 USD on the ledger total, stage caps flash_smoke 0.02, flash_pilot 0.20, flash_stage1 3.00, flash_stage2 5.00, flash_rerun 1.00, flash_gateoff 1.00, flash_uncut_full 1.40, flash_uncut_ctrl 0.80, flash_ds41_p30 1.20, flash_ds41_ho 2.60, flash_ds41_v2p30 0.80, flash_ds41_af 0.25 USD, judge caps dsflash 3.36, luna 3.36, glmflash 3.36, ds41low 4.00 USD, call cap per stage (expected plus failed attempts already spent, plus 5%), and a check of the true OpenRouter key usage against the ledger every 25 calls (abort above 15%).
 
 ## Keys
 
@@ -32,25 +32,24 @@ spend.py reads the OpenRouter key from the file named by OPENROUTER_API_KEY_FILE
 
 | Stage | Judge | Calls (attempts) | Route(s) | Provider(s) | USD |
 |---|---|---|---|---|---|
-| flash_gateoff | DeepSeek V4 Flash | 32 | openrouter | Cohere | 0.1212 |
+| flash_ds41_af | DeepSeek V4.1 Flash | 11 | openrouter | Cohere | 0.0655 |
+| flash_ds41_ho | DeepSeek V4.1 Flash | 194 | openrouter | Cohere | 1.3309 |
+| flash_ds41_p30 | DeepSeek V4.1 Flash | 60 | openrouter | Cohere | 0.3592 |
+| flash_ds41_v2p30 | DeepSeek V4.1 Flash | 61 | openrouter | Cohere | 0.2555 |
 | flash_gateoff | GLM 5.3 Flash | 33 | openrouter | Wafer | 0.1040 |
 | flash_gateoff | GPT-5.6 Luna | 32 | openrouter | OpenAI | 0.4667 |
-| flash_pilot | DeepSeek V4 Flash | 3 | openrouter | Cohere | 0.0091 |
 | flash_pilot | GLM 5.3 Flash | 7 | openrouter | Wafer | 0.0104 |
 | flash_pilot | GPT-5.6 Luna | 3 | openrouter | OpenAI | 0.0356 |
-| flash_rerun | DeepSeek V4 Flash | 10 | openrouter | Cohere | 0.0427 |
 | flash_rerun | GLM 5.3 Flash | 10 | openrouter | Wafer | 0.0392 |
 | flash_rerun | GPT-5.6 Luna | 10 | openrouter | OpenAI | 0.1735 |
-| flash_stage1 | DeepSeek V4 Flash | 113 | openrouter | Cohere | 0.1959 |
 | flash_stage1 | GLM 5.3 Flash | 139 | openrouter | Wafer | 0.2685 |
 | flash_stage1 | GPT-5.6 Luna | 130 | openrouter | OpenAI | 0.8872 |
-| flash_stage2 | DeepSeek V4 Flash | 172 | openrouter | Cohere | 0.3485 |
 | flash_stage2 | GLM 5.3 Flash | 175 | openrouter | Wafer | 0.3358 |
 | flash_stage2 | GPT-5.6 Luna | 172 | openrouter | OpenAI | 1.4610 |
 
-Total 4.4993 USD: OpenRouter 4.4993, DeepSeek direct 0.0000.
+Total 5.7931 USD: OpenRouter 5.7931, DeepSeek direct 0.0000.
 
-Attempt statuses: {'http_error': 17, 'ok': 990, 'parse_fail': 34}.
+Attempt statuses: {'http_error': 17, 'ok': 982, 'parse_fail': 38}.
 Calls that failed for good: 0 ({}).
 
 ## Files

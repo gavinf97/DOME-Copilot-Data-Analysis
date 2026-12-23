@@ -1,0 +1,67 @@
+{
+ "judges": {
+  "dsflash": {
+   "model": "deepseek/deepseek-v4-flash",
+   "endpoint": "cohere/fp8",
+   "providers": [
+    "Cohere"
+   ],
+   "models_returned": [
+    "deepseek/deepseek-v4-flash"
+   ],
+   "attempts": 3,
+   "measured_usd": 0.009064,
+   "mean_measured_usd": 0.003021,
+   "mean_estimate_usd": 0.002913,
+   "ratio": 1.037,
+   "mean_prompt_tokens": 40880,
+   "mean_completion_tokens": 1142,
+   "mean_reasoning_tokens": 0,
+   "mean_latency_s": 10.2
+  },
+  "luna": {
+   "model": "openai/gpt-5.6-luna",
+   "endpoint": "openai",
+   "providers": [
+    "OpenAI"
+   ],
+   "models_returned": [
+    "openai/gpt-5.6-luna"
+   ],
+   "attempts": 3,
+   "measured_usd": 0.035602,
+   "mean_measured_usd": 0.011867,
+   "mean_estimate_usd": 0.010185,
+   "ratio": 1.165,
+   "mean_prompt_tokens": 41196,
+   "mean_completion_tokens": 1307,
+   "mean_reasoning_tokens": 277,
+   "mean_latency_s": 11.8
+  },
+  "glmflash": {
+   "model": "z-ai/glm-5.3-flash",
+   "endpoint": "wafer/us",
+   "providers": [
+    "Wafer"
+   ],
+   "models_returned": [
+    "z-ai/glm-5.3-flash"
+   ],
+   "attempts": 7,
+   "measured_usd": 0.010442,
+   "mean_measured_usd": 0.003481,
+   "mean_estimate_usd": 0.002409,
+   "ratio": 1.445,
+   "mean_prompt_tokens": 43708,
+   "mean_completion_tokens": 4050,
+   "mean_reasoning_tokens": 2993,
+   "mean_latency_s": 26.9
+  }
+ },
+ "parsed": 9,
+ "expected": 9,
+ "all_parsed": true,
+ "cost_within_1.3x": false,
+ "passed": true,
+ "user_acceptance": "GLM 5.3 Flash pilot cost ratio 1.445 (mandatory reasoning plus one parse retry); accepted by the user on 2026-12-21. All 9 replies parsed."
+}

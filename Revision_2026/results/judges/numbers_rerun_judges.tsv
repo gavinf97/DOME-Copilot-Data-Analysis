@@ -1,14 +1,14 @@
 key	value	note	script	result_file
 rj.runs	10	runs rated	Revision_2026/judges/rerun_scores.py	rerun_scores.md
-rj.cb_min	7	fewest fields per run where the judge majority found DOME Copilot better than the expert entry	Revision_2026/judges/rerun_scores.py	rerun_scores.md
-rj.cb_max	13	most such fields per run	Revision_2026/judges/rerun_scores.py	rerun_scores.md
-rj.cb_median	10.5	median such fields per run	Revision_2026/judges/rerun_scores.py	rerun_scores.md
-rj.suff_min	7	fewest sufficient fields per run (majority Copilot better or tie at high quality)	Revision_2026/judges/rerun_scores.py	rerun_scores.md
+rj.cb_min	8	fewest fields per run where the judge majority found DOME Copilot better than the expert entry	Revision_2026/judges/rerun_scores.py	rerun_scores.md
+rj.cb_max	12	most such fields per run	Revision_2026/judges/rerun_scores.py	rerun_scores.md
+rj.cb_median	11	median such fields per run	Revision_2026/judges/rerun_scores.py	rerun_scores.md
+rj.suff_min	9	fewest sufficient fields per run (majority Copilot better or tie at high quality)	Revision_2026/judges/rerun_scores.py	rerun_scores.md
 rj.suff_max	13	most sufficient fields per run	Revision_2026/judges/rerun_scores.py	rerun_scores.md
 rj.fields_same_all	9	fields with the same majority verdict in all ten runs	Revision_2026/judges/rerun_scores.py	rerun_scores.md
-rj.fields_same_8	13	fields with the same majority verdict in at least eight of the ten runs	Revision_2026/judges/rerun_scores.py	rerun_scores.md
-rj.dsflash.cb_min_pct	29	DeepSeek V4 Flash: lowest share of fields Copilot better in one run	Revision_2026/judges/rerun_scores.py	rerun_scores.md
-rj.dsflash.cb_max_pct	48	DeepSeek V4 Flash: highest share	Revision_2026/judges/rerun_scores.py	rerun_scores.md
+rj.fields_same_8	15	fields with the same majority verdict in at least eight of the ten runs	Revision_2026/judges/rerun_scores.py	rerun_scores.md
+rj.ds41low.cb_min_pct	38	DeepSeek V4.1 Flash: lowest share of fields Copilot better in one run	Revision_2026/judges/rerun_scores.py	rerun_scores.md
+rj.ds41low.cb_max_pct	62	DeepSeek V4.1 Flash: highest share	Revision_2026/judges/rerun_scores.py	rerun_scores.md
 rj.luna.cb_min_pct	48	GPT-5.6 Luna: lowest share of fields Copilot better in one run	Revision_2026/judges/rerun_scores.py	rerun_scores.md
 rj.luna.cb_max_pct	76	GPT-5.6 Luna: highest share	Revision_2026/judges/rerun_scores.py	rerun_scores.md
 rj.glmflash.cb_min_pct	38	GLM 5.3 Flash: lowest share of fields Copilot better in one run	Revision_2026/judges/rerun_scores.py	rerun_scores.md

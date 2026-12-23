@@ -48,7 +48,9 @@ def _throttle(judge: str) -> None:
         _last_start[judge] = time.monotonic()
 
 
-JUDGE_NAMES = ("dsflash", "luna", "glmflash")
+# DeepSeek V4.1 Flash 1214 with low reasoning (ds41low) replaced DeepSeek V4 Flash with reasoning off (dsflash) on
+# 23 Dec 2026; the dsflash verdicts are in archive/superseded_dsflash_v4_2026-12-23 and their ledger rows stay.
+JUDGE_NAMES = ("ds41low", "luna", "glmflash")
 # In Gavin's rating TSV the human side of these two papers is another paper's text. Their prototype comparison
 # uses the paper's own registry entry as the human side, the same source the final-system comparison uses.
 MISJOINED_HUMAN = {"PMC2752621", "PMC3967921"}
@@ -344,7 +346,7 @@ def estimate() -> None:
     """Estimate from measured token counts. The stopped run with larger models measured, on the same stage 1
     prompts, characters per prompt token and output tokens per call for each model family; the flash judges
     are priced with those counts."""
-    family = {"dsflash": "deepseek", "luna": "terra", "glmflash": "glm"}
+    family = {"ds41low": "deepseek", "dsflash": "deepseek", "luna": "terra", "glmflash": "glm"}
     old = [r for r in spend.ledger() if r["stage"] == "stage1" and r["status"] == "ok"]
     cpt, out_tok = {}, {}
     for j, fam in family.items():
