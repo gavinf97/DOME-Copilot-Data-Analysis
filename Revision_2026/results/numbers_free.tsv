@@ -158,43 +158,7 @@ h.check_papers	30	papers whose human text was compared with the paper's own Regi
 h.check_papers_all_fields_equal	27	papers where all 21 human fields equal the paper's own entry	stats/check_human_side.py	results/human_side_check.json
 h.check_PMC2752621_fields_equal	0	of 21 fields, equal to the paper's own Registry entry (PineSAP--sequence alignment and SNP identification pipeline.)	stats/check_human_side.py	results/human_side_check.json
 h.check_PMC3967921_fields_equal	2	of 21 fields, equal to the paper's own Registry entry (An integrated model of multiple-condition ChIP-Seq data reve)	stats/check_human_side.py	results/human_side_check.json
-gate.222_rejected	24	222 registry papers rejected by the gate, of 222	stats/gate.py	results/gate.json
-gate.222_passed	198	222 registry papers passed by the gate	stats/gate.py	results/gate.json
-gate.pos_rejected	14	1,012 positives rejected by the gate, of 1012	stats/gate.py	results/gate.json
-gate.pos_passed	998	1,012 positives passed by the gate	stats/gate.py	results/gate.json
-gate.neg_rejected	546	1,012 negatives rejected by the gate, of 1012	stats/gate.py	results/gate.json
-gate.neg_passed	466	1,012 negatives passed by the gate	stats/gate.py	results/gate.json
-gate.sensitivity_positives_pct	98.6	sensitivity on the 1,012 positives, percent (998 of 1012)	stats/gate.py	results/gate.json
-gate.sensitivity_positives_wilson95	97.7 to 99.2	Wilson 95% CI in percent	stats/gate.py	results/gate.json
-gate.sensitivity_222_pct	89.2	sensitivity on the 222 registry papers, percent (198 of 222)	stats/gate.py	results/gate.json
-gate.sensitivity_222_wilson95	84.4 to 92.6	Wilson 95% CI in percent	stats/gate.py	results/gate.json
-gate.sensitivity_pooled_pct	96.9	sensitivity pooled over 1,234 positives, percent (1196 of 1234)	stats/gate.py	results/gate.json
-gate.sensitivity_pooled_wilson95	95.8 to 97.7	Wilson 95% CI in percent	stats/gate.py	results/gate.json
-gate.specificity_pct	54.0	specificity on the 1,012 negatives, percent (546 of 1012)	stats/gate.py	results/gate.json
-gate.specificity_wilson95	50.9 to 57.0	Wilson 95% CI in percent	stats/gate.py	results/gate.json
-gate.precision_pooled_pct	72.0	precision, pooled positives against the 1,012 negatives, percent (1196 of 1662)	stats/gate.py	results/gate.json
-gate.precision_pooled_wilson95	69.8 to 74.1	Wilson 95% CI in percent	stats/gate.py	results/gate.json
-gate.npv_pooled_pct	93.5	negative predictive value, pooled, percent (546 of 584)	stats/gate.py	results/gate.json
-gate.npv_pooled_wilson95	91.2 to 95.2	Wilson 95% CI in percent	stats/gate.py	results/gate.json
-gate.f1_pooled	0.826	F1, pooled	stats/gate.py	results/gate.json
-gate.f1_pooled_ci95	0.816 to 0.836	bootstrap 95% CI, 10,000 resamples, positives and negatives resampled separately, seed 20261221	stats/gate.py	results/gate.json
-gate.mcc_pooled	0.577	Matthews correlation coefficient, pooled	stats/gate.py	results/gate.json
-gate.mcc_pooled_ci95	0.547 to 0.606	bootstrap 95% CI, same method	stats/gate.py	results/gate.json
-gate.confusion_tp	1196	pooled confusion matrix, TP	stats/gate.py	results/gate.json
-gate.confusion_fn	38	pooled confusion matrix, FN	stats/gate.py	results/gate.json
-gate.confusion_tn	546	pooled confusion matrix, TN	stats/gate.py	results/gate.json
-gate.confusion_fp	466	pooled confusion matrix, FP	stats/gate.py	results/gate.json
-gate.pos_vs_neg_precision_pct	68.2	precision, 1,012 positives against 1,012 negatives only	stats/gate.py	results/gate.json
-gate.pos_vs_neg_npv_pct	97.5	NPV, 1,012 against 1,012 only	stats/gate.py	results/gate.json
-gate.pos_vs_neg_f1	0.806	F1, 1,012 against 1,012 only	stats/gate.py	results/gate.json
-gate.pos_vs_neg_f1_ci95	0.795 to 0.817	bootstrap 95% CI	stats/gate.py	results/gate.json
-gate.pos_vs_neg_mcc	0.588	MCC, 1,012 against 1,012 only	stats/gate.py	results/gate.json
-gate.pos_vs_neg_mcc_ci95	0.560 to 0.613	bootstrap 95% CI	stats/gate.py	results/gate.json
-gate.falsely_rejected_n	38	papers of the 222 and the positives that the gate rejected	stats/gate.py	results/gate.json
-gate.negatives_passed_n	466	negatives that the gate let through (up to 100 of them can be labelled by hand)	stats/gate.py	results/gate.json
 v0v2.222.n_papers	222	all 222 registry papers	stats/v0v2.py	results/v0v2.json
-v0v2.222.n_rejected_v2_excluded	0	papers that the final system rejected and that are left out of this comparison	stats/v0v2.py	results/v0v2.json
-v0v2.222.n_gate_off_drafts	24	papers compared through a final-system draft made with the relevance gate off (results/gate_off)	stats/v0v2.py	results/v0v2.json
 v0v2.222.v0.n_answers	4662	first development prototype, answers (all 222 registry papers)	stats/v0v2.py	results/v0v2.json
 v0v2.222.v0.len_median	1504	first development prototype, median length in characters (all 222 registry papers)	stats/v0v2.py	results/v0v2.json
 v0v2.222.v0.len_q1	927	first development prototype, first quartile of the length in characters (all 222 registry papers)	stats/v0v2.py	results/v0v2.json
@@ -226,40 +190,6 @@ v0v2.222.length_wilcoxon_p	1.01e-36	two-sided p-value	stats/v0v2.py	results/v0v2
 v0v2.222.paper_mean_length_median_v0	1401	median over papers of the mean answer length, first development prototype, characters	stats/v0v2.py	results/v0v2.json
 v0v2.222.paper_mean_length_median_v2	401	median over papers of the mean answer length, final system, characters	stats/v0v2.py	results/v0v2.json
 v0v2.222.fields_length_p_below_0.05	21	fields (of 21) where the answer length differs between the versions at p below 0.05, unadjusted per-field Wilcoxon tests	stats/v0v2.py	results/v0v2.json
-v0v2.pos.n_papers	998	1,012 positives that pass the gate	stats/v0v2.py	results/v0v2.json
-v0v2.pos.n_rejected_v2_excluded	14	papers that the final system rejected and that are left out of this comparison	stats/v0v2.py	results/v0v2.json
-v0v2.pos.n_gate_off_drafts	0	papers compared through a final-system draft made with the relevance gate off (results/gate_off)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.n_answers	20958	first development prototype, answers (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.len_median	1469	first development prototype, median length in characters (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.len_q1	807	first development prototype, first quartile of the length in characters (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.len_q3	1892	first development prototype, third quartile of the length in characters (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.pct_not_applicable	4.42	first development prototype, answers that say not applicable, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.pct_nei_text	13.2	first development prototype, answers that contain the text 'not enough information', percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.pct_nei_only	13.16	first development prototype, answers that consist only of that text, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.urls_per_answer	0.028	first development prototype, links per answer (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.pct_with_url	1.8	first development prototype, answers with at least one link, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.pct_url_own_line_of_all	0.0	first development prototype, answers with a link on its own line, percent of all answers (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.pct_url_own_line_of_with_url	1.0	first development prototype, answers with a link on its own line, percent of answers with a link (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.pct_labelled	0.6	first development prototype, answers with at least one labelled sub-answer, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v0.pct_labelled_2plus	0.5	first development prototype, answers with two or more labelled sub-answers, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.n_answers	20958	final system, answers (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.len_median	235	final system, median length in characters (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.len_q1	108	final system, first quartile of the length in characters (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.len_q3	519	final system, third quartile of the length in characters (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.pct_not_applicable	0.01	final system, answers that say not applicable, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.pct_nei_text	53.0	final system, answers that contain the text 'not enough information', percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.pct_nei_only	0.01	final system, answers that consist only of that text, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.urls_per_answer	0.084	final system, links per answer (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.pct_with_url	3.3	final system, answers with at least one link, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.pct_url_own_line_of_all	0.7	final system, answers with a link on its own line, percent of all answers (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.pct_url_own_line_of_with_url	22.3	final system, answers with a link on its own line, percent of answers with a link (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.pct_labelled	90.8	final system, answers with at least one labelled sub-answer, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.v2.pct_labelled_2plus	78.7	final system, answers with two or more labelled sub-answers, percent (1,012 positives that pass the gate)	stats/v0v2.py	results/v0v2.json
-v0v2.pos.length_wilcoxon_W	1696.0	Wilcoxon signed-rank statistic of the per-paper mean answer length, prototype against final system	stats/v0v2.py	results/v0v2.json
-v0v2.pos.length_wilcoxon_p	1.14e-162	two-sided p-value	stats/v0v2.py	results/v0v2.json
-v0v2.pos.paper_mean_length_median_v0	1338	median over papers of the mean answer length, first development prototype, characters	stats/v0v2.py	results/v0v2.json
-v0v2.pos.paper_mean_length_median_v2	354	median over papers of the mean answer length, final system, characters	stats/v0v2.py	results/v0v2.json
-v0v2.pos.fields_length_p_below_0.05	20	fields (of 21) where the answer length differs between the versions at p below 0.05, unadjusted per-field Wilcoxon tests	stats/v0v2.py	results/v0v2.json
 urls.mentions	3031	links and identifiers (URLs, DOIs, accessions) in the final system's answers for the 222 and the 1,012 positives	stats/urls.py	results/urls.json
 urls.found_verbatim_n	1946	found word for word in the pdftotext text of the paper and its supplement PDFs (first run)	stats/urls.py	results/urls.json
 urls.found_verbatim_pct	64.2	percent of mentions	stats/urls.py	results/urls.json

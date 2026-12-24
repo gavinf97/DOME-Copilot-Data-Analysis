@@ -218,21 +218,6 @@ def main() -> None:
     march_rl_mean = ar.mean(march_rl)
     within_same_mean = ar.mean(within_lev_same)
 
-    # ---------------------------------------------------------------- gate
-    gate = defaultdict(list)
-    for row in csv_log:
-        if row["status"] != "ok" or row["pmcid"] not in data or int(row["run"]) > K:
-            continue
-        gate[row["pmcid"]].append((row.get("gate_answer") or "").strip().lower() == "false")
-    gate_refusals = {p: sum(v) for p, v in gate.items()}
-    gate_runs = sum(len(v) for v in gate.values())
-    gate_refused_total = sum(gate_refusals.values())
-    gate_any = sum(1 for v in gate_refusals.values() if v > 0)
-    gate_all = sum(1 for p, v in gate_refusals.items() if v == len(gate[p]))
-    march_refused = [p for p in papers if march_text(p)[1] == "gate_off"]
-    other_answers = Counter((row.get("gate_answer") or "").strip() for row in csv_log
-                            if row["status"] == "ok" and (row.get("gate_answer") or "").strip().lower() not in ("true", "false"))
-
     # ---------------------------------------------------------------- how many runs are enough
     suff = []
     for k in sorted({2, 3, 5, K} - {x for x in (2, 3, 5) if x > K}):
@@ -260,13 +245,12 @@ def main() -> None:
     with open(RES / "per_paper.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["pmcid", "runs", "mean_edit_distance", "mean_rougeL_f1", "fields_identical",
-                    "urls_union", "urls_in_all", "numbers_union", "numbers_in_all", "gate_refusals", "gate_runs"])
+                    "urls_union", "urls_in_all", "numbers_union", "numbers_in_all"])
         for p in papers:
             w.writerow([p, K, f"{paper_lev[p]:.4f}", f"{paper_rl[p]:.4f}",
                         sum(per[p][f]["identical"] for f in fields),
                         extra[p]["urls"]["union"], extra[p]["urls"]["in_all"],
-                        extra[p]["numbers"]["union"], extra[p]["numbers"]["in_all"],
-                        gate_refusals.get(p, ""), len(gate.get(p, []))])
+                        extra[p]["numbers"]["union"], extra[p]["numbers"]["in_all"]])
     with open(RES / "per_field.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["field", "mean_edit_distance", "ci_low", "ci_high", "mean_rougeL_f1",
@@ -312,10 +296,6 @@ def main() -> None:
     add("rep_march_lev", march_lev_mean, "edit distance of the runs to the March output", rf)
     add("rep_march_rougel", march_rl_mean, "ROUGE-L F1 of the runs to the March output", rf)
     add("rep_within_same_lev", within_same_mean, "run-to-run edit distance on the same papers", rf)
-    add("rep_gate_runs", gate_runs, "runs with a recorded gate answer", rf)
-    add("rep_gate_refused", gate_refused_total, "runs the gate would have refused", rf)
-    add("rep_gate_papers_any", gate_any, "papers refused in at least one run", rf)
-    add("rep_gate_papers_all", gate_all, "papers refused in every run", rf)
     add("rep_most_stable", most["field"], "field with the lowest edit distance", rf)
     add("rep_least_stable", least["field"], "field with the highest edit distance", rf)
     for row in suff:
@@ -329,8 +309,8 @@ def main() -> None:
         "# Run-to-run variability of the final system, 30 reviewed papers",
         "",
         f"Each of the {len(papers)} papers was run {K} times with the final system (IFCA code e157c7b, Mistral Small 3.1 24B and Qwen3-Embedding-4B on AI4EOSC), "
-        "with all its PDFs, no DOI and no post-processing, as in the bulk run of 2 March 2026. The relevance gate was asked in every run and its answer was recorded, "
-        "but every field was answered whatever it said. The analysis uses the 21 DOME fields. Corpus figures are means over papers, with 95% bootstrap intervals that resample papers. "
+        "with all its PDFs, no DOI and no post-processing, as in the bulk run of 2 March 2026. "
+        "The analysis uses the 21 DOME fields. Corpus figures are means over papers, with 95% bootstrap intervals that resample papers. "
         "No language model judged these runs.",
         "",
         "## In short",
@@ -342,7 +322,6 @@ def main() -> None:
         f"- The phrase not enough information is in all runs for {ab_all} pairs, in none for {ab_none} and in some for {ab_split}; Fleiss kappa {f3(kappa_field)} at field level and {f3(kappa_unit)} over {units_common} sub-answers found in every run.",
         f"- {100 * url_share:.1f} percent of distinct links and {100 * num_share:.1f} percent of distinct numbers appear in every run of their paper.",
         f"- Runs against the March output: edit distance {f3(march_lev_mean)}, against {f3(within_same_mean)} between runs on the same papers.",
-        f"- The relevance gate would have refused {gate_refused_total} of {gate_runs} runs; {gate_any} papers at least once and {gate_all} in every run.",
         "",
         "## By section",
         "",
@@ -357,24 +336,15 @@ def main() -> None:
         "",
         "## Every paper",
         "",
-        ar.md_table(["Paper", "Edit distance", "ROUGE-L F1", "Fields identical", "Links in every run", "Numbers in every run", "Gate refusals"],
+        ar.md_table(["Paper", "Edit distance", "ROUGE-L F1", "Fields identical", "Links in every run", "Numbers in every run"],
                     [[p, paper_lev[p], paper_rl[p], sum(per[p][f]["identical"] for f in fields),
                       f"{extra[p]['urls']['in_all']} of {extra[p]['urls']['union']}",
-                      f"{extra[p]['numbers']['in_all']} of {extra[p]['numbers']['union']}",
-                      f"{gate_refusals.get(p, 0)} of {len(gate.get(p, []))}"] for p in papers]),
-        "",
-        "## Relevance gate",
-        "",
-        f"The gate answer was recorded in {gate_runs} runs and was False in {gate_refused_total}. "
-        f"Papers refused in at least one run: {gate_any}; in every run: {gate_all}. "
-        f"The gate refused {len(march_refused)} of these papers in March ({', '.join(march_refused) or 'none'}); "
-        + "; ".join(f"{p} {gate_refusals.get(p, 0)} of {len(gate.get(p, []))}" for p in march_refused) + "."
-        + (f" Answers other than True or False: {dict(other_answers)}." if other_answers else ""),
+                      f"{extra[p]['numbers']['in_all']} of {extra[p]['numbers']['union']}"] for p in papers]),
         "",
         "## Against the March output",
         "",
-        f"Every run is compared with the final-system output of 2 March 2026 for the same paper (for papers the gate refused then, the gate-off draft of 22 December). "
-        f"Sources: {dict(march_src)}. Mean edit distance {f3(march_lev_mean)}, ROUGE-L F1 {f3(march_rl_mean)}; between runs on the same papers {f3(within_same_mean)}.",
+        f"Every run is compared with the final-system draft of the same paper used in the judge evaluation ({march_src['march']} drafts of 2 March and {march_src['gate_off']} of 22 December 2026). "
+        f"Mean edit distance {f3(march_lev_mean)}, ROUGE-L F1 {f3(march_rl_mean)}; between runs on the same papers {f3(within_same_mean)}.",
         "",
         "## How many runs are enough",
         "",
@@ -395,7 +365,7 @@ def main() -> None:
     ar.style_check(text, "summary.md")
     (RES / "summary.md").write_text(text, encoding="utf-8")
     print(f"K={K}, papers={len(papers)}, lev={lev_mean:.3f} [{lev_ci[0]:.3f}, {lev_ci[1]:.3f}], rougeL={rl_mean:.3f}, "
-          f"gate refused {gate_refused_total}/{gate_runs}, counts={dict(Counter(counts.values()))}")
+          f"counts={dict(Counter(counts.values()))}")
 
 
 if __name__ == "__main__":

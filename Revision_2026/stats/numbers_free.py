@@ -2,7 +2,7 @@
 
 Input
     The JSON files that the other scripts in stats/ write to results/: human30_corrected.json, human30.json, human28.json, human_side_check.json,
-    human_copilot_version.json, gate.json, v0v2.json, urls.json, urls_handcheck.json, extraction.json, supplements.json, text_cache.json,
+    human_copilot_version.json, v0v2.json, urls.json, urls_handcheck.json, extraction.json, supplements.json, text_cache.json,
     observatory_count.json. Run those scripts first (the order is in README.md).
 Output
     results/numbers_free.tsv with the columns key, value, note, script, result_file.
@@ -13,8 +13,7 @@ Key prefixes
              and the re-rating of PMC2752621 and PMC3967921 against their own Registry entries (rerate/, 22 Dec 2026)
     h28      the 28 papers without the two re-rated papers (sensitivity analysis)
     h30      all 30 papers, as originally rated in the first draft
-    gate     relevance gate of the final system
-    v0v2     first development prototype (v0) and final system (v2), answer style on the 222 and the 1,012 positives
+    v0v2     first development prototype (v0) and final system (v2), answer style on the 222 Registry papers
     urls     links and identifiers in the final system's answers against the paper text
     urls.hc  the hand review of not-found links (30 cases per set)
     ext      extraction check of pypdf and pdftotext against Europe PMC XML
@@ -140,42 +139,6 @@ def human_all():
             add(f"h.check_{p['pmcid']}_fields_equal", int(p["exact_matches"]), f"of 21 fields, equal to the paper's own Registry entry ({p['title'][:60]})", cs, cf)
 
 
-# ---------------------------------------------------------------- relevance gate
-def gate():
-    d = load("gate")
-    f, s = "results/gate.json", "stats/gate.py"
-    c, m = d["counts"], d["metrics"]
-    for k, label in (("222", "222 registry papers"), ("pos", "1,012 positives"), ("neg", "1,012 negatives")):
-        add(f"gate.{k}_rejected", c[k]["rejected"], f"{label} rejected by the gate, of {c[k]['n']}", s, f)
-        add(f"gate.{k}_passed", c[k]["passed"], f"{label} passed by the gate", s, f)
-
-    def rate(key, name, label):
-        r = m[name]
-        add(f"gate.{key}_pct", pct(r["rate"]), f"{label}, percent ({r['k']} of {r['n']})", s, f)
-        add(f"gate.{key}_wilson95", ci_pct(r["wilson95"]), "Wilson 95% CI in percent", s, f)
-    rate("sensitivity_positives", "sensitivity_positives", "sensitivity on the 1,012 positives")
-    rate("sensitivity_222", "sensitivity_222", "sensitivity on the 222 registry papers")
-    rate("sensitivity_pooled", "sensitivity_pooled", "sensitivity pooled over 1,234 positives")
-    rate("specificity", "specificity_negatives", "specificity on the 1,012 negatives")
-    rate("precision_pooled", "precision_pooled", "precision, pooled positives against the 1,012 negatives")
-    rate("npv_pooled", "npv_pooled", "negative predictive value, pooled")
-    add("gate.f1_pooled", num(m["f1_pooled"]), "F1, pooled", s, f)
-    add("gate.f1_pooled_ci95", ci_num(m["f1_pooled_ci95"]), "bootstrap 95% CI, 10,000 resamples, positives and negatives resampled separately, seed 20261221", s, f)
-    add("gate.mcc_pooled", num(m["mcc_pooled"]), "Matthews correlation coefficient, pooled", s, f)
-    add("gate.mcc_pooled_ci95", ci_num(m["mcc_pooled_ci95"]), "bootstrap 95% CI, same method", s, f)
-    for k, v in m["confusion_pooled"].items():
-        add(f"gate.confusion_{k.lower()}", v, f"pooled confusion matrix, {k}", s, f)
-    pv = m["positives_vs_negatives_only"]
-    add("gate.pos_vs_neg_precision_pct", pct(pv["precision"]["rate"]), "precision, 1,012 positives against 1,012 negatives only", s, f)
-    add("gate.pos_vs_neg_npv_pct", pct(pv["npv"]["rate"]), "NPV, 1,012 against 1,012 only", s, f)
-    add("gate.pos_vs_neg_f1", num(pv["f1"]), "F1, 1,012 against 1,012 only", s, f)
-    add("gate.pos_vs_neg_f1_ci95", ci_num(pv["f1_ci95"]), "bootstrap 95% CI", s, f)
-    add("gate.pos_vs_neg_mcc", num(pv["mcc"]), "MCC, 1,012 against 1,012 only", s, f)
-    add("gate.pos_vs_neg_mcc_ci95", ci_num(pv["mcc_ci95"]), "bootstrap 95% CI", s, f)
-    add("gate.falsely_rejected_n", len(d["falsely_rejected"]), "papers of the 222 and the positives that the gate rejected", s, f)
-    add("gate.negatives_passed_n", d["negatives_passed"], "negatives that the gate let through (up to 100 of them can be labelled by hand)", s, f)
-
-
 # ---------------------------------------------------------------- v0 against v2
 V0V2_METRICS = [("n_answers", "answers", int), ("len_median", "median length in characters", lambda x: f"{x:.0f}"),
                 ("len_q1", "first quartile of the length in characters", lambda x: f"{x:.0f}"),
@@ -194,11 +157,9 @@ V0V2_METRICS = [("n_answers", "answers", int), ("len_median", "median length in 
 def v0v2():
     d = load("v0v2")
     f, s = "results/v0v2.json", "stats/v0v2.py"
-    for key, tag, label in (("222", "222", "all 222 registry papers"), ("1012_positive", "pos", "1,012 positives that pass the gate")):
+    for key, tag, label in (("222", "222", "all 222 registry papers"),):
         blk = d[key]
         add(f"v0v2.{tag}.n_papers", blk["n_papers"], f"{label}", s, f)
-        add(f"v0v2.{tag}.n_rejected_v2_excluded", blk["n_rejected_v2_excluded"], "papers that the final system rejected and that are left out of this comparison", s, f)
-        add(f"v0v2.{tag}.n_gate_off_drafts", blk["n_gate_off_drafts"], "papers compared through a final-system draft made with the relevance gate off (results/gate_off)", s, f)
         for ver, vname in (("v0", "first development prototype"), ("v2", "final system")):
             for m, desc, fmt in V0V2_METRICS:
                 add(f"v0v2.{tag}.{ver}.{m}", fmt(blk["overall"][ver][m]), f"{vname}, {desc} ({label})", s, f)
@@ -340,7 +301,7 @@ def observatory():
 
 
 def main():
-    human_all(); gate(); v0v2(); urls(); handcheck(); extraction(); supplements(); textcache(); observatory()
+    human_all(); v0v2(); urls(); handcheck(); extraction(); supplements(); textcache(); observatory()
     keys = [r["key"] for r in rows]
     assert len(keys) == len(set(keys)), sorted({k for k in keys if keys.count(k) > 1})
     out = RESULTS / "numbers_free.tsv"

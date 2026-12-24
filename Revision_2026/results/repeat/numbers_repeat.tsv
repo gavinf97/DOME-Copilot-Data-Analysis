@@ -34,10 +34,6 @@ rep_num_share	0.2986	share of distinct numbers in every run	Revision_2026/rerun/
 rep_march_lev	0.3065	edit distance of the runs to the March output	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
 rep_march_rougel	0.7230	ROUGE-L F1 of the runs to the March output	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
 rep_within_same_lev	0.2384	run-to-run edit distance on the same papers	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
-rep_gate_runs	300	runs with a recorded gate answer	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
-rep_gate_refused	30	runs the gate would have refused	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
-rep_gate_papers_any	3	papers refused in at least one run	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
-rep_gate_papers_all	3	papers refused in every run	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
 rep_most_stable	evaluation/availability	field with the lowest edit distance	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
 rep_least_stable	optimization/fitting	field with the highest edit distance	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md
 rep_k2_lev	0.2474	mean edit distance from the first 2 runs	Revision_2026/rerun/analyse_repeat.py	Revision_2026/results/repeat/summary.md

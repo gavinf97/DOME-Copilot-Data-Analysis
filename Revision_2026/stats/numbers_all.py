@@ -5,7 +5,8 @@ Input
     results/judges/numbers_judges.tsv (judges/analyse.py: the three LLM judges)
     results/rerun/numbers_rerun.tsv   (rerun/analyse_runs.py: the ten repeated runs on one paper)
     results/judges/numbers_rerun_judges.tsv (judges/rerun_scores.py: judge verdicts on the ten runs)
-    results/gate_off/numbers_gate_off.tsv   (rerun/gate_off_compare.py: control papers of the gate-off drafts)
+    results/gate_off/numbers_gate_off.tsv   (rerun/gate_off_compare.py: two control papers)
+    results/numbers_urls_222.tsv (stats/urls_222.py), results/numbers_similarity.tsv (stats/similarity_summary.py)
 Output
     numbers.tsv with the columns key, value, script, result_file. Paths are relative to Revision_2026/. Keys keep the
     names they have in their own table, so a key in numbers.tsv is the key the paper build reads. A key that appears in
@@ -22,7 +23,8 @@ SOURCES = [ROOT / "results" / "numbers_free.tsv",
            ROOT / "results" / "judges" / "numbers_judges.tsv",
            ROOT / "results" / "rerun" / "numbers_rerun.tsv",
            ROOT / "results" / "judges" / "numbers_rerun_judges.tsv",
-           ROOT / "results" / "gate_off" / "numbers_gate_off.tsv"]
+           ROOT / "results" / "gate_off" / "numbers_gate_off.tsv",
+           ROOT / "results" / "numbers_urls_222.tsv", ROOT / "results" / "numbers_similarity.tsv"]
 OUT = ROOT / "numbers.tsv"
 
 

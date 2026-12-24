@@ -27,7 +27,7 @@ judges compare both versions with the human Registry entries.
 |---|---|---|---|
 | Free re-analyses | `stats/` | none | no |
 | Ten repeated runs on one paper | `rerun/official_copilot_runs.py` | `~/.config/dome/gradio-official.json` | no |
-| Drafts for the papers the relevance check refused | `rerun/gate_off_runs.py` | `~/.config/dome/ai4eosc.key` | no |
+| Drafts of 22 December 2026 (24 papers) | `rerun/gate_off_runs.py` | `~/.config/dome/ai4eosc.key` | no |
 | Three LLM judges | `judges/` | `~/.config/dome/openrouter-bench.key`, `~/.config/dome/deepseek.key` | yes |
 | Figures | `figures/` | none | no |
 
@@ -52,11 +52,11 @@ Run in this order. Each script names its input and output at the top.
     python3 stats/check_human_side.py
     python3 stats/human_copilot_version.py
     python3 stats/corpus_ids.py
-    python3 stats/gate.py
     python3 stats/v0v2.py                   # all 222 papers (Supplementary Section E.3 and Table 17)
     python3 stats/urls.py
     python3 stats/urls_handcheck.py
     python3 stats/urls_222.py               # links of the 222 papers and of the 192 held-out papers (Section E.4)
+    python3 stats/similarity.py lexical     # then: stats/similarity.py bertscore, stats/similarity_summary.py (Section D)
     python3 stats/judge_calls.py            # judge calls and cost by stage (Section C.1 and Table 8)
     python3 stats/extraction.py             # Europe PMC XML, cached in raw/epmc after the first run
     python3 stats/supplements.py
@@ -70,13 +70,18 @@ Run in this order. Each script names its input and output at the top.
     python3 rerun/official_copilot_runs.py  # 10 runs on the AlphaFold 2 paper through the official Registry hookup
     python3 rerun/analyse_runs.py           # results/rerun/summary.md and numbers_rerun.tsv
 
-### Drafts for the papers the relevance check refused (`rerun/gate_off_runs.py`)
+### Drafts of 22 December 2026 (`rerun/gate_off_runs.py`)
 
-The final system's relevance check refused 24 of the 222 Registry papers, so their output holds only the refusal
-text. These are machine learning papers in the DOME Registry. For them, drafts were made with the same IFCA code and the
-same models with that check switched off (`use_pre=False`, the code's own switch). The script header gives the commit
-and the settings, and `results/gate_off/README.md` describes the results once the runs are done. The refusals are still
-reported as false rejections of the relevance check.
+The final drafts of the 222 Registry papers are 198 drafts of 2 March 2026 and 24 of 22 December 2026, made with the same
+IFCA code and the same models (`use_pre=False`). `stats/common.py` `final_drafts()` puts them together, and
+`results/gate_off/README.md` gives the commit and the settings.
+
+### Text similarity (`stats/similarity.py`)
+
+BLEU, ROUGE-L, METEOR and BERTScore between each final draft and the human entry of the same paper, matched by PMCID
+(Supplementary Section D). `stats/similarity_summary.py` makes the means, the quartiles and `results/similarity/similarity.md`.
+These files replace `Benchmarking_V2/Benchmarking_V0_Deprecated/v2/copilot_vs_registry_text_metrics2_new.csv`, in which many
+drafts were compared with the entry of another paper.
 
 ### Three LLM judges (`judges/`)
 

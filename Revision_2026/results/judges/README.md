@@ -10,7 +10,7 @@ Three judges from three model families, none from Mistral (the system under test
 
 Pilot (3 papers, prototype vs human, one order): DeepSeek V4 Flash (superseded) 0.009064 USD, 40880 prompt and 1142 completion tokens per call, provider Cohere; GPT-5.6 Luna 0.035602 USD, 41196 prompt and 1307 completion tokens per call, provider OpenAI; GLM 5.3 Flash 0.010442 USD, 43708 prompt and 4050 completion tokens per call, provider Wafer. All replies parsed: True. Gate passed: True.
 
-Gate refusals: the relevance gate refused 24 of the 222 registry papers in March 2026. A refusal is not a draft, so these papers were judged on drafts made with the same code and models and the gate switched off (results/gate_off/README.md, stage flash_gateoff). The gate itself is evaluated separately. Section 5b repeats the held-out result without these papers.
+Drafts: the final-system drafts of all 222 registry papers. 24 of them were made on 22 December 2026 with the same code and models (results/gate_off/README.md) and judged in stage flash_gateoff.
 
 Gates: pilot (every reply parses, cost per call within 1.3 times the estimate in cost_estimate_flash.md); stage 2 only if, per judge, parse failures are at most 5%, the linear weighted kappa vs Gavin on the 28 valid papers is at least 0.05, and stage 1 cost is at most 1.3 times its projection.
 

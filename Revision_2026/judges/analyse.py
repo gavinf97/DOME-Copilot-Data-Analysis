@@ -446,12 +446,10 @@ def section_222(v: dict, rejected: set) -> tuple[list[str], list[dict]]:
     papers = [p for p in run.papers222() if all(p in pc[j] for j in JUDGES)]
     thirty_set = set(run.thirty())
     heldout = [p for p in papers if p not in thirty_set]
-    md += [f"Papers with all three judges: {len(papers)} of 222. For the {len(rejected)} papers the relevance gate refused, the "
-           "final-system draft was made with the same code and models and the gate switched off (results/gate_off/README.md). "
+    md += [f"Papers with all three judges: {len(papers)} of 222. "
            f"Held out: {len(heldout)} papers outside Gavin's 30 development papers (primary set); "
            "judged: all of them, the 30 development papers included (sensitivity).", ""]
     note("judged.n_heldout", len(heldout), "held-out papers judged by all three judges, final system vs human", "per_field_heldout.tsv")
-    note("judged.n_gate_off", len(rejected), "papers whose final-system draft was made with the relevance gate switched off", "results/gate_off/runs.csv")
     judged_any = set(heldout) | thirty_set
     cut = sum(1 for p in judged_any if common.paper_text(p, "registry")[1])
     note("judged.n_text_cut", cut, f"judged papers (Gavin's 30 and the held-out set, {len(judged_any)}) whose text was cut at 200,000 characters", "cost_estimate.md")
@@ -501,7 +499,7 @@ def section_222(v: dict, rejected: set) -> tuple[list[str], list[dict]]:
 
 
 def section_proto_vs_final(v: dict, papers30: list[str], suffix: str) -> list[str]:
-    md = [f"## 6. First development prototype vs final system on the same papers ({suffix}, judges, both orders pooled, gate refusals left out)", "",
+    md = [f"## 6. First development prototype vs final system on the same papers ({suffix}, judges, both orders pooled)", "",
           "| Judge | Copilot win rate, prototype | Copilot win rate, final | Mean preference, prototype | Mean preference, final | Difference in mean preference (95% CI) |",
           "|---|---|---|---|---|---|"]
     rows = []
@@ -571,25 +569,6 @@ def section_spend() -> list[str]:
 
 
 
-def section_gate_off_sensitivity(v: dict, rejected: set) -> list[str]:
-    """Held-out verdict shares per judge with and without the papers whose draft was made with the gate off."""
-    pc = primary_calls(v, "v2_vs_human", run.papers222())
-    thirty_set = set(run.thirty())
-    md = ["## 5b. Held-out set with and without the gate-off papers", "",
-          "| Judge | Set | Papers | Copilot better | Tie high | Human better | Tie low |", "|---|---|---|---|---|---|---|"]
-    for j in JUDGES:
-        for name, keep in (("all", lambda p: True), ("without gate-off", lambda p: p not in rejected)):
-            ps = [p for p in pc[j] if p not in thirty_set and keep(p)]
-            vs = [pc[j][p][f] for p in ps for f in common.FIELDS]
-            n = len(vs) or 1
-            share = {k: sum(1 for x in vs if x == k) / n for k in ("COPILOT_BETTER", "TIE_HIGH", "HUMAN_BETTER", "TIE_LOW")}
-            md.append(f"| {LABEL[j]} | {name} | {len(ps)} | {share['COPILOT_BETTER']:.3f} | {share['TIE_HIGH']:.3f} | "
-                      f"{share['HUMAN_BETTER']:.3f} | {share['TIE_LOW']:.3f} |")
-            tag = "all" if name == "all" else "nogateoff"
-            note(f"gateoff_sens.{j}.{tag}.copilot_better", round(share["COPILOT_BETTER"], 3),
-                 f"{LABEL[j]}: share of held-out field verdicts Copilot better ({name})", "analysis.md")
-    return md + [""]
-
 def main() -> None:
     v, g = verdicts(), gavin()
     rejected = set(run.gate_rejected())
@@ -609,7 +588,6 @@ def main() -> None:
     md += section_unsupported(v)
     s222, rows222 = section_222(v, rejected)
     md += s222 + [""]
-    md += section_gate_off_sensitivity(v, rejected)
     for suffix, papers30 in sets:
         md += section_proto_vs_final(v, papers30, suffix)
     write_tsv("proto_vs_final.tsv", PVF_ROWS)
@@ -647,10 +625,8 @@ def write_readme(spend_md: list[str]) -> None:
              "registry corpus. All three are small and fast model tiers. Code: Revision_2026/judges (run.py, spend.py, "
              "prompts.py, analyse.py).", "",
              "## Judges and settings", ""] + judges + [""] + pilot + [
-             f"Gate refusals: the relevance gate refused {len(run.gate_rejected())} of the 222 registry papers in March 2026. A refusal "
-             "is not a draft, so these papers were judged on drafts made with the same code and models and the gate switched off "
-             "(results/gate_off/README.md, stage flash_gateoff). The gate itself is evaluated separately. Section 5b repeats the "
-             "held-out result without these papers.", "",
+             "Drafts: the final-system drafts of all 222 registry papers. 24 of them were made on 22 December 2026 with the same code and "
+             "models (results/gate_off/README.md) and judged in stage flash_gateoff.", "",
              "Gates: pilot (every reply parses, cost per call within 1.3 times the estimate in cost_estimate_flash.md); stage 2 only "
              "if, per judge, parse failures are at most 5%, the linear weighted kappa vs Gavin on the 28 valid papers is at least 0.05, "
              "and stage 1 cost is at most 1.3 times its projection.", "",

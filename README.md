@@ -99,8 +99,8 @@ The DOME Registry code is at:
 ## Revision 2026
 
 The folder [Revision_2026/](Revision_2026/) holds the scripts and results of the 2026 revision of the manuscript: the
-re-analyses of the existing outputs, ten repeated runs on one paper, drafts for the Registry papers that the relevance
-check refused, and three LLM judges. Its [README](Revision_2026/README.md) explains how to rerun each part and which key
+re-analyses of the existing outputs, ten repeated runs on one paper, the text similarity
+scores, and three LLM judges. Its [README](Revision_2026/README.md) explains how to rerun each part and which key
 files each part needs. It links the official [DOME Registry](https://registry.dome-ml.org)
 ([code](https://github.com/BioComputingUP/dome-registry)) and the
 [IFCA DOME Copilot code](https://github.com/IFCA-Advanced-Computing/dome-copilot).

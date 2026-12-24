@@ -1,61 +1,61 @@
 case_id	class	note
-A01	built_from_identifier	doi.org link built from the Zenodo DOI 10.5281/zenodo.8190096 that the paper gives
-A02	generic_or_truncated	Home page of the European Genome-phenome Archive, which the paper names with EGA accessions
-A03	address_added	UCI page for the heart disease dataset; the paper names the UCI heart dataset but gives no address
-A04	check_artefact	The address is in the paper text; the check missed it at a line break
-A05	address_added	MIPS yeast page; the paper names MIPS but gives no address
-A06	generic_or_truncated	GEO home page; the paper names NCBI GEO and gives accessions
-A07	address_added	UCI page for the Bank Marketing dataset; the paper names it in its table but gives no address
-A08	address_added	Bioconda page; the paper text mentions bioconda only in a reviewer question and gives no address
-A09	address_added	Bioconda page; the paper text mentions bioconda only in a reviewer question and gives no address
-A10	address_added	UCI page for the Real Estate dataset; the paper names it in its table but gives no address
-A11	built_from_identifier	GEO link built from accession GSE47185, which the paper gives
-A12	check_artefact	The address is in the paper; the hyphen in BV-BRC-dependencies was lost at a line break
-A13	check_artefact	The address is in the paper text
-A14	built_from_identifier	GEO link built from accession GSE115469, which the paper gives
-A15	built_from_identifier	PRIDE link built from accession PXD006257, which the paper gives
-A16	built_from_identifier	ENA link built from accession ERP110592, which the paper gives
-A17	built_from_identifier	GEO link built from accession GDS4467, which the paper gives
-A18	built_from_identifier	GEO link built from accession GDS4477, which the paper gives
-A19	built_from_identifier	SRA link built from accession SRP130967, which the paper gives
-A20	check_artefact	The address is in the paper text
-A21	built_from_identifier	PRIDE link built from accession PXD002694, which the paper gives
-A22	address_added	UCI page for the Abalone dataset; the paper names it in its table but gives no address
-A23	generic_or_truncated	Home page of Software Heritage, whose archive address the paper gives
-A24	built_from_identifier	GEO link built from accession GDS4470, which the paper gives
-A25	generic_or_truncated	Home page of BioGRID, which the paper names as its data source
-A26	check_artefact	The address is in the paper text
-A27	built_from_identifier	PRIDE link built from accession PXD005041, which the paper gives
-A28	generic_or_truncated	GigaDB home page in Markdown link syntax; the paper names GigaDB
-A29	generic_or_truncated	The paper gives www.cellclassifier.org without the scheme
-A30	address_added	NCI page about TCGA; the paper names TCGA but gives no address
-B01	address_added	UCI page for the Student Performance dataset; the paper names it in its table but gives no address
-B02	built_from_identifier	arXiv link built from arXiv:2003.13865, which the paper cites
-B03	address_added	UCI page for the heart disease dataset; the paper names the UCI heart dataset but gives no address
-B04	built_from_identifier	PRIDE link built from accession PXD000409, which the paper gives
-B05	built_from_identifier	GEO link built from accession GSE30122, which the paper gives
-B06	fabricated	The paper cites only the home page of the UCI repository; the blood transfusion dataset is not named in it
-B07	address_added	Page for the WU-Minn HCP 1200 release; the paper names the release and gives another page of the same site
-B08	generic_or_truncated	Zenodo home page; the paper gives a DOI that it calls a Zenodo DOI
-B09	address_added	Bioconda page; the paper text mentions bioconda only in a reviewer question and gives no address
-B10	check_artefact	The address is in the paper; the check missed it because of a line break
-B11	generic_or_truncated	Bare Zenodo home page; the paper deposits data and code on Zenodo (DOI 10.5281/zenodo.12092871)
-B12	check_artefact	The address is in the paper; the PDF text lost a dot and added spaces
-B13	built_from_identifier	ENA link built from accession ERP106495, which the paper gives
-B14	generic_or_truncated	Home page of the European Genome-phenome Archive, which the paper names with EGA accessions
-B15	generic_or_truncated	GigaDB home page; the paper names GigaDB
-B16	fabricated	Link to a Scientific Reports article page; nature.com does not occur in the paper text
-B17	fabricated	Placeholder figshare address with zeros; the paper names no figshare deposit
-B18	built_from_identifier	ENA link built from accession ERP110592, which the paper gives
-B19	built_from_identifier	Zenodo record link built from DOI 10.5281/zenodo.1294110, which the paper gives
-B20	address_added	UCI page for the Abalone dataset; the paper names it in its table but gives no address
-B21	check_artefact	The address is in the paper; the PDF text uses a non-breaking hyphen in r-project
-B22	address_added	A Scientific Data DOI for the second dataset; the paper points to a reference but gives no DOI
-B23	built_from_identifier	GEO link built from accession GSE162170, which the paper gives
-B24	built_from_identifier	GEO link built from accession GSE162170, which the paper gives
-B25	check_artefact	The address is in the paper; the hyphen in BV-BRC-dependencies was lost at a line break
-B26	built_from_identifier	GEO link built from accession GSE115469, which the paper gives
-B27	built_from_identifier	GEO link built from accession GSE99339, which the paper gives
-B28	address_added	UCI page for the Residential Building dataset; the paper names it in its table but gives no address
-B29	check_artefact	The address is in the paper; the hyphen in 1471-2105 was lost at a line break
-B30	address_added	Stanford genome server; the paper names the Stanford Microarray Database but gives no address
+A01	address_added	UCI page for the Breast Cancer dataset; the paper names it in its table but gives no address
+A02	generic_or_truncated	Home page of bio.tools, which the paper names
+A03	check_artefact	The address is in the paper text
+A04	built_from_identifier	GEO link built from accession GSE109174, which the paper gives
+A05	address_added	UCI page for the Real Estate dataset; the paper names it in its table but gives no address
+A06	built_from_identifier	PRIDE link built from accession PXD043300, which the paper gives
+A07	built_from_identifier	GEO link built from accession GSE115469, which the paper gives
+A08	built_from_identifier	GEO link built from accession GSE84133, which the paper gives
+A09	address_added	UCI page for the Student Performance dataset; the paper names it in its table but gives no address
+A10	generic_or_truncated	Home page of PyPI, where the authors say in the review file that the package is distributed
+A11	generic_or_truncated	GigaDB home page; the paper names GigaDB
+A12	built_from_identifier	ENA link built from accession ERP110592, which the paper gives
+A13	generic_or_truncated	The paper gives cancer.gov/tcga without the scheme
+A14	generic_or_truncated	Home page of WorkflowHub, whose DOI the paper gives
+A15	built_from_identifier	GEO link built from accession GSE45719, which the paper gives
+A16	check_artefact	The address is in the paper text
+A17	generic_or_truncated	Home page of the European Genome-phenome Archive, which the paper names with EGA accessions
+A18	check_artefact	The address is in the paper; a space was added at a line break
+A19	check_artefact	The address is in the paper text read by pypdf
+A20	address_added	Stanford genome server; the paper names the Stanford Microarray Database but gives no address
+A21	check_artefact	The address is in the paper text read by pypdf
+A22	fabricated	GigaDB page with a dataset number (100764) that the paper does not give; its own GigaDB dataset is 102633
+A23	address_added	Bioconda page; the paper text mentions bioconda only in a reviewer question and gives no address
+A24	check_artefact	The address is in the paper; the hyphen in BV-BRC-dependencies was lost at a line break
+A25	built_from_identifier	GEO link built from accession GSE182409, which the paper gives
+A26	built_from_identifier	GEO link built from accession GDS4477, which the paper gives
+A27	built_from_identifier	SRA link built from accession SRP130967, which the paper gives
+A28	check_artefact	The address is in the paper; the hyphen in 1471-2105 was lost at a line break
+A29	built_from_identifier	GEO link built from accession GSE86474, which the paper gives
+A30	check_artefact	The address is in the paper text
+B01	address_added	UCI page for the Residential Building dataset; the paper names it in its table but gives no address
+B02	fabricated	GigaDB page with a dataset number (100673) that the paper does not give; its own GigaDB dataset is 102454
+B03	built_from_identifier	GEO link built from accession GSE99339, which the paper gives
+B04	generic_or_truncated	Home page of Software Heritage, whose archive address the paper gives
+B05	check_artefact	Found word for word in the pypdf text; the pdftotext text breaks the link after 36 characters
+B06	check_artefact	The address is in the paper; a hyphen was lost at a line break
+B07	check_artefact	The address is in the paper; the PDF text lost the letters fi
+B08	fabricated	Link to a Scientific Reports article page; nature.com does not occur in the paper text
+B09	built_from_identifier	Zenodo record link built from DOI 10.5281/zenodo.1294110, which the paper gives
+B10	fabricated	The paper cites only the home page of the UCI repository; the Adult dataset is not named in it
+B11	built_from_identifier	GEO link built from accession GSE41613, which the paper gives
+B12	built_from_identifier	GEO link built from accession GSE75688, which the paper gives
+B13	address_added	Bioconda page; the paper text mentions bioconda only in a reviewer question and gives no address
+B14	check_artefact	The address is in the paper; the hyphen in 1471-2105 was lost at a line break
+B15	check_artefact	The address is in the paper; the PDF text uses another tilde character
+B16	generic_or_truncated	GigaDB home page; the paper names GigaDB
+B17	fabricated	dome-science.org does not occur in the paper; the paper gives another address for the DOME Registry
+B18	built_from_identifier	PRIDE link built from accession PXD002694, which the paper gives
+B19	built_from_identifier	GEO link built from accession GSE85241, which the paper gives
+B20	generic_or_truncated	Home page of MIPS, which the paper names as its data source
+B21	generic_or_truncated	Home page of bio.tools, which the paper names
+B22	built_from_identifier	ArrayExpress link built from accession E-MTAB-5061, which the paper gives
+B23	built_from_identifier	ENA link built from accession ERP106495, which the paper gives
+B24	generic_or_truncated	Home page of the Metabolomics Workbench, which the paper names with a study ID
+B25	address_added	Page for the WU-Minn HCP 1200 release; the paper names the release and gives another page of the same site
+B26	built_from_identifier	Zenodo record built from the DOI 10.5281/zenodo.8190096, which the paper gives
+B27	generic_or_truncated	Home page of BioGRID, which the paper names as its data source
+B28	fabricated	dome-registry.org does not occur in the paper; the paper gives another address for the DOME Registry
+B29	generic_or_truncated	The paper gives cancer.gov/tcga without the scheme
+B30	generic_or_truncated	GigaDB home page; the paper names GigaDB

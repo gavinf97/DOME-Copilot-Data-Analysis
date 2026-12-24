@@ -64,11 +64,11 @@ def squash_clean(s):
 def core(s):  # lenient form: no scheme, no www, no trailing slash or .git
     s = re.sub(r"^(?:https?://)?(?:www\.)?", "", s); return re.sub(r"(?:\.git)?/*$", "", s)
 
-def build_records():
-    """One record per item mention in a v2 answer (gate-passing papers with a text cache), with the three match results."""
+def build_records(sets=None):
+    """One record per item mention in a v2 answer (papers with a draft and a text cache), with the three match results.
+    sets: {"222": drafts} to use these drafts only; default both stored sets."""
     rec = []
-    for key, setname in (("222", "222_v2"), ("pos", "pos_v2")):
-        d = load_set(setname)
+    for key, d in (sets or {"222": load_set("222_v2"), "pos": load_set("pos_v2")}).items():
         for p, r in d.items():
             if is_rejected(r): continue
             f = RAW / "text" / key / f"{p}.txt"

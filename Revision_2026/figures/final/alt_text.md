@@ -16,11 +16,11 @@ Bar chart of the number of DOME fields of the AlphaFold 2 paper in each of the f
 
 ## SuppFig4_1
 
-Violin plots with box plots and one dot per held-out paper show the BERTScore between DOME Copilot and the human entries for each of the 21 DOME fields, in four panels for Dataset, Optimization, Model and Evaluation. Median scores lie between 38 and 45 percent in every field, and the number of papers with a score ranges from 67 to 188 per field.
+Violin plots with box plots and one dot per held-out paper show the BERTScore between DOME Copilot and the human entries for each of the 21 DOME fields, in four panels for Dataset, Optimization, Model and Evaluation. Median scores lie between 36 and 47 percent in every field, and the number of papers with a score ranges from 154 to 192 per field.
 
 ## SuppFig4_2
 
-Box plots with outlier dots show the BLEU, METEOR and ROUGE-L scores between DOME Copilot and the human entries for each of the 21 DOME fields, in four panels for Dataset, Optimization, Model and Evaluation. BLEU scores are close to zero in almost every field, and the medians of METEOR and ROUGE-L stay below 20 percent.
+Box plots with outlier dots show the BLEU, METEOR and ROUGE-L scores between DOME Copilot and the human entries for each of the 21 DOME fields, in four panels for Dataset, Optimization, Model and Evaluation. BLEU scores are close to zero in almost every field, and the medians of METEOR and ROUGE-L stay below 21 percent.
 
 ## Fig5
 

@@ -10,8 +10,6 @@ obs.years_nonstop	42	derived:observatory_count.json
 obs.years_work	209	derived:observatory_count.json
 h.n	630	derived:human30_corrected.sufficiency.copilot_win.n
 h.mde	0.52	derived:human30_corrected.power
-j.n_gate_off	24	derived:judged.n_gate_off
-go.control_edit	0.34	Revision_2026/rerun/gate_off_compare.py:gate_off/controls/controls.md
 r.edit	0.32	derived:numbers_rerun edit_distance_mean
 r.n_pairs	45	derived:results/rerun/pairwise.csv, run pairs
 r.pair_edit_min	0.19	derived:results/rerun/pairwise.csv, lowest mean over fields of a run pair
@@ -87,7 +85,6 @@ j.ho_suff_min	70.5	derived:v2_rates.heldout.*.sufficiency_rate
 j.ho_suff_max	73.3	derived:v2_rates.heldout.*.sufficiency_rate
 j.ho_nsig	16	derived:v2_field_heldout.n_sig_copilot
 j.all_suff	73.7	derived:v2_rates.judged.majority.sufficiency_rate
-j.gateoff_maxdiff	0.7	derived:gateoff_sens.* all minus nogateoff, largest, in percentage points
 j.pvf_min	-0.03	derived:proto_vs_final.*.pref_diff_p30
 j.pvf_max	0.08	derived:proto_vs_final.*.pref_diff_p30
 r.ok	10	derived:numbers_rerun runs_successful
@@ -126,27 +123,22 @@ rr30.url_share	58.8	derived:numbers_repeat rep_url_share
 rr30.num_share	29.9	derived:numbers_repeat rep_num_share
 rr30.march_lev	0.31	derived:numbers_repeat rep_march_lev
 rr30.within_same_lev	0.24	derived:numbers_repeat rep_within_same_lev
-rr30.gate_refused	30	derived:numbers_repeat rep_gate_refused
-rr30.gate_runs	300	derived:numbers_repeat rep_gate_runs
-rr30.gate_papers_all	3	derived:numbers_repeat rep_gate_papers_all
-g.rej222_n	24	derived:gate.counts.222.rejected
-g.rej222_pct	10.8	derived:gate.counts.222
-u222.mentions	761	stats/urls_222.py:urls_222_link_labels.json
-u222.papers	152	stats/urls_222.py:urls_222_link_labels.json
-u222.found_first_pct	84.4	stats/urls_222.py:urls_222_link_labels.json
-u222.found_clean_pct	87.5	stats/urls_222.py:urls_222_link_labels.json
-u222.pct_clean_github	97.4	stats/urls_222.py:urls_222_link_labels.json
-u222.pct_clean_url_other	79.1	stats/urls_222.py:urls_222_link_labels.json
+u222.mentions	951	stats/urls_222.py:urls_222_link_labels.json
+u222.papers	174	stats/urls_222.py:urls_222_link_labels.json
+u222.found_first_pct	82.6	stats/urls_222.py:urls_222_link_labels.json
+u222.found_clean_pct	85.2	stats/urls_222.py:urls_222_link_labels.json
+u222.pct_clean_github	95.7	stats/urls_222.py:urls_222_link_labels.json
+u222.pct_clean_url_other	75.2	stats/urls_222.py:urls_222_link_labels.json
 u222.b.n_cases	30	stats/urls_222.py:urls_222_link_labels.json
 u222.b.missed	5	stats/urls_222.py:urls_222_link_labels.json
-u222.b.generic	14	stats/urls_222.py:urls_222_link_labels.json
-u222.b.unsup	11	stats/urls_222.py:urls_222_link_labels.json
-u222.b.added	8	stats/urls_222.py:urls_222_link_labels.json
-u222.b.fab	3	stats/urls_222.py:urls_222_link_labels.json
-u222.b.unsup_all	6.3	stats/urls_222.py:urls_222_link_labels.json
-u222.b.unsup_all_ci	3.7 to 9.3	stats/urls_222.py:urls_222_link_labels.json
-u222.a.unsup_all	4.2	stats/urls_222.py:urls_222_link_labels.json
-u222.a.unsup_all_ci	2.2 to 7.0	stats/urls_222.py:urls_222_link_labels.json
+u222.b.generic	17	stats/urls_222.py:urls_222_link_labels.json
+u222.b.unsup	8	stats/urls_222.py:urls_222_link_labels.json
+u222.b.added	3	stats/urls_222.py:urls_222_link_labels.json
+u222.b.fab	5	stats/urls_222.py:urls_222_link_labels.json
+u222.b.unsup_all	5.3	stats/urls_222.py:urls_222_link_labels.json
+u222.b.unsup_all_ci	2.8 to 8.8	stats/urls_222.py:urls_222_link_labels.json
+u222.a.unsup_all	3.5	stats/urls_222.py:urls_222_link_labels.json
+u222.a.unsup_all_ci	1.6 to 6.5	stats/urls_222.py:urls_222_link_labels.json
 j.unsup_cop	28.9	derived:unsupported.mean3.v2_vs_human.copilot_heldout
 j.unsup_hum	30.2	derived:unsupported.mean3.v2_vs_human.human_heldout
 j.unsup_cop_min	22	derived:unsupported.*.v2_vs_human.copilot_heldout
@@ -205,12 +197,37 @@ rr30.units_union	5,621	derived:numbers_repeat rep_units_union
 rr30.units_common	1,106	derived:numbers_repeat rep_units_common
 rr30.units_same_status	94.7	derived:numbers_repeat rep_units_same_status
 rr30.march_rougel	0.72	derived:numbers_repeat rep_march_rougel
-u222.pairs	520	stats/urls_222.py:urls_222_link_labels.json
-u222.residual_a	119	stats/urls_222.py:urls_222_link_labels.json
-u222.pairs_residual	89	stats/urls_222.py:urls_222_link_labels.json
-u222.a.unsup	8	stats/urls_222.py:urls_222_link_labels.json
+u222.pairs	662	stats/urls_222.py:urls_222_link_labels.json
+u222.residual_a	165	stats/urls_222.py:urls_222_link_labels.json
+u222.pairs_residual	131	stats/urls_222.py:urls_222_link_labels.json
+u222.a.unsup	6	stats/urls_222.py:urls_222_link_labels.json
 h.suffnl_ci	84.7 to 90.1	derived:Wilson
-u222.ho.unsup_all	6.4	stats/urls_222.py:urls_222_link_labels.json
-u222.ho.unsup_all_ci	3.7 to 9.8	stats/urls_222.py:urls_222_link_labels.json
-u222.ho.unsup	10	stats/urls_222.py:urls_222_link_labels.json
-u222.ho.n_cases	29	stats/urls_222.py:urls_222_link_labels.json
+u222.ho.unsup_all	5.5	stats/urls_222.py:urls_222_link_labels.json
+u222.ho.unsup_all_ci	2.8 to 9.5	stats/urls_222.py:urls_222_link_labels.json
+u222.ho.unsup	7	stats/urls_222.py:urls_222_link_labels.json
+u222.ho.n_cases	27	stats/urls_222.py:urls_222_link_labels.json
+sim.papers	192	stats/similarity_summary.py:similarity/similarity.json
+sim.bleu.mean	0.015	stats/similarity_summary.py:similarity/similarity.json
+sim.bleu.sd	0.042	stats/similarity_summary.py:similarity/similarity.json
+sim.bleu.q1_median	0.000	stats/similarity_summary.py:similarity/similarity.json
+sim.bleu.q3_median	0.000	stats/similarity_summary.py:similarity/similarity.json
+sim.bleu.af2_mean	0.015	stats/similarity_summary.py:similarity/similarity.json
+sim.bleu.share_heldout_papers_below_af2	0.557	stats/similarity_summary.py:similarity/similarity.json
+sim.rougeL.mean	0.113	stats/similarity_summary.py:similarity/similarity.json
+sim.rougeL.sd	0.106	stats/similarity_summary.py:similarity/similarity.json
+sim.rougeL.q1_median	0.029	stats/similarity_summary.py:similarity/similarity.json
+sim.rougeL.q3_median	0.143	stats/similarity_summary.py:similarity/similarity.json
+sim.rougeL.af2_mean	0.125	stats/similarity_summary.py:similarity/similarity.json
+sim.rougeL.share_heldout_papers_below_af2	0.651	stats/similarity_summary.py:similarity/similarity.json
+sim.meteor.mean	0.139	stats/similarity_summary.py:similarity/similarity.json
+sim.meteor.sd	0.118	stats/similarity_summary.py:similarity/similarity.json
+sim.meteor.q1_median	0.050	stats/similarity_summary.py:similarity/similarity.json
+sim.meteor.q3_median	0.196	stats/similarity_summary.py:similarity/similarity.json
+sim.meteor.af2_mean	0.142	stats/similarity_summary.py:similarity/similarity.json
+sim.meteor.share_heldout_papers_below_af2	0.568	stats/similarity_summary.py:similarity/similarity.json
+sim.bertscore.mean	0.423	stats/similarity_summary.py:similarity/similarity.json
+sim.bertscore.sd	0.101	stats/similarity_summary.py:similarity/similarity.json
+sim.bertscore.q1_median	0.351	stats/similarity_summary.py:similarity/similarity.json
+sim.bertscore.q3_median	0.492	stats/similarity_summary.py:similarity/similarity.json
+sim.bertscore.af2_mean	0.493	stats/similarity_summary.py:similarity/similarity.json
+sim.bertscore.share_heldout_papers_below_af2	0.953	stats/similarity_summary.py:similarity/similarity.json

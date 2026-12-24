@@ -41,6 +41,16 @@ def load_set(name):
     return out
 
 
+def final_drafts():
+    """The final-system draft of each of the 222 Registry papers. The 24 files in results/gate_off stand in for their
+    files of 2 March 2026, which hold no draft."""
+    out = load_set("222_v2")
+    for p in sorted((RESULTS / "gate_off").glob("PMC*.json")):
+        out[p.stem] = json.loads(p.read_text())
+    assert len(out) == 222 and not any(is_rejected(r) for r in out.values())
+    return out
+
+
 def dome_fields(rec):
     return [k for k in rec if not k.startswith("publication/")]
 

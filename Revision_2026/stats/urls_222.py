@@ -6,7 +6,7 @@ Why
     every count and both random samples to the 222.
 Input
     As stats/urls_handcheck.py. Labels: results/urls_222_link_labels.tsv (case_id, class, note), written after
-    reading the evidence and the paper text (labels by Claude Opus 5.5 for the 22 Dec 2026 revision, not verified by hand) in results/urls_222_link_labels_cases.tsv. Labels of cases that already had a label in
+    reading the evidence and the paper text (labels by an AI assistant (Claude Code), not verified by hand) in results/urls_222_link_labels_cases.tsv. Labels of cases that already had a label in
     results/urls_handcheck_labels.tsv (same paper, field and item) are copied in as a starting point.
 Sets
     A  30 random not-found mentions of the first run among the 222 (seed 20261221). Mention level.
@@ -23,7 +23,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
-from common import RESULTS, ROOT, SEED, load_set, md_table, save
+from common import RESULTS, ROOT, SEED, final_drafts, md_table, save
 from urls import build_records, squash
 from urls_handcheck import CLASSES, GROUPS, UNSUPPORTED, N_SAMPLE, evidence, wilson
 
@@ -37,8 +37,8 @@ def pct(k, n):
 
 
 def main():
-    rec = [r for r in build_records() if r["set"] == "222"]
-    s222 = load_set("222_v2")
+    s222 = final_drafts()
+    rec = build_records({"222": s222})
     answers = {("222", r["pmcid"], r["field"]): str(s222[r["pmcid"]][r["field"]]) for r in rec}
 
     # ---- counts by kind (as stats/urls.py)

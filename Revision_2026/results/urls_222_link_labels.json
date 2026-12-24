@@ -1,26 +1,59 @@
 {
   "population": {
-    "mentions": 761,
-    "found_first_run": 642,
-    "found_invisible_removed": 666,
-    "not_found_invisible_removed": 95,
-    "distinct_pairs": 520,
-    "distinct_not_found": 89,
-    "largest_residual_paper": "PMC10541796",
-    "largest_residual_paper_mentions": 10,
-    "papers": 152
+    "mentions": 951,
+    "found_first_run": 786,
+    "found_invisible_removed": 810,
+    "not_found_invisible_removed": 141,
+    "distinct_pairs": 662,
+    "distinct_not_found": 131,
+    "largest_residual_paper": "PMC10673642",
+    "largest_residual_paper_mentions": 12,
+    "papers": 174
   },
   "sets": {
     "A": {
       "n_cases": 30,
       "counts": {
-        "check_artefact": 5,
+        "check_artefact": 8,
         "generic_or_truncated": 6,
-        "built_from_identifier": 11,
+        "built_from_identifier": 10,
         "copy_error": 0,
         "only_in_supplement_or_figure": 0,
-        "address_added": 8,
-        "fabricated": 0
+        "address_added": 5,
+        "fabricated": 1
+      },
+      "groups": {
+        "In the paper, missed by the check": 8,
+        "Generic, cut or derivable from the paper": 16,
+        "Only in a supplement or figure": 0,
+        "Unsupported (likely fabrication)": 6
+      },
+      "unsupported_k": 6,
+      "unsupported_wilson95": [
+        0.09505107177289873,
+        0.3730569641314826
+      ],
+      "share_of_all": {
+        "point": 0.03470031545741325,
+        "wilson95_scaled": [
+          0.01649151087542407,
+          0.06472597169473672
+        ]
+      },
+      "not_found_population": 165,
+      "denominator": 951,
+      "papers_in_sample": 23
+    },
+    "B": {
+      "n_cases": 30,
+      "counts": {
+        "check_artefact": 5,
+        "generic_or_truncated": 8,
+        "built_from_identifier": 9,
+        "copy_error": 0,
+        "only_in_supplement_or_figure": 0,
+        "address_added": 3,
+        "fabricated": 5
       },
       "groups": {
         "In the paper, missed by the check": 5,
@@ -34,63 +67,30 @@
         0.44447961695188887
       ],
       "share_of_all": {
-        "point": 0.04169951817783618,
+        "point": 0.05276938569989929,
         "wilson95_scaled": [
-          0.022177883508961396,
-          0.06950469700036108
+          0.02806539116113471,
+          0.08795593628504145
         ]
       },
-      "not_found_population": 119,
-      "denominator": 761,
-      "papers_in_sample": 18
-    },
-    "B": {
-      "n_cases": 30,
-      "counts": {
-        "check_artefact": 5,
-        "generic_or_truncated": 4,
-        "built_from_identifier": 10,
-        "copy_error": 0,
-        "only_in_supplement_or_figure": 0,
-        "address_added": 8,
-        "fabricated": 3
-      },
-      "groups": {
-        "In the paper, missed by the check": 5,
-        "Generic, cut or derivable from the paper": 14,
-        "Only in a supplement or figure": 0,
-        "Unsupported (likely fabrication)": 11
-      },
-      "unsupported_k": 11,
-      "unsupported_wilson95": [
-        0.2187392080610071,
-        0.5448643634520512
-      ],
-      "share_of_all": {
-        "point": 0.06275641025641025,
-        "wilson95_scaled": [
-          0.037438056764287755,
-          0.0932556314369857
-        ]
-      },
-      "not_found_population": 89,
-      "denominator": 520,
-      "papers_in_sample": 19
+      "not_found_population": 131,
+      "denominator": 662,
+      "papers_in_sample": 23
     }
   },
   "heldout_192": {
-    "distinct_pairs": 462,
-    "distinct_not_found": 86,
-    "n_cases": 29,
-    "unsupported_k": 10,
+    "distinct_pairs": 593,
+    "distinct_not_found": 126,
+    "n_cases": 27,
+    "unsupported_k": 7,
     "unsupported_wilson95": [
-      0.19940718526674997,
-      0.5265489590952387
+      0.1317037456190719,
+      0.4467857131455308
     ],
-    "share_of_all_pct": 6.418868487834006,
+    "share_of_all_pct": 5.508712759977516,
     "share_of_all_pct_ci95": [
-      3.711908643493614,
-      9.80156071043085
+      2.7984269726817974,
+      9.493254613210267
     ]
   }
 }

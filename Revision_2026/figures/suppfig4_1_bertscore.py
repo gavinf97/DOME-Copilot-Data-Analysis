@@ -4,17 +4,13 @@ Supplementary Figure 4.1: BERTScore between the final system and the human DOME 
 192 held-out papers.
 
 Reads
-  Benchmarking_V2/Benchmarking_V0_Deprecated/v2/copilot_vs_registry_text_metrics2_new.csv
-      one row per paper (222), one column <section>/<field>__bertscore per DOME field (empty where the human entry or
-      the DOME Copilot entry has no text for the field);
+  results/similarity/bertscore.csv (stats/similarity.py): one row per paper and field, each draft against the human entry
+      of the same paper;
   Human_30_Copilot_vs_Human_Evaluations_Interface/30_papers_metadata.tsv
       the 30 development papers, which are left out. 222 - 30 = 192 held-out papers.
 
-What differs from the figure of the first draft. That figure was drawn by Benchmarking_V2/benchmarking_panel_2.R,
-which silently dropped every paper without a PubMed identifier (na.omit) and one more paper (PMC5550971), so it showed
-179 papers (2,664 scores) and not the 192 of the text. This script keeps every held-out paper that has a score for the
-field (2,890 scores). The fields stay in the same order as in the figure of the other text metrics (SuppFig4_2): the
-four DOME sections left to right, the fields of a section in alphabetical order.
+The fields stay in the same order as in the figure of the other text metrics (SuppFig4_2): the four DOME sections left
+to right, the fields of a section in alphabetical order.
 
 Marks. One violin per field (Gaussian density, bandwidth by Silverman's rule of thumb as in R's bw.nrd0, cut at the
 range of the data, the same area for every violin), one dot per paper (normal jitter, fixed seed), and a box with the
@@ -38,7 +34,7 @@ import dome_style as S  # noqa: E402
 
 S.setup()
 
-CSV = S.DATA_ROOT / "Benchmarking_V2" / "Benchmarking_V0_Deprecated" / "v2" / "copilot_vs_registry_text_metrics2_new.csv"
+CSV = S.DATA_ROOT / "Revision_2026" / "results" / "similarity" / "bertscore.csv"
 DEV_TSV = S.DATA_ROOT / "Human_30_Copilot_vs_Human_Evaluations_Interface" / "30_papers_metadata.tsv"
 EVAL_TSV = S.DATA_ROOT / "Human_30_Copilot_vs_Human_Evaluations_Interface" / "evaluation_results.tsv"
 SEED = 20261221
@@ -52,15 +48,14 @@ assert len(dev) == 30
 assert dev == set(pd.read_csv(EVAL_TSV, sep="\t")["PMCID"]), "the two lists of development papers differ"
 assert dev <= set(df["pmcid"]) and df["pmcid"].nunique() == 222
 held = df[~df["pmcid"].isin(dev)]
-assert len(held) == 192, len(held)
+assert held["pmcid"].nunique() == 192, held["pmcid"].nunique()
 
 # facets: section, fields in alphabetical order (the order of SuppFig4_2)
 FACETS = [(title, key, sorted(fields)) for title, key, fields in S.SECTIONS]
 values = {}  # (key, field) -> array of scores in 0..1
 for _title, key, fields in FACETS:
     for f in fields:
-        col = f"{key}/{f}__bertscore"
-        values[(key, f)] = held[col].dropna().to_numpy(dtype=float)
+        values[(key, f)] = held.loc[held["field"] == f"{key}/{f}", "bertscore"].to_numpy(dtype=float)
 n_scores = sum(len(v) for v in values.values())
 assert all(0 <= v.min() and v.max() <= 1 for v in values.values())
 
@@ -101,7 +96,7 @@ TITLE_H, PLOT_H, LABEL_H = 0.28, 2.45, 0.60
 NOTE_H = 0.05 + len(NOTE_LINES) * S.MIN_PT * LINE_SPACING / 72 + 0.06
 H = TITLE_H + PLOT_H + LABEL_H + NOTE_H
 Y_BOTTOM = NOTE_H + LABEL_H  # bottom of the plot area, from the bottom of the figure
-YLIM = (-0.05, 1.05)
+YLIM = (-0.05, 1.11)
 
 DARK = "#" + "".join(f"{round((0.5 * a + 0.5 * b) * 255):02x}" for a, b in zip(S.hex_to_rgb(S.GREEN), S.hex_to_rgb(S.INK)))
 VIOLIN_FILL = S.wash(S.GREEN, 0.20)
@@ -160,7 +155,7 @@ for fi, (title, key, fields) in enumerate(FACETS):
                                zorder=5))
         ax.plot([i - BOX_HALF, i + BOX_HALF], [med, med], color=DARK, lw=1.5, zorder=6, solid_capstyle="butt")
         # number of papers with a score for this field
-        ax.text(i, 0.94, str(len(x)), fontsize=S.MIN_PT, color=S.INK2, ha="center", va="center", zorder=6)
+        ax.text(i, 1.055, str(len(x)), fontsize=S.MIN_PT, color=S.INK2, ha="center", va="center", zorder=6)
 
     # facet title with a bold initial letter, centred over the facet
     w_b = S.text_width_pt(title[0], 8, "bold")
@@ -181,5 +176,5 @@ fig.text(LEFT / W, 0.05 / H, "\n".join(NOTE_LINES), fontsize=S.MIN_PT, color=S.I
 
 for p in S.save(fig, "SuppFig4_1"):
     print("saved", p)
-print("held-out papers:", len(held), "scores:", n_scores)
+print("held-out papers:", held["pmcid"].nunique(), "scores:", n_scores)
 print({f"{k[0]}/{k[1]}": len(v) for k, v in values.items()})

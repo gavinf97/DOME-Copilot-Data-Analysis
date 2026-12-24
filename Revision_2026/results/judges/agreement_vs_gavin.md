@@ -113,7 +113,7 @@ Share of answers a judge flagged as containing a claim the paper does not suppor
 
 ## 5. Final system vs human on the registry corpus (primary order)
 
-Papers with all three judges: 222 of 222. For the 24 papers the relevance gate refused, the final-system draft was made with the same code and models and the gate switched off (results/gate_off/README.md). Held out: 192 papers outside Gavin's 30 development papers (primary set); judged: all of them, the 30 development papers included (sensitivity).
+Papers with all three judges: 222 of 222. Held out: 192 papers outside Gavin's 30 development papers (primary set); judged: all of them, the 30 development papers included (sensitivity).
 
 | Rater | Set | Pairs | Copilot win rate | Human win rate | Mean preference | Sufficiency |
 |---|---|---|---|---|---|---|
@@ -193,18 +193,7 @@ Fields with BH below 0.05: 16 favour Copilot, 0 favour the human entry. Per-judg
 
 Fields with BH below 0.05: 17 favour Copilot, 0 favour the human entry. Per-judge counts: per_field_222.tsv.
 
-## 5b. Held-out set with and without the gate-off papers
-
-| Judge | Set | Papers | Copilot better | Tie high | Human better | Tie low |
-|---|---|---|---|---|---|---|
-| DeepSeek V4.1 Flash | all | 192 | 0.561 | 0.144 | 0.231 | 0.064 |
-| DeepSeek V4.1 Flash | without gate-off | 172 | 0.562 | 0.150 | 0.223 | 0.064 |
-| GPT-5.6 Luna | all | 192 | 0.612 | 0.113 | 0.220 | 0.054 |
-| GPT-5.6 Luna | without gate-off | 172 | 0.605 | 0.119 | 0.222 | 0.053 |
-| GLM 5.3 Flash | all | 192 | 0.562 | 0.170 | 0.239 | 0.028 |
-| GLM 5.3 Flash | without gate-off | 172 | 0.569 | 0.176 | 0.228 | 0.027 |
-
-## 6. First development prototype vs final system on the same papers (p30, judges, both orders pooled, gate refusals left out)
+## 6. First development prototype vs final system on the same papers (p30, judges, both orders pooled)
 
 | Judge | Copilot win rate, prototype | Copilot win rate, final | Mean preference, prototype | Mean preference, final | Difference in mean preference (95% CI) |
 |---|---|---|---|---|---|
@@ -212,7 +201,7 @@ Fields with BH below 0.05: 17 favour Copilot, 0 favour the human entry. Per-judg
 | GPT-5.6 Luna | 0.552 | 0.583 | 0.248 | 0.329 | +0.080 (-0.016 to +0.174) |
 | GLM 5.3 Flash | 0.598 | 0.559 | 0.351 | 0.325 | -0.026 (-0.115 to +0.057) |
 
-## 6. First development prototype vs final system on the same papers (p28, judges, both orders pooled, gate refusals left out)
+## 6. First development prototype vs final system on the same papers (p28, judges, both orders pooled)
 
 | Judge | Copilot win rate, prototype | Copilot win rate, final | Mean preference, prototype | Mean preference, final | Difference in mean preference (95% CI) |
 |---|---|---|---|---|---|

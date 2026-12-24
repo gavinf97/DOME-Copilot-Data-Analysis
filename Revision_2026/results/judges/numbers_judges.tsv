@@ -184,7 +184,6 @@ unsupported.mean3.v2_vs_human.human_heldout	0.3025	mean over the three judges of
 unsupported.mean3.v2_vs_human.copilot	0.2898	mean over the three judges of the share of Copilot answers flagged	Revision_2026/judges/analyse.py	unsupported.tsv
 unsupported.mean3.v2_vs_human.human	0.2989	mean over the three judges of the share of human answers flagged	Revision_2026/judges/analyse.py	unsupported.tsv
 judged.n_heldout	192	held-out papers judged by all three judges, final system vs human	Revision_2026/judges/analyse.py	per_field_heldout.tsv
-judged.n_gate_off	24	papers whose final-system draft was made with the relevance gate switched off	Revision_2026/judges/analyse.py	results/gate_off/runs.csv
 judged.n_text_cut	52	judged papers (Gavin's 30 and the held-out set, 222) whose text was cut at 200,000 characters	Revision_2026/judges/analyse.py	cost_estimate.md
 v2_rates.heldout.ds41low.copilot_win_rate	0.561	95% cluster bootstrap CI 0.5397 to 0.5823, n=4032 pairs, 192 papers	Revision_2026/judges/analyse.py	rates.tsv
 v2_rates.heldout.ds41low.human_win_rate	0.2309	95% cluster bootstrap CI 0.2123 to 0.2493, n=4032 pairs, 192 papers	Revision_2026/judges/analyse.py	rates.tsv
@@ -274,12 +273,6 @@ v2_field.evaluation/confidence.sign_test_p_bh	0.0	majority wins 117 vs losses 42
 v2_field.evaluation/availability.sign_test_p_bh	0.0	majority wins 123 vs losses 13, exact sign test, BH over 21 fields	Revision_2026/judges/analyse.py	per_field_222.tsv
 v2_field.n_sig_copilot	17	fields where the majority favours Copilot, BH below 0.05, 222 papers	Revision_2026/judges/analyse.py	per_field_222.tsv
 v2_field.n_sig_human	0	fields where the majority favours the human entry, BH below 0.05, 222 papers	Revision_2026/judges/analyse.py	per_field_222.tsv
-gateoff_sens.ds41low.all.copilot_better	0.561	DeepSeek V4.1 Flash: share of held-out field verdicts Copilot better (all)	Revision_2026/judges/analyse.py	analysis.md
-gateoff_sens.ds41low.nogateoff.copilot_better	0.562	DeepSeek V4.1 Flash: share of held-out field verdicts Copilot better (without gate-off)	Revision_2026/judges/analyse.py	analysis.md
-gateoff_sens.luna.all.copilot_better	0.612	GPT-5.6 Luna: share of held-out field verdicts Copilot better (all)	Revision_2026/judges/analyse.py	analysis.md
-gateoff_sens.luna.nogateoff.copilot_better	0.605	GPT-5.6 Luna: share of held-out field verdicts Copilot better (without gate-off)	Revision_2026/judges/analyse.py	analysis.md
-gateoff_sens.glmflash.all.copilot_better	0.562	GLM 5.3 Flash: share of held-out field verdicts Copilot better (all)	Revision_2026/judges/analyse.py	analysis.md
-gateoff_sens.glmflash.nogateoff.copilot_better	0.569	GLM 5.3 Flash: share of held-out field verdicts Copilot better (without gate-off)	Revision_2026/judges/analyse.py	analysis.md
 proto_vs_final.ds41low.pref_diff_p30	-0.0127	final minus prototype mean preference, 95% CI -0.1024 to 0.0722, 30 papers	Revision_2026/judges/analyse.py	proto_vs_final.tsv
 proto_vs_final.luna.pref_diff_p30	0.0802	final minus prototype mean preference, 95% CI -0.0159 to 0.1738, 30 papers	Revision_2026/judges/analyse.py	proto_vs_final.tsv
 proto_vs_final.glmflash.pref_diff_p30	-0.0262	final minus prototype mean preference, 95% CI -0.1151 to 0.0571, 30 papers	Revision_2026/judges/analyse.py	proto_vs_final.tsv
