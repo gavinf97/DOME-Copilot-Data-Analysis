@@ -1,3 +1,0 @@
-key	value	note	script	result_file
-go.control_edit	0.34	mean edit distance, gate-off drafts of the control papers against their March outputs	Revision_2026/rerun/gate_off_compare.py	gate_off/controls/controls.md
-go.control_rougel	0.69	mean ROUGE-L F1, same pairs	Revision_2026/rerun/gate_off_compare.py	gate_off/controls/controls.md

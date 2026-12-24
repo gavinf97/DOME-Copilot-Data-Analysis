@@ -1,14 +1,4 @@
 # PDF and Data Folders
-Positive_PMC_Supplementary/
-Positive_PMC_PDFs/
-Positive_PMC_TSV_Files/
-1012_Positive_PMC_Full_Text_and_Supplementary/
-Download_1012_Positive_PMC_Full_Text_and_Supplementary/Positive_PMC_PDFs/
-Download_1012_Positive_PMC_Full_Text_and_Supplementary/Positive_PMC_Supplementary/
-Download_1012_Positive_PMC_Full_Text_and_Supplementary/Positive_PMC_TSV_Files/
-Download_1012_Negative_PMC_Full_Text_and_Supplementary/Negative_PMC_PDFs/
-Download_1012_Negative_PMC_Full_Text_and_Supplementary/Negative_PMC_Supplementary/
-Download_1012_Negative_PMC_Full_Text_and_Supplementary/Negative_PMC_TSV_Files/
 DOME_Registry_JSON_Files/
 DOME_Registry_TSV_Files/
 DOME_Registry_PMC_PDFs/
@@ -25,20 +15,18 @@ __pycache__/
 .DS_Store
 Human_Evaluation_Interface/30_human_evaluation/
 Human_30_Copilot_vs_Human_Evaluations_Interface/30_Evaluation_Source_JSONs_Human_and_Copilot_Including_PDFs/
-DOME_Copilot_Data_Package.zip
 DOME_Registry_Users_20260202.json
-Negative_1012_PDFs_PMCID_Full_Text_and_Supplementary/
-Positive_1012_PDFs_PMCID_Full_Text_and_Supplementary/
 DOME_Registry_222_PMCID_PDFs_PMC_Full_Text_and_Supplementary/
 Human_30_Evaluation_Source_JSONs_Human_and_Copilot_Including_PDFs/
 
-# Revision 2026: never committed
-Revision_2026/archive/
-Revision_2026/cache/
-Revision_2026/raw/
+# Local working files of Analysis
+Analysis/archive/
+Analysis/cache/
+Analysis/raw/
 *.key
 .venv/
 __pycache__/
-Revision_2026/results/**/raw_replies/
-Revision_2026/results/judges/STOP
-Revision_2026/figures/.lint_names.txt
+Analysis/results/**/raw_replies/
+Analysis/results/judges/STOP
+Analysis/results/judges/verify.log
+Analysis/figures/.lint_names.txt

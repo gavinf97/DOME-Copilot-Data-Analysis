@@ -4,9 +4,7 @@ import pandas as pd
 
 def main():
     metadata_files = [
-        "Datasets_Metadata/DOME_Registry_222_Metadata.tsv",
-        "Datasets_Metadata/Negative_1012_Metadata.tsv",
-        "Datasets_Metadata/Positive_1012_Metadata.tsv"
+        "Datasets_Metadata/DOME_Registry_222_Metadata.tsv"
     ]
     
     metadata_dict = {}

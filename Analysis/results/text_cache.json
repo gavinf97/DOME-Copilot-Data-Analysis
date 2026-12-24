@@ -1,0 +1,1870 @@
+{
+  "222": {
+    "papers": 222,
+    "chars_median": 64673.0,
+    "chars_q1": 47974.5,
+    "chars_q3": 173197.5,
+    "pages_median": 19.0,
+    "papers_with_supplement_pdfs": 108,
+    "supplement_pdfs_total": 575,
+    "papers_without_main": 0,
+    "papers_with_zero_chars": 0,
+    "pdf_failures": 15,
+    "papers_with_failures": 9,
+    "failures": [
+      {
+        "pmcid": "PMC10653424",
+        "file": "pcbi.1011563.s001.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC10653424",
+        "file": "pcbi.1011563.s002.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC10776382",
+        "file": "41592_2023_2086_MOESM1_ESM.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC5120500",
+        "file": "12864_2016_3289_MOESM4_ESM.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC6436896",
+        "file": "elife-39397-supp1.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC6436896",
+        "file": "elife-39397-supp2.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC6436896",
+        "file": "elife-39397-supp3.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC7297119",
+        "file": "supp_074161.119_Supplemental_Fig_2.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC7297119",
+        "file": "supp_074161.119_Supplemental_Fig_3.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC7297119",
+        "file": "supp_074161.119_Supplemental_Fig_7.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC7297119",
+        "file": "supp_074161.119_Supplemental_Fig_9.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC8100175",
+        "file": "41467_2021_22869_MOESM3_ESM.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC8225676",
+        "file": "41467_2021_24150_MOESM5_ESM.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC8295265",
+        "file": "41467_2021_24773_MOESM3_ESM.pdf",
+        "error": "no text layer"
+      },
+      {
+        "pmcid": "PMC9329459",
+        "file": "41467_2022_32007_MOESM2_ESM.pdf",
+        "error": "no text layer"
+      }
+    ],
+    "per_paper": [
+      {
+        "pmcid": "PMC10087011",
+        "chars": 326692,
+        "main_chars": 57482,
+        "pages": 112,
+        "n_supp_pdfs": 10,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10174551",
+        "chars": 137100,
+        "main_chars": 72058,
+        "pages": 55,
+        "n_supp_pdfs": 4,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10316696",
+        "chars": 105541,
+        "main_chars": 105541,
+        "pages": 18,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10367125",
+        "chars": 481499,
+        "main_chars": 55504,
+        "pages": 133,
+        "n_supp_pdfs": 14,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10441000",
+        "chars": 835816,
+        "main_chars": 85900,
+        "pages": 298,
+        "n_supp_pdfs": 10,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10483879",
+        "chars": 48219,
+        "main_chars": 48219,
+        "pages": 14,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10541796",
+        "chars": 542715,
+        "main_chars": 65814,
+        "pages": 158,
+        "n_supp_pdfs": 11,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10600917",
+        "chars": 315059,
+        "main_chars": 59189,
+        "pages": 162,
+        "n_supp_pdfs": 8,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10603766",
+        "chars": 188906,
+        "main_chars": 48758,
+        "pages": 67,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10646871",
+        "chars": 380803,
+        "main_chars": 81384,
+        "pages": 84,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10653424",
+        "chars": 80178,
+        "main_chars": 77179,
+        "pages": 31,
+        "n_supp_pdfs": 10,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10659119",
+        "chars": 347842,
+        "main_chars": 56629,
+        "pages": 201,
+        "n_supp_pdfs": 13,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10673642",
+        "chars": 204964,
+        "main_chars": 58093,
+        "pages": 131,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10684096",
+        "chars": 151233,
+        "main_chars": 100869,
+        "pages": 56,
+        "n_supp_pdfs": 9,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10716825",
+        "chars": 210431,
+        "main_chars": 40615,
+        "pages": 89,
+        "n_supp_pdfs": 8,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10730818",
+        "chars": 149515,
+        "main_chars": 62856,
+        "pages": 65,
+        "n_supp_pdfs": 3,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10762911",
+        "chars": 81734,
+        "main_chars": 62277,
+        "pages": 27,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10776382",
+        "chars": 48139,
+        "main_chars": 48085,
+        "pages": 16,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10783149",
+        "chars": 368687,
+        "main_chars": 41605,
+        "pages": 155,
+        "n_supp_pdfs": 14,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10821710",
+        "chars": 469881,
+        "main_chars": 79953,
+        "pages": 192,
+        "n_supp_pdfs": 11,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC10940896",
+        "chars": 44155,
+        "main_chars": 44155,
+        "pages": 16,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11034027",
+        "chars": 72687,
+        "main_chars": 72687,
+        "pages": 14,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11223784",
+        "chars": 32270,
+        "main_chars": 32270,
+        "pages": 6,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11238428",
+        "chars": 653195,
+        "main_chars": 95016,
+        "pages": 295,
+        "n_supp_pdfs": 14,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11258913",
+        "chars": 570977,
+        "main_chars": 79976,
+        "pages": 229,
+        "n_supp_pdfs": 13,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11299106",
+        "chars": 267649,
+        "main_chars": 59434,
+        "pages": 127,
+        "n_supp_pdfs": 5,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11340644",
+        "chars": 427224,
+        "main_chars": 74431,
+        "pages": 151,
+        "n_supp_pdfs": 8,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11345537",
+        "chars": 352031,
+        "main_chars": 54495,
+        "pages": 190,
+        "n_supp_pdfs": 10,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11423353",
+        "chars": 485200,
+        "main_chars": 45158,
+        "pages": 267,
+        "n_supp_pdfs": 10,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11512451",
+        "chars": 103826,
+        "main_chars": 103826,
+        "pages": 17,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11629979",
+        "chars": 197519,
+        "main_chars": 53691,
+        "pages": 72,
+        "n_supp_pdfs": 8,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11653894",
+        "chars": 260253,
+        "main_chars": 52655,
+        "pages": 137,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11659980",
+        "chars": 719530,
+        "main_chars": 96996,
+        "pages": 176,
+        "n_supp_pdfs": 10,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11659981",
+        "chars": 601092,
+        "main_chars": 120123,
+        "pages": 251,
+        "n_supp_pdfs": 11,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11734293",
+        "chars": 507648,
+        "main_chars": 64076,
+        "pages": 175,
+        "n_supp_pdfs": 13,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11811528",
+        "chars": 273206,
+        "main_chars": 58909,
+        "pages": 131,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11816797",
+        "chars": 419972,
+        "main_chars": 73332,
+        "pages": 102,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11837757",
+        "chars": 344112,
+        "main_chars": 56229,
+        "pages": 197,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11851125",
+        "chars": 33239,
+        "main_chars": 33239,
+        "pages": 13,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11878767",
+        "chars": 694248,
+        "main_chars": 64305,
+        "pages": 279,
+        "n_supp_pdfs": 15,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11899596",
+        "chars": 451832,
+        "main_chars": 115695,
+        "pages": 140,
+        "n_supp_pdfs": 6,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11912559",
+        "chars": 506894,
+        "main_chars": 79945,
+        "pages": 315,
+        "n_supp_pdfs": 11,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11927397",
+        "chars": 327435,
+        "main_chars": 58387,
+        "pages": 160,
+        "n_supp_pdfs": 8,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11940444",
+        "chars": 63831,
+        "main_chars": 63831,
+        "pages": 24,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11945317",
+        "chars": 920906,
+        "main_chars": 106505,
+        "pages": 287,
+        "n_supp_pdfs": 12,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC11959188",
+        "chars": 349455,
+        "main_chars": 55656,
+        "pages": 96,
+        "n_supp_pdfs": 11,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12056507",
+        "chars": 485640,
+        "main_chars": 79612,
+        "pages": 134,
+        "n_supp_pdfs": 8,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12077394",
+        "chars": 95253,
+        "main_chars": 95253,
+        "pages": 19,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12077397",
+        "chars": 459165,
+        "main_chars": 60294,
+        "pages": 223,
+        "n_supp_pdfs": 12,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12080225",
+        "chars": 524698,
+        "main_chars": 46423,
+        "pages": 185,
+        "n_supp_pdfs": 16,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12087453",
+        "chars": 333910,
+        "main_chars": 91178,
+        "pages": 175,
+        "n_supp_pdfs": 5,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12099614",
+        "chars": 291235,
+        "main_chars": 47957,
+        "pages": 140,
+        "n_supp_pdfs": 8,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12153353",
+        "chars": 470397,
+        "main_chars": 75350,
+        "pages": 118,
+        "n_supp_pdfs": 9,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12206155",
+        "chars": 260590,
+        "main_chars": 73530,
+        "pages": 85,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12365963",
+        "chars": 387539,
+        "main_chars": 75773,
+        "pages": 194,
+        "n_supp_pdfs": 9,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12366053",
+        "chars": 108275,
+        "main_chars": 75092,
+        "pages": 50,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12398281",
+        "chars": 314015,
+        "main_chars": 97394,
+        "pages": 71,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12530094",
+        "chars": 251203,
+        "main_chars": 63715,
+        "pages": 124,
+        "n_supp_pdfs": 6,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12532321",
+        "chars": 312561,
+        "main_chars": 60949,
+        "pages": 109,
+        "n_supp_pdfs": 7,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12532322",
+        "chars": 1706748,
+        "main_chars": 87651,
+        "pages": 817,
+        "n_supp_pdfs": 9,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12569769",
+        "chars": 618781,
+        "main_chars": 76239,
+        "pages": 228,
+        "n_supp_pdfs": 10,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC12596181",
+        "chars": 377184,
+        "main_chars": 84618,
+        "pages": 151,
+        "n_supp_pdfs": 10,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC1421439",
+        "chars": 60917,
+        "main_chars": 52728,
+        "pages": 19,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC1847686",
+        "chars": 473472,
+        "main_chars": 35658,
+        "pages": 136,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC1892091",
+        "chars": 47149,
+        "main_chars": 47149,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC2213690",
+        "chars": 72921,
+        "main_chars": 72921,
+        "pages": 17,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC2275242",
+        "chars": 60035,
+        "main_chars": 60035,
+        "pages": 14,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC2561051",
+        "chars": 35452,
+        "main_chars": 35452,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC2638158",
+        "chars": 45300,
+        "main_chars": 39026,
+        "pages": 20,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC2660303",
+        "chars": 105775,
+        "main_chars": 87095,
+        "pages": 34,
+        "n_supp_pdfs": 4,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC2665034",
+        "chars": 49581,
+        "main_chars": 49581,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC2752621",
+        "chars": 10454,
+        "main_chars": 10454,
+        "pages": 2,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC3009519",
+        "chars": 47982,
+        "main_chars": 47982,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC3292016",
+        "chars": 27393,
+        "main_chars": 26892,
+        "pages": 13,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC3340366",
+        "chars": 67901,
+        "main_chars": 67901,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC3396452",
+        "chars": 42843,
+        "main_chars": 42843,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC3542245",
+        "chars": 46657,
+        "main_chars": 46657,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC3912131",
+        "chars": 37238,
+        "main_chars": 37238,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC3967921",
+        "chars": 71184,
+        "main_chars": 71184,
+        "pages": 14,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4058174",
+        "chars": 47972,
+        "main_chars": 47972,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4289375",
+        "chars": 61680,
+        "main_chars": 46502,
+        "pages": 23,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4315323",
+        "chars": 77289,
+        "main_chars": 52058,
+        "pages": 21,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4315436",
+        "chars": 84637,
+        "main_chars": 84637,
+        "pages": 23,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4380029",
+        "chars": 43918,
+        "main_chars": 43918,
+        "pages": 7,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4388847",
+        "chars": 73704,
+        "main_chars": 68502,
+        "pages": 24,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4466774",
+        "chars": 76284,
+        "main_chars": 76284,
+        "pages": 23,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4589233",
+        "chars": 13258,
+        "main_chars": 13258,
+        "pages": 5,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4606520",
+        "chars": 51482,
+        "main_chars": 51482,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4706063",
+        "chars": 55695,
+        "main_chars": 55695,
+        "pages": 15,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4834164",
+        "chars": 40750,
+        "main_chars": 40750,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4894951",
+        "chars": 90480,
+        "main_chars": 66786,
+        "pages": 21,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4908364",
+        "chars": 81131,
+        "main_chars": 60517,
+        "pages": 15,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC4931851",
+        "chars": 40056,
+        "main_chars": 33521,
+        "pages": 13,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5034704",
+        "chars": 76572,
+        "main_chars": 76572,
+        "pages": 15,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5079830",
+        "chars": 56461,
+        "main_chars": 56461,
+        "pages": 28,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5104375",
+        "chars": 46108,
+        "main_chars": 46108,
+        "pages": 14,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5113897",
+        "chars": 61146,
+        "main_chars": 61146,
+        "pages": 19,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5120500",
+        "chars": 69990,
+        "main_chars": 69918,
+        "pages": 22,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5487762",
+        "chars": 54535,
+        "main_chars": 54535,
+        "pages": 15,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5517062",
+        "chars": 109013,
+        "main_chars": 105056,
+        "pages": 36,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5550971",
+        "chars": 116725,
+        "main_chars": 72356,
+        "pages": 36,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5610945",
+        "chars": 70563,
+        "main_chars": 70563,
+        "pages": 27,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5650527",
+        "chars": 80827,
+        "main_chars": 80827,
+        "pages": 30,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5656045",
+        "chars": 38127,
+        "main_chars": 38127,
+        "pages": 22,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5688026",
+        "chars": 23949,
+        "main_chars": 23949,
+        "pages": 6,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5738356",
+        "chars": 292426,
+        "main_chars": 83792,
+        "pages": 93,
+        "n_supp_pdfs": 3,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5773889",
+        "chars": 48499,
+        "main_chars": 48499,
+        "pages": 12,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5775817",
+        "chars": 63521,
+        "main_chars": 63521,
+        "pages": 26,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5821114",
+        "chars": 56865,
+        "main_chars": 56865,
+        "pages": 22,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5821274",
+        "chars": 47437,
+        "main_chars": 47437,
+        "pages": 19,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5860114",
+        "chars": 64200,
+        "main_chars": 64200,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5860171",
+        "chars": 42028,
+        "main_chars": 42028,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5870574",
+        "chars": 32726,
+        "main_chars": 32726,
+        "pages": 7,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5910428",
+        "chars": 42516,
+        "main_chars": 42516,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5930664",
+        "chars": 56732,
+        "main_chars": 55189,
+        "pages": 13,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC5976622",
+        "chars": 64219,
+        "main_chars": 49697,
+        "pages": 22,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6036478",
+        "chars": 41509,
+        "main_chars": 41509,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6036855",
+        "chars": 38074,
+        "main_chars": 38074,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6091426",
+        "chars": 78829,
+        "main_chars": 62988,
+        "pages": 18,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6214495",
+        "chars": 61744,
+        "main_chars": 61744,
+        "pages": 19,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6214550",
+        "chars": 75910,
+        "main_chars": 75910,
+        "pages": 22,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6237755",
+        "chars": 94202,
+        "main_chars": 94202,
+        "pages": 17,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6242780",
+        "chars": 59846,
+        "main_chars": 59846,
+        "pages": 12,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6277570",
+        "chars": 37096,
+        "main_chars": 37096,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6386402",
+        "chars": 84256,
+        "main_chars": 84256,
+        "pages": 23,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6394031",
+        "chars": 19486,
+        "main_chars": 18262,
+        "pages": 7,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6436896",
+        "chars": 176059,
+        "main_chars": 149951,
+        "pages": 92,
+        "n_supp_pdfs": 4,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6457539",
+        "chars": 83523,
+        "main_chars": 75852,
+        "pages": 27,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6459551",
+        "chars": 51302,
+        "main_chars": 51302,
+        "pages": 18,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6478501",
+        "chars": 49862,
+        "main_chars": 49862,
+        "pages": 23,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6495231",
+        "chars": 57796,
+        "main_chars": 57796,
+        "pages": 12,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6510637",
+        "chars": 57660,
+        "main_chars": 57660,
+        "pages": 15,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6548586",
+        "chars": 60393,
+        "main_chars": 60393,
+        "pages": 23,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6594643",
+        "chars": 72857,
+        "main_chars": 72857,
+        "pages": 21,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6629660",
+        "chars": 163287,
+        "main_chars": 98969,
+        "pages": 57,
+        "n_supp_pdfs": 4,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6657583",
+        "chars": 56571,
+        "main_chars": 56571,
+        "pages": 12,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6664791",
+        "chars": 55158,
+        "main_chars": 55158,
+        "pages": 15,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6679781",
+        "chars": 50699,
+        "main_chars": 50699,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6690680",
+        "chars": 91987,
+        "main_chars": 73628,
+        "pages": 29,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6708480",
+        "chars": 53243,
+        "main_chars": 53243,
+        "pages": 22,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6732622",
+        "chars": 40411,
+        "main_chars": 40411,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6737184",
+        "chars": 56726,
+        "main_chars": 56726,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6743778",
+        "chars": 174973,
+        "main_chars": 73043,
+        "pages": 63,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6851483",
+        "chars": 51359,
+        "main_chars": 51359,
+        "pages": 20,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6908647",
+        "chars": 50675,
+        "main_chars": 50675,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6923882",
+        "chars": 44499,
+        "main_chars": 44358,
+        "pages": 11,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6929456",
+        "chars": 42262,
+        "main_chars": 42262,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC6982787",
+        "chars": 55005,
+        "main_chars": 50838,
+        "pages": 17,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7035778",
+        "chars": 37971,
+        "main_chars": 37971,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7054390",
+        "chars": 30257,
+        "main_chars": 30257,
+        "pages": 5,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7068237",
+        "chars": 36100,
+        "main_chars": 35510,
+        "pages": 9,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7073919",
+        "chars": 43728,
+        "main_chars": 43728,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7142336",
+        "chars": 38742,
+        "main_chars": 38742,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7156652",
+        "chars": 88699,
+        "main_chars": 48883,
+        "pages": 30,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7162491",
+        "chars": 48173,
+        "main_chars": 48173,
+        "pages": 17,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7212484",
+        "chars": 54819,
+        "main_chars": 54819,
+        "pages": 12,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7237030",
+        "chars": 66821,
+        "main_chars": 66821,
+        "pages": 18,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7297119",
+        "chars": 80548,
+        "main_chars": 77300,
+        "pages": 24,
+        "n_supp_pdfs": 9,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7333383",
+        "chars": 205050,
+        "main_chars": 115502,
+        "pages": 76,
+        "n_supp_pdfs": 5,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7352871",
+        "chars": 66487,
+        "main_chars": 66487,
+        "pages": 19,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7406221",
+        "chars": 57200,
+        "main_chars": 56901,
+        "pages": 13,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7442807",
+        "chars": 58394,
+        "main_chars": 58394,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7446623",
+        "chars": 58410,
+        "main_chars": 58410,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7493359",
+        "chars": 22498,
+        "main_chars": 22498,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7520974",
+        "chars": 38474,
+        "main_chars": 38474,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7569858",
+        "chars": 55664,
+        "main_chars": 51060,
+        "pages": 17,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7591939",
+        "chars": 44370,
+        "main_chars": 44370,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7596958",
+        "chars": 62251,
+        "main_chars": 62251,
+        "pages": 15,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7602301",
+        "chars": 65127,
+        "main_chars": 65127,
+        "pages": 21,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7648120",
+        "chars": 35996,
+        "main_chars": 35996,
+        "pages": 6,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7680913",
+        "chars": 50458,
+        "main_chars": 50458,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7682087",
+        "chars": 41631,
+        "main_chars": 41631,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7692026",
+        "chars": 53598,
+        "main_chars": 34304,
+        "pages": 13,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7718328",
+        "chars": 33439,
+        "main_chars": 33439,
+        "pages": 14,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7721480",
+        "chars": 53529,
+        "main_chars": 53529,
+        "pages": 14,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7725002",
+        "chars": 45652,
+        "main_chars": 45652,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7734183",
+        "chars": 53496,
+        "main_chars": 50806,
+        "pages": 13,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7735824",
+        "chars": 32942,
+        "main_chars": 32942,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7751093",
+        "chars": 44574,
+        "main_chars": 44574,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7773485",
+        "chars": 52335,
+        "main_chars": 52335,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7794018",
+        "chars": 67472,
+        "main_chars": 44418,
+        "pages": 33,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7816647",
+        "chars": 211092,
+        "main_chars": 98668,
+        "pages": 64,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7845959",
+        "chars": 122745,
+        "main_chars": 89559,
+        "pages": 38,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7860026",
+        "chars": 87185,
+        "main_chars": 65531,
+        "pages": 21,
+        "n_supp_pdfs": 3,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7876317",
+        "chars": 61576,
+        "main_chars": 61576,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC7933593",
+        "chars": 45465,
+        "main_chars": 45465,
+        "pages": 13,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8019900",
+        "chars": 35407,
+        "main_chars": 35407,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8042551",
+        "chars": 36419,
+        "main_chars": 36419,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8067080",
+        "chars": 43954,
+        "main_chars": 27403,
+        "pages": 20,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8093828",
+        "chars": 59101,
+        "main_chars": 59101,
+        "pages": 13,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8100172",
+        "chars": 218653,
+        "main_chars": 60126,
+        "pages": 114,
+        "n_supp_pdfs": 5,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8100175",
+        "chars": 121162,
+        "main_chars": 51505,
+        "pages": 49,
+        "n_supp_pdfs": 3,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8125376",
+        "chars": 67414,
+        "main_chars": 67414,
+        "pages": 16,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8162250",
+        "chars": 45341,
+        "main_chars": 45217,
+        "pages": 11,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8175075",
+        "chars": 49829,
+        "main_chars": 49829,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8185002",
+        "chars": 212803,
+        "main_chars": 104604,
+        "pages": 71,
+        "n_supp_pdfs": 4,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8192578",
+        "chars": 285313,
+        "main_chars": 117117,
+        "pages": 86,
+        "n_supp_pdfs": 4,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8225676",
+        "chars": 167871,
+        "main_chars": 86967,
+        "pages": 73,
+        "n_supp_pdfs": 4,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8230313",
+        "chars": 48069,
+        "main_chars": 48069,
+        "pages": 13,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8259419",
+        "chars": 46766,
+        "main_chars": 46766,
+        "pages": 10,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8261512",
+        "chars": 68292,
+        "main_chars": 64682,
+        "pages": 19,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8295265",
+        "chars": 75031,
+        "main_chars": 48499,
+        "pages": 23,
+        "n_supp_pdfs": 3,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8328792",
+        "chars": 16527,
+        "main_chars": 16527,
+        "pages": 4,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8336795",
+        "chars": 78965,
+        "main_chars": 78965,
+        "pages": 25,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8351329",
+        "chars": 50709,
+        "main_chars": 50709,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8352508",
+        "chars": 47335,
+        "main_chars": 47335,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8371605",
+        "chars": 253187,
+        "main_chars": 77829,
+        "pages": 76,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8385175",
+        "chars": 62162,
+        "main_chars": 62162,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8469072",
+        "chars": 83656,
+        "main_chars": 83656,
+        "pages": 21,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8485143",
+        "chars": 141272,
+        "main_chars": 28319,
+        "pages": 296,
+        "n_supp_pdfs": 3,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8545175",
+        "chars": 45186,
+        "main_chars": 45186,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8553642",
+        "chars": 40056,
+        "main_chars": 40056,
+        "pages": 8,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8554859",
+        "chars": 50634,
+        "main_chars": 50634,
+        "pages": 11,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8668950",
+        "chars": 140821,
+        "main_chars": 74868,
+        "pages": 49,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC8843059",
+        "chars": 43205,
+        "main_chars": 43205,
+        "pages": 9,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC9252801",
+        "chars": 57166,
+        "main_chars": 28681,
+        "pages": 16,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC9328381",
+        "chars": 52135,
+        "main_chars": 34887,
+        "pages": 16,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC9329459",
+        "chars": 91779,
+        "main_chars": 57760,
+        "pages": 28,
+        "n_supp_pdfs": 3,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC9580958",
+        "chars": 102337,
+        "main_chars": 102337,
+        "pages": 19,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC9681730",
+        "chars": 111588,
+        "main_chars": 74894,
+        "pages": 72,
+        "n_supp_pdfs": 2,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC9757591",
+        "chars": 46590,
+        "main_chars": 46590,
+        "pages": 14,
+        "n_supp_pdfs": 0,
+        "has_main": true
+      },
+      {
+        "pmcid": "PMC9805592",
+        "chars": 72365,
+        "main_chars": 46493,
+        "pages": 31,
+        "n_supp_pdfs": 1,
+        "has_main": true
+      }
+    ]
+  }
+}

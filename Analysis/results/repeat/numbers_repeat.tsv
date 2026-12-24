@@ -1,0 +1,46 @@
+key	value	note	script	result_file
+rep_papers	30	papers with balanced runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k	10	runs per paper used	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_runs_used	300	runs analysed	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_runs_ok	300	successful runs in the log	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_runs_failed	6	runs whose attempts all failed, later run again	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_runs_never_ok	0	runs with no successful attempt at all	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_runs_retried	98	successful runs that needed the retry	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_secs_median	405.0000	median seconds per run	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_lev_mean	0.2384	mean pairwise edit distance, mean over papers	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_lev_lo	0.2271	95% CI low, papers resampled	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_lev_hi	0.2489	95% CI high	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_rougel_mean	0.7898	mean pairwise ROUGE-L F1, mean over papers	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_rougel_lo	0.7806	95% CI low	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_rougel_hi	0.7998	95% CI high	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_lev_between_sd	0.0307	SD of paper means	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_lev_within_sd	0.1913	SD over fields within a paper, mean over papers	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_lev_paper_min	0.1610	lowest paper mean	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_lev_paper_max	0.3042	highest paper mean	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_items	630	paper and field pairs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_identical	33	paper and field pairs identical in all runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_identical_norm	71	identical after removing format	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_distinct_mean	5.8095	mean distinct texts per field	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_abstain_all	299	pairs with the phrase in all runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_abstain_none	245	pairs with the phrase in no run	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_abstain_split	86	pairs with the phrase in some runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_kappa_field	0.9016	Fleiss kappa, field level	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_units_union	5621	labelled sub-answers seen in any run	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_units_common	1106	sub-answers with the same label path in all runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_units_same_status	0.9467	share of common sub-answers with the same abstention status	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_kappa_unit	0.9565	Fleiss kappa, sub-answer level	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_url_share	0.5882	share of distinct links in every run	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_num_share	0.2986	share of distinct numbers in every run	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_march_lev	0.3065	edit distance of the runs to the March output	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_march_rougel	0.7230	ROUGE-L F1 of the runs to the March output	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_within_same_lev	0.2384	run-to-run edit distance on the same papers	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_most_stable	evaluation/availability	field with the lowest edit distance	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_least_stable	optimization/fitting	field with the highest edit distance	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k2_lev	0.2474	mean edit distance from the first 2 runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k2_ciw	0.0326	width of the 95% CI from the first 2 runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k3_lev	0.2490	mean edit distance from the first 3 runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k3_ciw	0.0272	width of the 95% CI from the first 3 runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k5_lev	0.2414	mean edit distance from the first 5 runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k5_ciw	0.0241	width of the 95% CI from the first 5 runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k10_lev	0.2384	mean edit distance from the first 10 runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md
+rep_k10_ciw	0.0218	width of the 95% CI from the first 10 runs	Analysis/rerun/analyse_repeat.py	Analysis/results/repeat/summary.md

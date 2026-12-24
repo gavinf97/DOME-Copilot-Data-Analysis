@@ -17,9 +17,6 @@ Copied from `Human_30_Copilot_vs_Human_Evaluations_Interface/`:
 
 - `evaluation_app.py`
 - `Dockerfile`
-- `README_source_interface.md` (reference copy of source README)
-
-Note: no notebook file was present in the source interface folder to copy.
 
 ## Single-Paper Source Data Layout
 

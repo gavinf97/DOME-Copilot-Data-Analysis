@@ -1,0 +1,14 @@
+{
+  "222": {
+    "papers": 222,
+    "supp_0": 114,
+    "supp_1": 34,
+    "supp_2plus": 74,
+    "max_supp_pdfs": 16,
+    "total_supp_pdfs": 575,
+    "non_pdf_files_in_folders": 0,
+    "papers_without_main_pdf": []
+  },
+  "download_scripts": {},
+  "download_status_reports_found": []
+}

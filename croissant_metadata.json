@@ -39,7 +39,6 @@
     "regex": "cr:regex",
     "repeated": "cr:repeated",
     "replace": "cr:replace",
-    "sc": "https://schema.org/",
     "separator": "cr:separator",
     "source": "cr:source",
     "subField": "cr:subField",
@@ -47,15 +46,15 @@
     "wd": "https://www.wikidata.org/wiki/"
   },
   "@type": "sc:Dataset",
-  "name": "DOME Copilot Data Analysis",
-  "description": "This dataset supports the DOME Copilot project, which evaluates the effectiveness of Large Language Models (LLMs) in automating the curation of machine learning experiment metadata from scientific publications using the DOME (Data, Optimization, Model, Evaluation) Registry schema. It contains: (1) expert human-curated DOME metadata annotations for 258 publications from the DOME Registry; (2) AI-generated (Copilot) DOME metadata for 222 benchmark and 1012 experimental cohort publications across two model versions (v0 and v2); (3) a 30-paper human-vs-AI comparative evaluation subset; (4) full-text PDFs and supplementary materials sourced from PubMed Central; and (5) publication metadata indices linking all resources by PMCID.",
+  "name": "DOME Copilot study data",
+  "description": "Data behind the paper \"DOME Copilot: A resource to automate transparent reporting of artificial intelligence methods\": 258 human DOME Registry entries, the DOME Copilot drafts of the first development prototype and the final system for the 222 benchmark papers, the manual review of 30 papers, the verdicts of three LLM judges, text similarity scores, repeated runs and pipeline checks.",
   "conformsTo": "http://mlcommons.org/croissant/1.0",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "url": "https://doi.org/10.5281/zenodo.18983120",
-  "version": "1.0.0",
-  "datePublished": "2026-03-30T00:00:00",
+  "url": "https://doi.org/10.5281/zenodo.25614959",
+  "version": "3.0.0",
+  "datePublished": "2026-12-24T00:00:00",
   "dateCreated": "2025-12-04T00:00:00",
-  "dateModified": "2026-03-30T00:00:00",
+  "dateModified": "2026-12-24T00:00:00",
   "inLanguage": "en",
   "keywords": [
     "DOME Registry",
@@ -77,7 +76,44 @@
     {
       "@type": "Person",
       "name": "Gavin Farrell",
-      "email": "contact@dome-ml.org"
+      "givenName": "Gavin",
+      "familyName": "Farrell"
+    },
+    {
+      "@type": "Person",
+      "name": "Omar Abdelghani Attafi",
+      "givenName": "Omar Abdelghani",
+      "familyName": "Attafi"
+    },
+    {
+      "@type": "Person",
+      "name": "Stella Fragkouli",
+      "givenName": "Stella",
+      "familyName": "Fragkouli"
+    },
+    {
+      "@type": "Person",
+      "name": "Ignacio Heredia",
+      "givenName": "Ignacio",
+      "familyName": "Heredia"
+    },
+    {
+      "@type": "Person",
+      "name": "Álvaro López García",
+      "givenName": "Álvaro",
+      "familyName": "López García"
+    },
+    {
+      "@type": "Person",
+      "name": "Fotis Psomopoulos",
+      "givenName": "Fotis",
+      "familyName": "Psomopoulos"
+    },
+    {
+      "@type": "Person",
+      "name": "Silvio Tosatto",
+      "givenName": "Silvio",
+      "familyName": "Tosatto"
     }
   ],
   "publisher": {
@@ -85,496 +121,72 @@
     "name": "DOME Registry",
     "url": "https://dome-ml.org"
   },
-  "citeAs": "Farrell, G. (2026). DOME Copilot Data Analysis: Evaluating LLM-Assisted Curation of Machine Learning Experiment Metadata [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18983120",
+  "citeAs": "Farrell, G., Attafi, O. A., Fragkouli, S., Heredia, I., López García, Á., Psomopoulos, F., & Tosatto, S. (2026). DOME Copilot - Data Files (3.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25614959",
   "isLiveDataset": false,
   "distribution": [
     {
       "@type": "cr:FileObject",
-      "@id": "dome-copilot-data-package-zip",
-      "name": "DOME_Copilot_Data_Package.zip",
-      "description": "Complete packaged archive of all datasets, hosted on Zenodo.",
-      "contentUrl": "https://zenodo.org/records/18983120/files/DOME_Copilot_Data_Package.zip",
+      "@id": "study-data-zip",
+      "name": "DOME_Copilot_Study_Data.zip",
+      "description": "All study data, on Zenodo.",
+      "contentUrl": "https://zenodo.org/records/25614959/files/DOME_Copilot_Study_Data.zip",
       "encodingFormat": "application/zip",
-      "sha256": "f5189ea620f5e138c5c62c5484c958c94ecce2827cb8ec96dd475ea6e6879e52"
+      "sha256": "01db59ccd822cd289361d656a2bd4342bb5953d8745e13941c247e3c387519ce"
     },
     {
       "@type": "cr:FileObject",
       "@id": "human-reviews-json",
       "name": "DOME_Registry_Human_Reviews_258_20260205.json",
-      "description": "Core reference dataset containing 258 expert human-curated DOME metadata annotations from the DOME Registry.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
-      "contentUrl": "DOME_Registry_Human_Reviews_258_20260205.json",
+      "description": "258 human DOME Registry entries.",
+      "containedIn": {
+        "@id": "study-data-zip"
+      },
+      "contentUrl": "DOME_Copilot_Study_Data/1_Human_Registry_Entries/DOME_Registry_Human_Reviews_258_20260205.json",
       "encodingFormat": "application/json"
     },
     {
-      "@type": "cr:FileObject",
-      "@id": "dataset-metadata-index-csv",
-      "name": "DOME_Copilot_Zenodo_Dataset_Package_Metadata.csv",
-      "description": "Comprehensive index mapping every PMCID in the dataset to the directories and resources where its data can be found.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
-      "contentUrl": "DOME_Copilot_Zenodo_Dataset_Package_Metadata.csv",
-      "encodingFormat": "text/csv"
-    },
-    {
-      "@type": "cr:FileObject",
-      "@id": "dome-222-metadata-tsv",
-      "name": "DOME_Registry_222_Metadata.tsv",
-      "description": "Publication metadata (title, authors, journal, year, DOI) for the 222 benchmark articles from the DOME Registry.",
-      "contentUrl": "Datasets_Metadata/DOME_Registry_222_Metadata.tsv",
-      "encodingFormat": "text/tab-separated-values",
-      "sha256": "f82b84c582fc70841dc8efa265db2e07e8540bb02ac869bbd2947b7df0f72a56"
-    },
-    {
-      "@type": "cr:FileObject",
-      "@id": "positive-1012-metadata-tsv",
-      "name": "Positive_1012_Metadata.tsv",
-      "description": "Publication metadata for the 1012 ML-relevant (positive) articles.",
-      "contentUrl": "Datasets_Metadata/Positive_1012_Metadata.tsv",
-      "encodingFormat": "text/tab-separated-values",
-      "sha256": "41a7ac6ec037a662f0506115156c16af37fac80f3128a5be7780af7b99bafe1d"
-    },
-    {
-      "@type": "cr:FileObject",
-      "@id": "negative-1012-metadata-tsv",
-      "name": "Negative_1012_Metadata.tsv",
-      "description": "Publication metadata for the 1012 non-ML (negative) control articles.",
-      "contentUrl": "Datasets_Metadata/Negative_1012_Metadata.tsv",
-      "encodingFormat": "text/tab-separated-values",
-      "sha256": "73855ca5eaad897623d53ae63b5e3f4b7df3086e83c52798285ad59c1d43140c"
-    },
-    {
       "@type": "cr:FileSet",
-      "@id": "copilot-222-v0-json-files",
-      "name": "Copilot_222_v0_Processed_2025-12-04",
-      "description": "222 Copilot v0 processed DOME metadata JSON files (one per publication).",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
+      "@id": "prototype-reports",
+      "name": "2_Prototype_Reports_222",
+      "description": "Drafts of the first development prototype, one file per paper.",
+      "containedIn": {
+        "@id": "study-data-zip"
+      },
       "encodingFormat": "application/json",
-      "includes": "Copilot_Processed_Datasets_JSON/Copilot_222_v0_Processed_2025-12-04/*.json"
+      "includes": "DOME_Copilot_Study_Data/2_Prototype_Reports_222/*.json"
     },
     {
       "@type": "cr:FileSet",
-      "@id": "copilot-222-v2-json-files",
-      "name": "Copilot_222_v2_Processed_2026-03-02",
-      "description": "222 Copilot v2 processed DOME metadata JSON files (one per publication).",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
+      "@id": "final-system-reports",
+      "name": "3_Final_System_Reports_222",
+      "description": "Drafts of the final system, one file per paper.",
+      "containedIn": {
+        "@id": "study-data-zip"
+      },
       "encodingFormat": "application/json",
-      "includes": "Copilot_Processed_Datasets_JSON/Copilot_222_v2_Processed_2026-03-02/*.json"
+      "includes": "DOME_Copilot_Study_Data/3_Final_System_Reports_222/*.json"
     },
     {
       "@type": "cr:FileSet",
-      "@id": "copilot-1012-v2-pos-json-files",
-      "name": "Copilot_1012_v2_Pos_Processed_2026-03-02",
-      "description": "1012 Copilot v2 processed DOME metadata JSON files for ML-relevant (positive) publications.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
+      "@id": "repeated-runs",
+      "name": "8_Repeated_Runs_30_Papers",
+      "description": "Ten drafts of the final system for each of 30 papers.",
+      "containedIn": {
+        "@id": "study-data-zip"
+      },
       "encodingFormat": "application/json",
-      "includes": "Copilot_Processed_Datasets_JSON/Copilot_1012_v2_Pos_Processed_2026-03-02/*.json"
-    },
-    {
-      "@type": "cr:FileSet",
-      "@id": "copilot-1012-v2-neg-json-files",
-      "name": "Copilot_1012_v2_Neg_Processed_2026-03-02",
-      "description": "1012 Copilot v2 processed DOME metadata JSON files for non-ML (negative) publications.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
-      "encodingFormat": "application/json",
-      "includes": "Copilot_Processed_Datasets_JSON/Copilot_1012_v2_Neg_Processed_2026-03-02/*.json"
-    },
-    {
-      "@type": "cr:FileSet",
-      "@id": "copilot-1012-v0-json-files",
-      "name": "Copilot_1012_v0_Processed_2026-01-15",
-      "description": "1012 Copilot v0 processed DOME metadata JSON files for ML-relevant publications.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
-      "encodingFormat": "application/json",
-      "includes": "Copilot_Processed_Datasets_JSON/Copilot_1012_v0_Processed_2026-01-15/*.json"
-    },
-    {
-      "@type": "cr:FileSet",
-      "@id": "dome-222-pdfs",
-      "name": "DOME_Registry_222_PMCID_PDFs",
-      "description": "Full-text PDFs and supplementary materials for the 222 DOME Registry benchmark articles, sourced from PubMed Central.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
-      "encodingFormat": "application/pdf",
-      "includes": "DOME_Registry_222_PMCID_PDFs_PMC_Full_Text_and_Supplementary/**/*.pdf"
-    },
-    {
-      "@type": "cr:FileSet",
-      "@id": "positive-1012-pdfs",
-      "name": "Positive_1012_PDFs",
-      "description": "Full-text PDFs and supplementary materials for the 1012 ML-relevant (positive) articles.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
-      "encodingFormat": "application/pdf",
-      "includes": "Positive_1012_PDFs_PMCID_Full_Text_and_Supplementary/**/*.pdf"
-    },
-    {
-      "@type": "cr:FileSet",
-      "@id": "negative-1012-pdfs",
-      "name": "Negative_1012_PDFs",
-      "description": "Full-text PDFs and supplementary materials for the 1012 non-ML (negative) articles.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
-      "encodingFormat": "application/pdf",
-      "includes": "Negative_1012_PDFs_PMCID_Full_Text_and_Supplementary/**/*.pdf"
-    },
-    {
-      "@type": "cr:FileSet",
-      "@id": "human-30-evaluation-files",
-      "name": "Human_30_Evaluation_Source_JSONs_Human_and_Copilot_Including_PDFs",
-      "description": "Source PDFs, human JSONs, and Copilot JSONs for the 30-paper human-vs-AI comparative evaluation subset.",
-      "containedIn": {"@id": "dome-copilot-data-package-zip"},
-      "encodingFormat": "application/json",
-      "includes": "Human_30_Evaluation_Source_JSONs_Human_and_Copilot_Including_PDFs/**/*"
+      "includes": "DOME_Copilot_Study_Data/8_Repeated_Runs_30_Papers/*/*.json"
     }
   ],
   "recordSet": [
     {
       "@type": "cr:RecordSet",
-      "@id": "dataset-metadata-index",
-      "name": "Dataset Metadata Index",
-      "description": "Comprehensive index mapping each PMCID to the datasets and resources in which it appears.",
-      "key": {"@id": "dataset-metadata-index/pmcid"},
-      "field": [
-        {
-          "@type": "cr:Field",
-          "@id": "dataset-metadata-index/pmcid",
-          "name": "PMCID",
-          "description": "PubMed Central identifier for the publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dataset-metadata-index-csv"},
-            "extract": {"column": "PMCID"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dataset-metadata-index/copilot-processed",
-          "name": "Copilot_Processed_Datasets_JSON",
-          "description": "Whether the PMCID has Copilot-processed JSON output (Yes/No).",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dataset-metadata-index-csv"},
-            "extract": {"column": "Copilot_Processed_Datasets_JSON"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dataset-metadata-index/dome-registry-supplementary",
-          "name": "DOME_Registry_PMC_Supplementary",
-          "description": "Whether the PMCID has DOME Registry 222 supplementary material (Yes/No).",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dataset-metadata-index-csv"},
-            "extract": {"column": "DOME_Registry_PMC_Supplementary"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dataset-metadata-index/negative-supplementary",
-          "name": "Negative_PMC_Supplementary",
-          "description": "Whether the PMCID has negative 1012 supplementary material (Yes/No).",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dataset-metadata-index-csv"},
-            "extract": {"column": "Negative_PMC_Supplementary"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dataset-metadata-index/positive-supplementary",
-          "name": "Positive_PMC_Supplementary",
-          "description": "Whether the PMCID has positive 1012 supplementary material (Yes/No).",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dataset-metadata-index-csv"},
-            "extract": {"column": "Positive_PMC_Supplementary"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dataset-metadata-index/evaluation-30",
-          "name": "30_Evaluation_Source_JSONs_Human_and_Copilot_Including_PDFs",
-          "description": "Whether the PMCID is part of the 30-paper human evaluation subset (Yes/No).",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dataset-metadata-index-csv"},
-            "extract": {"column": "30_Evaluation_Source_JSONs_Human_and_Copilot_Including_PDFs"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dataset-metadata-index/human-reviews",
-          "name": "DOME_Registry_Human_Reviews",
-          "description": "Whether the PMCID has expert human review annotations (Yes/No).",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dataset-metadata-index-csv"},
-            "extract": {"column": "DOME_Registry_Human_Reviews_258_20260205.json"}
-          }
-        }
-      ]
-    },
-    {
-      "@type": "cr:RecordSet",
-      "@id": "dome-222-publications",
-      "name": "DOME Registry 222 Publication Metadata",
-      "description": "Publication metadata for the 222 DOME Registry benchmark articles.",
-      "key": {"@id": "dome-222-publications/pmcid"},
-      "field": [
-        {
-          "@type": "cr:Field",
-          "@id": "dome-222-publications/title",
-          "name": "title",
-          "description": "Title of the publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dome-222-metadata-tsv"},
-            "extract": {"column": "title"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dome-222-publications/authors",
-          "name": "authors",
-          "description": "Authors of the publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dome-222-metadata-tsv"},
-            "extract": {"column": "authors"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dome-222-publications/journal",
-          "name": "journal",
-          "description": "Journal of publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dome-222-metadata-tsv"},
-            "extract": {"column": "journal"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dome-222-publications/year",
-          "name": "year",
-          "description": "Year of publication.",
-          "dataType": "sc:Integer",
-          "source": {
-            "fileObject": {"@id": "dome-222-metadata-tsv"},
-            "extract": {"column": "year"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dome-222-publications/pmid",
-          "name": "pmid",
-          "description": "PubMed identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dome-222-metadata-tsv"},
-            "extract": {"column": "pmid"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dome-222-publications/pmcid",
-          "name": "pmcid",
-          "description": "PubMed Central identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dome-222-metadata-tsv"},
-            "extract": {"column": "pmcid"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "dome-222-publications/doi",
-          "name": "doi",
-          "description": "Digital Object Identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "dome-222-metadata-tsv"},
-            "extract": {"column": "doi"}
-          }
-        }
-      ]
-    },
-    {
-      "@type": "cr:RecordSet",
-      "@id": "positive-1012-publications",
-      "name": "Positive 1012 Publication Metadata",
-      "description": "Publication metadata for the 1012 ML-relevant (positive) articles.",
-      "key": {"@id": "positive-1012-publications/pmcid"},
-      "field": [
-        {
-          "@type": "cr:Field",
-          "@id": "positive-1012-publications/title",
-          "name": "title",
-          "description": "Title of the publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "positive-1012-metadata-tsv"},
-            "extract": {"column": "title"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "positive-1012-publications/authors",
-          "name": "authors",
-          "description": "Authors of the publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "positive-1012-metadata-tsv"},
-            "extract": {"column": "authors"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "positive-1012-publications/journal",
-          "name": "journal",
-          "description": "Journal of publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "positive-1012-metadata-tsv"},
-            "extract": {"column": "journal"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "positive-1012-publications/year",
-          "name": "year",
-          "description": "Year of publication.",
-          "dataType": "sc:Integer",
-          "source": {
-            "fileObject": {"@id": "positive-1012-metadata-tsv"},
-            "extract": {"column": "year"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "positive-1012-publications/pmid",
-          "name": "pmid",
-          "description": "PubMed identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "positive-1012-metadata-tsv"},
-            "extract": {"column": "pmid"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "positive-1012-publications/pmcid",
-          "name": "pmcid",
-          "description": "PubMed Central identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "positive-1012-metadata-tsv"},
-            "extract": {"column": "pmcid"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "positive-1012-publications/doi",
-          "name": "doi",
-          "description": "Digital Object Identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "positive-1012-metadata-tsv"},
-            "extract": {"column": "doi"}
-          }
-        }
-      ]
-    },
-    {
-      "@type": "cr:RecordSet",
-      "@id": "negative-1012-publications",
-      "name": "Negative 1012 Publication Metadata",
-      "description": "Publication metadata for the 1012 non-ML (negative) control articles.",
-      "key": {"@id": "negative-1012-publications/pmcid"},
-      "field": [
-        {
-          "@type": "cr:Field",
-          "@id": "negative-1012-publications/title",
-          "name": "title",
-          "description": "Title of the publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "negative-1012-metadata-tsv"},
-            "extract": {"column": "title"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "negative-1012-publications/authors",
-          "name": "authors",
-          "description": "Authors of the publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "negative-1012-metadata-tsv"},
-            "extract": {"column": "authors"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "negative-1012-publications/journal",
-          "name": "journal",
-          "description": "Journal of publication.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "negative-1012-metadata-tsv"},
-            "extract": {"column": "journal"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "negative-1012-publications/year",
-          "name": "year",
-          "description": "Year of publication.",
-          "dataType": "sc:Integer",
-          "source": {
-            "fileObject": {"@id": "negative-1012-metadata-tsv"},
-            "extract": {"column": "year"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "negative-1012-publications/pmid",
-          "name": "pmid",
-          "description": "PubMed identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "negative-1012-metadata-tsv"},
-            "extract": {"column": "pmid"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "negative-1012-publications/pmcid",
-          "name": "pmcid",
-          "description": "PubMed Central identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "negative-1012-metadata-tsv"},
-            "extract": {"column": "pmcid"}
-          }
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "negative-1012-publications/doi",
-          "name": "doi",
-          "description": "Digital Object Identifier.",
-          "dataType": "sc:Text",
-          "source": {
-            "fileObject": {"@id": "negative-1012-metadata-tsv"},
-            "extract": {"column": "doi"}
-          }
-        }
-      ]
-    },
-    {
-      "@type": "cr:RecordSet",
       "@id": "human-reviews",
       "name": "DOME Registry Human Reviews",
       "description": "Expert human-curated DOME metadata annotations for 258 publications. Each record contains structured metadata across four DOME categories (Dataset, Optimization, Model, Evaluation) plus publication identifiers.",
-      "key": {"@id": "human-reviews/pmcid"},
+      "key": {
+        "@id": "human-reviews/pmcid"
+      },
       "field": [
         {
           "@type": "cr:Field",
@@ -583,8 +195,12 @@
           "description": "PubMed Central identifier for the reviewed publication.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].publication.pmcid"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].publication.pmcid"
+            }
           }
         },
         {
@@ -594,8 +210,12 @@
           "description": "PubMed identifier.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].publication.pmid"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].publication.pmid"
+            }
           }
         },
         {
@@ -605,8 +225,12 @@
           "description": "Title of the publication.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].publication.title"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].publication.title"
+            }
           }
         },
         {
@@ -616,8 +240,12 @@
           "description": "Digital Object Identifier.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].publication.doi"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].publication.doi"
+            }
           }
         },
         {
@@ -627,8 +255,12 @@
           "description": "Human-annotated description of dataset availability.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].dataset.availability"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].dataset.availability"
+            }
           }
         },
         {
@@ -638,8 +270,12 @@
           "description": "Human-annotated description of dataset provenance.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].dataset.provenance"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].dataset.provenance"
+            }
           }
         },
         {
@@ -649,8 +285,12 @@
           "description": "Human-annotated description of dataset splits.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].dataset.splits"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].dataset.splits"
+            }
           }
         },
         {
@@ -660,8 +300,12 @@
           "description": "Human-annotated description of dataset redundancy.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].dataset.redundancy"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].dataset.redundancy"
+            }
           }
         },
         {
@@ -671,8 +315,12 @@
           "description": "Human-annotated description of the optimization algorithm used.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].optimization.algorithm"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].optimization.algorithm"
+            }
           }
         },
         {
@@ -682,8 +330,12 @@
           "description": "Human-annotated description of optimization parameters.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].optimization.parameters"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].optimization.parameters"
+            }
           }
         },
         {
@@ -693,8 +345,12 @@
           "description": "Human-annotated description of feature selection/engineering.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].optimization.features"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].optimization.features"
+            }
           }
         },
         {
@@ -704,8 +360,12 @@
           "description": "Human-annotated description of model fitting approach.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].optimization.fitting"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].optimization.fitting"
+            }
           }
         },
         {
@@ -715,8 +375,12 @@
           "description": "Human-annotated description of regularization techniques.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].optimization.regularization"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].optimization.regularization"
+            }
           }
         },
         {
@@ -726,8 +390,12 @@
           "description": "Human-annotated description of data encoding.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].optimization.encoding"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].optimization.encoding"
+            }
           }
         },
         {
@@ -737,8 +405,12 @@
           "description": "Human-annotated meta-information about optimization.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].optimization.meta"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].optimization.meta"
+            }
           }
         },
         {
@@ -748,8 +420,12 @@
           "description": "Human-annotated description of optimization configuration.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].optimization.config"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].optimization.config"
+            }
           }
         },
         {
@@ -759,8 +435,12 @@
           "description": "Human-annotated description of model output type.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].model.output"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].model.output"
+            }
           }
         },
         {
@@ -770,8 +450,12 @@
           "description": "Human-annotated description of model availability.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].model.availability"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].model.availability"
+            }
           }
         },
         {
@@ -781,8 +465,12 @@
           "description": "Human-annotated description of model interpretability.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].model.interpretability"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].model.interpretability"
+            }
           }
         },
         {
@@ -792,8 +480,12 @@
           "description": "Human-annotated description of model training/inference duration.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].model.duration"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].model.duration"
+            }
           }
         },
         {
@@ -803,8 +495,12 @@
           "description": "Human-annotated description of evaluation methodology.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].evaluation.method"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].evaluation.method"
+            }
           }
         },
         {
@@ -814,8 +510,12 @@
           "description": "Human-annotated description of evaluation metrics used.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].evaluation.measure"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].evaluation.measure"
+            }
           }
         },
         {
@@ -825,8 +525,12 @@
           "description": "Human-annotated description of comparative evaluation.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].evaluation.comparison"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].evaluation.comparison"
+            }
           }
         },
         {
@@ -836,8 +540,12 @@
           "description": "Human-annotated description of confidence/uncertainty estimates.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].evaluation.confidence"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].evaluation.confidence"
+            }
           }
         },
         {
@@ -847,8 +555,12 @@
           "description": "Human-annotated description of evaluation results availability.",
           "dataType": "sc:Text",
           "source": {
-            "fileObject": {"@id": "human-reviews-json"},
-            "extract": {"jsonPath": "$[*].evaluation.availability"}
+            "fileObject": {
+              "@id": "human-reviews-json"
+            },
+            "extract": {
+              "jsonPath": "$[*].evaluation.availability"
+            }
           }
         }
       ]
@@ -858,7 +570,9 @@
       "@id": "copilot-processed-entries",
       "name": "Copilot Processed DOME Metadata",
       "description": "AI-generated (Copilot) structured DOME metadata extracted from scientific publications. Each JSON file contains one record with publication identifiers and DOME category fields (Dataset, Optimization, Model, Evaluation) using flat dot-notation keys (e.g., 'publication/title', 'dataset/provenance').",
-      "key": {"@id": "copilot-processed-entries/pmcid"},
+      "key": {
+        "@id": "copilot-processed-entries/pmcid"
+      },
       "field": [
         {
           "@type": "cr:Field",
@@ -867,8 +581,12 @@
           "description": "PubMed Central identifier for the processed publication.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['publication/pmcid']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['publication/pmcid']"
+            }
           }
         },
         {
@@ -878,8 +596,12 @@
           "description": "Title of the publication.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['publication/title']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['publication/title']"
+            }
           }
         },
         {
@@ -889,8 +611,12 @@
           "description": "Copilot-extracted description of dataset provenance.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['dataset/provenance']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['dataset/provenance']"
+            }
           }
         },
         {
@@ -900,8 +626,12 @@
           "description": "Copilot-extracted description of dataset splits.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['dataset/splits']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['dataset/splits']"
+            }
           }
         },
         {
@@ -911,8 +641,12 @@
           "description": "Copilot-extracted description of dataset redundancy.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['dataset/redundancy']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['dataset/redundancy']"
+            }
           }
         },
         {
@@ -922,8 +656,12 @@
           "description": "Copilot-extracted description of dataset availability.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['dataset/availability']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['dataset/availability']"
+            }
           }
         },
         {
@@ -933,8 +671,12 @@
           "description": "Copilot-extracted description of the optimization algorithm.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['optimization/algorithm']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['optimization/algorithm']"
+            }
           }
         },
         {
@@ -944,8 +686,12 @@
           "description": "Copilot-extracted description of optimization parameters.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['optimization/parameters']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['optimization/parameters']"
+            }
           }
         },
         {
@@ -955,8 +701,12 @@
           "description": "Copilot-extracted description of feature selection/engineering.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['optimization/features']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['optimization/features']"
+            }
           }
         },
         {
@@ -966,8 +716,12 @@
           "description": "Copilot-extracted description of model fitting.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['optimization/fitting']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['optimization/fitting']"
+            }
           }
         },
         {
@@ -977,8 +731,12 @@
           "description": "Copilot-extracted description of regularization.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['optimization/regularization']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['optimization/regularization']"
+            }
           }
         },
         {
@@ -988,8 +746,12 @@
           "description": "Copilot-extracted description of data encoding.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['optimization/encoding']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['optimization/encoding']"
+            }
           }
         },
         {
@@ -999,8 +761,12 @@
           "description": "Copilot-extracted meta-information about optimization.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['optimization/meta']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['optimization/meta']"
+            }
           }
         },
         {
@@ -1010,8 +776,12 @@
           "description": "Copilot-extracted optimization configuration.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['optimization/config']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['optimization/config']"
+            }
           }
         },
         {
@@ -1021,8 +791,12 @@
           "description": "Copilot-extracted model output type.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['model/output']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['model/output']"
+            }
           }
         },
         {
@@ -1032,8 +806,12 @@
           "description": "Copilot-extracted model availability.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['model/availability']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['model/availability']"
+            }
           }
         },
         {
@@ -1043,8 +821,12 @@
           "description": "Copilot-extracted model interpretability description.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['model/interpretability']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['model/interpretability']"
+            }
           }
         },
         {
@@ -1054,8 +836,12 @@
           "description": "Copilot-extracted model training/inference duration.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['model/duration']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['model/duration']"
+            }
           }
         },
         {
@@ -1065,8 +851,12 @@
           "description": "Copilot-extracted evaluation methodology.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['evaluation/method']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['evaluation/method']"
+            }
           }
         },
         {
@@ -1076,8 +866,12 @@
           "description": "Copilot-extracted evaluation metrics.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['evaluation/measure']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['evaluation/measure']"
+            }
           }
         },
         {
@@ -1087,8 +881,12 @@
           "description": "Copilot-extracted comparative evaluation.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['evaluation/comparison']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['evaluation/comparison']"
+            }
           }
         },
         {
@@ -1098,8 +896,12 @@
           "description": "Copilot-extracted confidence/uncertainty estimates.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['evaluation/confidence']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['evaluation/confidence']"
+            }
           }
         },
         {
@@ -1109,8 +911,12 @@
           "description": "Copilot-extracted evaluation results availability.",
           "dataType": "sc:Text",
           "source": {
-            "fileSet": {"@id": "copilot-222-v2-json-files"},
-            "extract": {"jsonPath": "$['evaluation/availability']"}
+            "fileSet": {
+              "@id": "final-system-reports"
+            },
+            "extract": {
+              "jsonPath": "$['evaluation/availability']"
+            }
           }
         }
       ]

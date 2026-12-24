@@ -1,0 +1,298 @@
+key	value	note	script	result_file
+v0_vs_gavin.ds41low.both.raw_agreement_p30	0.5333	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.kappa_linear_p30	0.2287	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.kappa_quadratic_p30	0.2245	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.kappa_unweighted_p30	0.2348	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.kappa_wtl_p30	0.2282	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.raw_agreement_p30	0.5103	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_linear_p30	0.208	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_quadratic_p30	0.2072	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_unweighted_p30	0.2182	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_wtl_p30	0.2063	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.raw_agreement_p30	0.5794	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_linear_p30	0.278	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_quadratic_p30	0.2645	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_unweighted_p30	0.2993	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_wtl_p30	0.2932	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1260 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.raw_agreement_p30	0.5302	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.kappa_linear_p30	0.2256	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.kappa_quadratic_p30	0.2232	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.kappa_unweighted_p30	0.2272	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.kappa_wtl_p30	0.2262	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.raw_agreement_p30	0.5111	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_linear_p30	0.2056	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_quadratic_p30	0.2044	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_unweighted_p30	0.2181	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_wtl_p30	0.2026	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.raw_agreement_p30	0.5635	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_linear_p30	0.2573	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_quadratic_p30	0.2494	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_unweighted_p30	0.2714	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_wtl_p30	0.2695	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.raw_agreement_p30	0.5365	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.kappa_linear_p30	0.2318	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.kappa_quadratic_p30	0.2258	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.kappa_unweighted_p30	0.2423	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.kappa_wtl_p30	0.2302	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.raw_agreement_p30	0.5095	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_linear_p30	0.2104	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_quadratic_p30	0.21	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_unweighted_p30	0.2183	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_wtl_p30	0.21	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.raw_agreement_p30	0.5952	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_linear_p30	0.2985	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_quadratic_p30	0.2794	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_unweighted_p30	0.3271	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_wtl_p30	0.3168	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.raw_agreement_p28	0.5357	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.kappa_linear_p28	0.2344	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.kappa_quadratic_p28	0.2342	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.kappa_unweighted_p28	0.2347	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.both.kappa_wtl_p28	0.2257	DeepSeek V4.1 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.raw_agreement_p28	0.5119	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_linear_p28	0.2148	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_quadratic_p28	0.2189	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_unweighted_p28	0.2192	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.both.kappa_wtl_p28	0.2051	GPT-5.6 Luna vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.raw_agreement_p28	0.5774	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_linear_p28	0.2779	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_quadratic_p28	0.2692	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_unweighted_p28	0.2938	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.both.kappa_wtl_p28	0.2881	GLM 5.3 Flash vs Gavin, prototype vs human, both order(s), n=1176 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.raw_agreement_p28	0.5323	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.kappa_linear_p28	0.2319	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.kappa_quadratic_p28	0.2344	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.kappa_unweighted_p28	0.2273	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.primary.kappa_wtl_p28	0.2244	DeepSeek V4.1 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.raw_agreement_p28	0.5085	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_linear_p28	0.2036	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_quadratic_p28	0.2056	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_unweighted_p28	0.2115	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.primary.kappa_wtl_p28	0.1944	GPT-5.6 Luna vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.raw_agreement_p28	0.5612	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_linear_p28	0.2578	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_quadratic_p28	0.2547	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_unweighted_p28	0.266	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.primary.kappa_wtl_p28	0.2639	GLM 5.3 Flash vs Gavin, prototype vs human, primary order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.raw_agreement_p28	0.5391	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.kappa_linear_p28	0.2368	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.kappa_quadratic_p28	0.234	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.kappa_unweighted_p28	0.2421	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.ds41low.other.kappa_wtl_p28	0.227	DeepSeek V4.1 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.raw_agreement_p28	0.5153	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_linear_p28	0.2259	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_quadratic_p28	0.232	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_unweighted_p28	0.2268	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.luna.other.kappa_wtl_p28	0.2157	GPT-5.6 Luna vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.raw_agreement_p28	0.5935	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_linear_p28	0.298	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_quadratic_p28	0.2836	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_unweighted_p28	0.3215	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_vs_gavin.glmflash.other.kappa_wtl_p28	0.3123	GLM 5.3 Flash vs Gavin, prototype vs human, other order(s), n=588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.fleiss_kappa_3judges_p30	0.5286	Fleiss kappa, 3 judges, prototype vs human, primary order	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.kripp_alpha_ordinal_3judges_p30	0.56	Krippendorff alpha ordinal, 3 judges	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.kripp_alpha_ordinal_with_gavin_p30	0.411	Krippendorff alpha ordinal, 3 judges plus Gavin	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.majority_vs_gavin_kappa_linear_p30	0.2601	judge majority vs Gavin, n=602	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.no_majority_pairs_p30	28	of 630 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_rates.gavin.copilot_win_rate_p30	0.5714	95% cluster bootstrap CI 0.519 to 0.6254, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.gavin.human_win_rate_p30	0.1111	95% cluster bootstrap CI 0.081 to 0.1444, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.gavin.mean_preference_p30	0.4603	95% cluster bootstrap CI 0.3825 to 0.5365, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.gavin.sufficiency_rate_p30	0.7873	95% cluster bootstrap CI 0.7397 to 0.8333, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.ds41low.copilot_win_rate_p30	0.5873	95% cluster bootstrap CI 0.5254 to 0.654, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.ds41low.human_win_rate_p30	0.2286	95% cluster bootstrap CI 0.1905 to 0.2683, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.ds41low.mean_preference_p30	0.3587	95% cluster bootstrap CI 0.2651 to 0.4571, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.ds41low.sufficiency_rate_p30	0.6952	95% cluster bootstrap CI 0.6476 to 0.7444, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.luna.copilot_win_rate_p30	0.5524	95% cluster bootstrap CI 0.5079 to 0.5968, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.luna.human_win_rate_p30	0.3048	95% cluster bootstrap CI 0.2571 to 0.3556, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.luna.mean_preference_p30	0.2476	95% cluster bootstrap CI 0.1571 to 0.3318, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.luna.sufficiency_rate_p30	0.646	95% cluster bootstrap CI 0.6 to 0.6889, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.glmflash.copilot_win_rate_p30	0.6016	95% cluster bootstrap CI 0.5302 to 0.6746, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.glmflash.human_win_rate_p30	0.2444	95% cluster bootstrap CI 0.1873 to 0.3032, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.glmflash.mean_preference_p30	0.3571	95% cluster bootstrap CI 0.2365 to 0.4794, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.glmflash.sufficiency_rate_p30	0.727	95% cluster bootstrap CI 0.6683 to 0.7841, n=630 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.majority.copilot_win_rate_p30	0.6296	95% cluster bootstrap CI 0.5693 to 0.691, n=602 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.majority.human_win_rate_p30	0.2359	95% cluster bootstrap CI 0.191 to 0.2824, n=602 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.majority.mean_preference_p30	0.3937	95% cluster bootstrap CI 0.2937 to 0.4951, n=602 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.majority.sufficiency_rate_p30	0.7292	95% cluster bootstrap CI 0.6784 to 0.7804, n=602 pairs, 30 papers	Analysis/judges/analyse.py	rates.tsv
+v0_panel.fleiss_kappa_3judges_p28	0.5239	Fleiss kappa, 3 judges, prototype vs human, primary order	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.kripp_alpha_ordinal_3judges_p28	0.5624	Krippendorff alpha ordinal, 3 judges	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.kripp_alpha_ordinal_with_gavin_p28	0.4143	Krippendorff alpha ordinal, 3 judges plus Gavin	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.majority_vs_gavin_kappa_linear_p28	0.2632	judge majority vs Gavin, n=563	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_panel.no_majority_pairs_p28	25	of 588 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v0_rates.gavin.copilot_win_rate_p28	0.5833	95% cluster bootstrap CI 0.5306 to 0.6378, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.gavin.human_win_rate_p28	0.1105	95% cluster bootstrap CI 0.0799 to 0.1446, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.gavin.mean_preference_p28	0.4728	95% cluster bootstrap CI 0.3946 to 0.551, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.gavin.sufficiency_rate_p28	0.7874	95% cluster bootstrap CI 0.7364 to 0.8367, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.ds41low.copilot_win_rate_p28	0.5816	95% cluster bootstrap CI 0.5187 to 0.6463, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.ds41low.human_win_rate_p28	0.2364	95% cluster bootstrap CI 0.1973 to 0.2738, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.ds41low.mean_preference_p28	0.3452	95% cluster bootstrap CI 0.2517 to 0.4422, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.ds41low.sufficiency_rate_p28	0.6871	95% cluster bootstrap CI 0.6395 to 0.7347, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.luna.copilot_win_rate_p28	0.5459	95% cluster bootstrap CI 0.5017 to 0.5884, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.luna.human_win_rate_p28	0.3129	95% cluster bootstrap CI 0.2653 to 0.3639, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.luna.mean_preference_p28	0.233	95% cluster bootstrap CI 0.1446 to 0.3163, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.luna.sufficiency_rate_p28	0.6361	95% cluster bootstrap CI 0.5901 to 0.6803, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.glmflash.copilot_win_rate_p28	0.5935	95% cluster bootstrap CI 0.5204 to 0.6667, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.glmflash.human_win_rate_p28	0.2585	95% cluster bootstrap CI 0.2024 to 0.3163, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.glmflash.mean_preference_p28	0.335	95% cluster bootstrap CI 0.2126 to 0.4575, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.glmflash.sufficiency_rate_p28	0.7143	95% cluster bootstrap CI 0.6548 to 0.7738, n=588 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.majority.copilot_win_rate_p28	0.6234	95% cluster bootstrap CI 0.5631 to 0.6855, n=563 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.majority.human_win_rate_p28	0.2451	95% cluster bootstrap CI 0.1993 to 0.2903, n=563 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.majority.mean_preference_p28	0.3783	95% cluster bootstrap CI 0.2791 to 0.4803, n=563 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+v0_rates.majority.sufficiency_rate_p28	0.7194	95% cluster bootstrap CI 0.669 to 0.7712, n=563 pairs, 28 papers	Analysis/judges/analyse.py	rates.tsv
+order_swap.ds41low.v0_vs_human.consistency_p30	0.8413	same verdict in both orders, n=630	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.ds41low.v2_vs_human.consistency_p30	0.8556	same verdict in both orders, n=630	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.luna.v0_vs_human.consistency_p30	0.7524	same verdict in both orders, n=630	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.luna.v2_vs_human.consistency_p30	0.7333	same verdict in both orders, n=630	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.glmflash.v0_vs_human.consistency_p30	0.7952	same verdict in both orders, n=630	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.glmflash.v2_vs_human.consistency_p30	0.8492	same verdict in both orders, n=630	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.ds41low.v0_vs_human.consistency_p28	0.835	same verdict in both orders, n=588	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.ds41low.v2_vs_human.consistency_p28	0.8639	same verdict in both orders, n=588	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.luna.v0_vs_human.consistency_p28	0.7466	same verdict in both orders, n=588	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.luna.v2_vs_human.consistency_p28	0.7313	same verdict in both orders, n=588	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.glmflash.v0_vs_human.consistency_p28	0.7925	same verdict in both orders, n=588	Analysis/judges/analyse.py	order_swap.tsv
+order_swap.glmflash.v2_vs_human.consistency_p28	0.8537	same verdict in both orders, n=588	Analysis/judges/analyse.py	order_swap.tsv
+unsupported.ds41low.v0_vs_human.copilot_p30	0.3476	share of Copilot answers flagged, n=630	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.ds41low.v0_vs_human.human_p30	0.2556	share of human answers flagged, n=630	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.luna.v0_vs_human.copilot_p30	0.5794	share of Copilot answers flagged, n=630	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.luna.v0_vs_human.human_p30	0.3016	share of human answers flagged, n=630	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.glmflash.v0_vs_human.copilot_p30	0.2571	share of Copilot answers flagged, n=630	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.glmflash.v0_vs_human.human_p30	0.1778	share of human answers flagged, n=630	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.ds41low.v0_vs_human.copilot_p28	0.3452	share of Copilot answers flagged, n=588	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.ds41low.v0_vs_human.human_p28	0.2381	share of human answers flagged, n=588	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.luna.v0_vs_human.copilot_p28	0.5816	share of Copilot answers flagged, n=588	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.luna.v0_vs_human.human_p28	0.2874	share of human answers flagged, n=588	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.glmflash.v0_vs_human.copilot_p28	0.2602	share of Copilot answers flagged, n=588	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.glmflash.v0_vs_human.human_p28	0.1616	share of human answers flagged, n=588	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.ds41low.v2_vs_human.copilot_heldout	0.3016	share of Copilot answers flagged, n=4032	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.ds41low.v2_vs_human.human_heldout	0.2902	share of human answers flagged, n=4032	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.luna.v2_vs_human.copilot_heldout	0.3423	share of Copilot answers flagged, n=4032	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.luna.v2_vs_human.human_heldout	0.3805	share of human answers flagged, n=4032	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.glmflash.v2_vs_human.copilot_heldout	0.2237	share of Copilot answers flagged, n=4032	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.glmflash.v2_vs_human.human_heldout	0.2369	share of human answers flagged, n=4032	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.ds41low.v2_vs_human.copilot	0.3031	share of Copilot answers flagged, n=4662	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.ds41low.v2_vs_human.human	0.2885	share of human answers flagged, n=4662	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.luna.v2_vs_human.copilot	0.3432	share of Copilot answers flagged, n=4662	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.luna.v2_vs_human.human	0.376	share of human answers flagged, n=4662	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.glmflash.v2_vs_human.copilot	0.2231	share of Copilot answers flagged, n=4662	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.glmflash.v2_vs_human.human	0.2323	share of human answers flagged, n=4662	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.mean3.v0_vs_human.copilot_p30	0.3947	mean over the three judges of the share of Copilot answers flagged	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.mean3.v0_vs_human.human_p30	0.245	mean over the three judges of the share of human answers flagged	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.mean3.v0_vs_human.copilot_p28	0.3957	mean over the three judges of the share of Copilot answers flagged	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.mean3.v0_vs_human.human_p28	0.229	mean over the three judges of the share of human answers flagged	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.mean3.v2_vs_human.copilot_heldout	0.2892	mean over the three judges of the share of Copilot answers flagged	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.mean3.v2_vs_human.human_heldout	0.3025	mean over the three judges of the share of human answers flagged	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.mean3.v2_vs_human.copilot	0.2898	mean over the three judges of the share of Copilot answers flagged	Analysis/judges/analyse.py	unsupported.tsv
+unsupported.mean3.v2_vs_human.human	0.2989	mean over the three judges of the share of human answers flagged	Analysis/judges/analyse.py	unsupported.tsv
+judged.n_heldout	192	held-out papers judged by all three judges, final system vs human	Analysis/judges/analyse.py	per_field_heldout.tsv
+judged.n_text_cut	52	judged papers (Gavin's 30 and the held-out set, 222) whose text was cut at 200,000 characters	Analysis/judges/analyse.py	cost_estimate.md
+v2_rates.heldout.ds41low.copilot_win_rate	0.561	95% cluster bootstrap CI 0.5397 to 0.5823, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.ds41low.human_win_rate	0.2309	95% cluster bootstrap CI 0.2123 to 0.2493, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.ds41low.mean_preference	0.3301	95% cluster bootstrap CI 0.2932 to 0.3671, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.ds41low.sufficiency_rate	0.7046	95% cluster bootstrap CI 0.6858 to 0.7237, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.luna.copilot_win_rate	0.6119	95% cluster bootstrap CI 0.591 to 0.6324, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.luna.human_win_rate	0.2205	95% cluster bootstrap CI 0.2031 to 0.2381, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.luna.mean_preference	0.3914	95% cluster bootstrap CI 0.3557 to 0.4263, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.luna.sufficiency_rate	0.7252	95% cluster bootstrap CI 0.7073 to 0.7426, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.glmflash.copilot_win_rate	0.5625	95% cluster bootstrap CI 0.5377 to 0.5871, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.glmflash.human_win_rate	0.2393	95% cluster bootstrap CI 0.2183 to 0.2607, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.glmflash.mean_preference	0.3232	95% cluster bootstrap CI 0.281 to 0.3653, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.glmflash.sufficiency_rate	0.7326	95% cluster bootstrap CI 0.7108 to 0.7542, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.majority.copilot_win_rate	0.5992	95% cluster bootstrap CI 0.5772 to 0.6212, n=3865 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.majority.human_win_rate	0.2308	95% cluster bootstrap CI 0.2117 to 0.2501, n=3865 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.majority.mean_preference	0.3684	95% cluster bootstrap CI 0.3296 to 0.4069, n=3865 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.majority.sufficiency_rate	0.7384	95% cluster bootstrap CI 0.7192 to 0.7577, n=3865 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.majority.sufficiency_rate_all_fields	0.7078	majority sufficiency over all fields, a field with no majority counted as not sufficient; 95% cluster bootstrap CI 0.6885 to 0.7272, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.heldout.majority.sufficiency_rate_vote	0.7254	sufficient when at least two of the three judges rate the field sufficient, over all fields; 95% cluster bootstrap CI 0.7066 to 0.7445, n=4032 pairs, 192 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.ds41low.copilot_win_rate	0.5616	95% cluster bootstrap CI 0.5416 to 0.5824, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.ds41low.human_win_rate	0.2312	95% cluster bootstrap CI 0.2134 to 0.249, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.ds41low.mean_preference	0.3303	95% cluster bootstrap CI 0.296 to 0.3668, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.ds41low.sufficiency_rate	0.7044	95% cluster bootstrap CI 0.686 to 0.7227, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.luna.copilot_win_rate	0.6088	95% cluster bootstrap CI 0.5894 to 0.6278, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.luna.human_win_rate	0.2233	95% cluster bootstrap CI 0.2063 to 0.2402, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.luna.mean_preference	0.3855	95% cluster bootstrap CI 0.352 to 0.4191, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.luna.sufficiency_rate	0.722	95% cluster bootstrap CI 0.7048 to 0.739, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.glmflash.copilot_win_rate	0.5628	95% cluster bootstrap CI 0.5397 to 0.5862, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.glmflash.human_win_rate	0.237	95% cluster bootstrap CI 0.2175 to 0.2574, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.glmflash.mean_preference	0.3258	95% cluster bootstrap CI 0.2855 to 0.3657, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.glmflash.sufficiency_rate	0.7338	95% cluster bootstrap CI 0.7128 to 0.7542, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.majority.copilot_win_rate	0.5977	95% cluster bootstrap CI 0.5772 to 0.6186, n=4472 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.majority.human_win_rate	0.2317	95% cluster bootstrap CI 0.2135 to 0.2504, n=4472 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.majority.mean_preference	0.3661	95% cluster bootstrap CI 0.3299 to 0.4024, n=4472 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.majority.sufficiency_rate	0.737	95% cluster bootstrap CI 0.7185 to 0.7551, n=4472 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.majority.sufficiency_rate_all_fields	0.707	majority sufficiency over all fields, a field with no majority counted as not sufficient; 95% cluster bootstrap CI 0.6883 to 0.7254, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_rates.judged.majority.sufficiency_rate_vote	0.7246	sufficient when at least two of the three judges rate the field sufficient, over all fields; 95% cluster bootstrap CI 0.7063 to 0.7424, n=4662 pairs, 222 papers	Analysis/judges/analyse.py	rates.tsv
+v2_panel.fleiss_kappa_3judges_heldout	0.5501	Fleiss kappa, 3 judges, final system vs human, n=4032 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v2_panel.kripp_alpha_ordinal_3judges_heldout	0.5685	Krippendorff alpha ordinal, 3 judges, n=4032 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v2_panel.no_majority_heldout	167	field verdicts with no majority, of 4032	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v2_panel.fleiss_kappa_3judges_judged	0.5541	Fleiss kappa, 3 judges, final system vs human, n=4662 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v2_panel.kripp_alpha_ordinal_3judges_judged	0.5732	Krippendorff alpha ordinal, 3 judges, n=4662 pairs	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v2_panel.no_majority_judged	190	field verdicts with no majority, of 4662	Analysis/judges/analyse.py	agreement_vs_gavin.md
+v2_field_heldout.dataset/provenance.sign_test_p_bh	0.005211	majority wins 111 vs losses 71, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.dataset/splits.sign_test_p_bh	0.538427	majority wins 80 vs losses 89, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.dataset/redundancy.sign_test_p_bh	0.0	majority wins 128 vs losses 42, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.dataset/availability.sign_test_p_bh	0.49485	majority wins 83 vs losses 73, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.optimization/algorithm.sign_test_p_bh	0.0	majority wins 125 vs losses 45, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.optimization/meta.sign_test_p_bh	0.1416	majority wins 39 vs losses 55, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.optimization/encoding.sign_test_p_bh	0.0	majority wins 156 vs losses 31, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.optimization/parameters.sign_test_p_bh	0.0	majority wins 167 vs losses 12, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.optimization/features.sign_test_p_bh	0.060598	majority wins 101 vs losses 74, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.optimization/fitting.sign_test_p_bh	0.475286	majority wins 70 vs losses 60, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.optimization/regularization.sign_test_p_bh	0.0	majority wins 141 vs losses 14, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.optimization/config.sign_test_p_bh	0.0	majority wins 114 vs losses 29, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.model/interpretability.sign_test_p_bh	0.0	majority wins 111 vs losses 36, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.model/output.sign_test_p_bh	3.5e-05	majority wins 100 vs losses 48, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.model/duration.sign_test_p_bh	0.0	majority wins 103 vs losses 12, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.model/availability.sign_test_p_bh	0.037006	majority wins 84 vs losses 57, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.evaluation/method.sign_test_p_bh	0.0	majority wins 138 vs losses 35, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.evaluation/measure.sign_test_p_bh	0.0	majority wins 138 vs losses 18, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.evaluation/comparison.sign_test_p_bh	0.0	majority wins 120 vs losses 45, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.evaluation/confidence.sign_test_p_bh	0.0	majority wins 102 vs losses 33, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.evaluation/availability.sign_test_p_bh	0.0	majority wins 105 vs losses 13, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.n_sig_copilot	16	fields where the majority favours Copilot, BH below 0.05, 192 papers	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field_heldout.n_sig_human	0	fields where the majority favours the human entry, BH below 0.05, 192 papers	Analysis/judges/analyse.py	per_field_heldout.tsv
+v2_field.dataset/provenance.sign_test_p_bh	0.001673	majority wins 130 vs losses 82, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.dataset/splits.sign_test_p_bh	0.474984	majority wins 91 vs losses 103, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.dataset/redundancy.sign_test_p_bh	0.0	majority wins 149 vs losses 47, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.dataset/availability.sign_test_p_bh	0.570333	majority wins 93 vs losses 84, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.optimization/algorithm.sign_test_p_bh	0.0	majority wins 145 vs losses 53, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.optimization/meta.sign_test_p_bh	0.177727	majority wins 47 vs losses 63, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.optimization/encoding.sign_test_p_bh	0.0	majority wins 177 vs losses 38, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.optimization/parameters.sign_test_p_bh	0.0	majority wins 191 vs losses 15, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.optimization/features.sign_test_p_bh	0.0421	majority wins 116 vs losses 85, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.optimization/fitting.sign_test_p_bh	0.570333	majority wins 80 vs losses 72, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.optimization/regularization.sign_test_p_bh	0.0	majority wins 163 vs losses 18, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.optimization/config.sign_test_p_bh	0.0	majority wins 133 vs losses 31, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.model/interpretability.sign_test_p_bh	0.0	majority wins 130 vs losses 42, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.model/output.sign_test_p_bh	4e-06	majority wins 117 vs losses 55, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.model/duration.sign_test_p_bh	0.0	majority wins 118 vs losses 13, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.model/availability.sign_test_p_bh	0.009911	majority wins 99 vs losses 64, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.evaluation/method.sign_test_p_bh	0.0	majority wins 158 vs losses 40, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.evaluation/measure.sign_test_p_bh	0.0	majority wins 160 vs losses 23, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.evaluation/comparison.sign_test_p_bh	0.0	majority wins 136 vs losses 53, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.evaluation/confidence.sign_test_p_bh	0.0	majority wins 117 vs losses 42, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.evaluation/availability.sign_test_p_bh	0.0	majority wins 123 vs losses 13, exact sign test, BH over 21 fields	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.n_sig_copilot	17	fields where the majority favours Copilot, BH below 0.05, 222 papers	Analysis/judges/analyse.py	per_field_222.tsv
+v2_field.n_sig_human	0	fields where the majority favours the human entry, BH below 0.05, 222 papers	Analysis/judges/analyse.py	per_field_222.tsv
+proto_vs_final.ds41low.pref_diff_p30	-0.0127	final minus prototype mean preference, 95% CI -0.1024 to 0.0722, 30 papers	Analysis/judges/analyse.py	proto_vs_final.tsv
+proto_vs_final.luna.pref_diff_p30	0.0802	final minus prototype mean preference, 95% CI -0.0159 to 0.1738, 30 papers	Analysis/judges/analyse.py	proto_vs_final.tsv
+proto_vs_final.glmflash.pref_diff_p30	-0.0262	final minus prototype mean preference, 95% CI -0.1151 to 0.0571, 30 papers	Analysis/judges/analyse.py	proto_vs_final.tsv
+proto_vs_final.ds41low.pref_diff_p28	-0.006	final minus prototype mean preference, 95% CI -0.0986 to 0.0808, 28 papers	Analysis/judges/analyse.py	proto_vs_final.tsv
+proto_vs_final.luna.pref_diff_p28	0.0859	final minus prototype mean preference, 95% CI -0.0162 to 0.1845, 28 papers	Analysis/judges/analyse.py	proto_vs_final.tsv
+proto_vs_final.glmflash.pref_diff_p28	-0.0077	final minus prototype mean preference, 95% CI -0.0969 to 0.0714, 28 papers	Analysis/judges/analyse.py	proto_vs_final.tsv
+spend.flash_ds41_af.ds41low	0.0655	11 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_ds41_ho.ds41low	1.3309	194 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_ds41_p30.ds41low	0.3592	60 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_ds41_v2p30.ds41low	0.2555	61 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_gateoff.glmflash	0.104	33 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_gateoff.luna	0.4667	32 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_pilot.glmflash	0.0104	7 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_pilot.luna	0.0356	3 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_rerun.glmflash	0.0392	10 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_rerun.luna	0.1735	10 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_stage1.glmflash	0.2685	139 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_stage1.luna	0.8872	130 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_stage2.glmflash	0.3358	175 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.flash_stage2.luna	1.461	172 attempts	Analysis/judges/analyse.py	ledger.csv
+spend.total	5.7931	all stages in the ledger	Analysis/judges/analyse.py	ledger.csv
+spend.flash_total	5.7931	flash-tier stages of this study	Analysis/judges/analyse.py	ledger.csv
+parse.failed_calls	0	calls without a valid reply after the retries	Analysis/judges/analyse.py	failures.csv

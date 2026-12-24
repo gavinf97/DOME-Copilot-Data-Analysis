@@ -10,9 +10,7 @@ CSV_SOURCE = "dataset_pmcids.csv"
 
 # The output TSV filename per dataset
 OUTPUT_TSV_MAP = {
-    "DOME_Registry_222": "DOME_Registry_222_Metadata.tsv",
-    "Positive_1012": "Positive_1012_Metadata.tsv",
-    "Negative_1012": "Negative_1012_Metadata.tsv"
+    "DOME_Registry_222": "DOME_Registry_222_Metadata.tsv"
 }
 
 ALL_FIELDS = ["title", "authors", "journal", "year", "pmid", "pmcid", "doi"]
@@ -20,7 +18,7 @@ ALL_FIELDS = ["title", "authors", "journal", "year", "pmid", "pmcid", "doi"]
 def load_pmcids_from_csv(csv_path):
     """
     Returns a dict mapping dataset_name to a list of PMCIDs.
-    E.g., { 'Positive_1012': ['PMC123', 'PMC456'], ... }
+    E.g., { 'DOME_Registry_222': ['PMC123', 'PMC456'], ... }
     """
     dataset_to_pmcids = defaultdict(list)
     if not os.path.exists(csv_path):
