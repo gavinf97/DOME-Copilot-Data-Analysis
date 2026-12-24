@@ -1,19 +1,19 @@
-"""Links, DOIs and accession numbers in the final system's answers for the 222 Registry papers only, with a hand check.
+"""Links, DOIs and accession numbers in the final system's answers for the 222 Registry papers only, with labels for two samples.
 
 Why
     The paper reports the link check on the 222 Registry papers with a human entry. stats/urls.py and
     stats/urls_handcheck.py pool these with other papers; this script keeps the same rules and classes and restricts
     every count and both random samples to the 222.
 Input
-    As stats/urls_handcheck.py. Labels: results/urls_222_handcheck_labels.tsv (case_id, class, note), written after
-    reading the evidence and the paper text (labels by Claude Opus 5.5 for the 22 Dec 2026 revision) in results/urls_222_handcheck_cases.tsv. Labels of cases that already had a hand label in
+    As stats/urls_handcheck.py. Labels: results/urls_222_link_labels.tsv (case_id, class, note), written after
+    reading the evidence and the paper text (labels by Claude Opus 5.5 for the 22 Dec 2026 revision, not verified by hand) in results/urls_222_link_labels_cases.tsv. Labels of cases that already had a label in
     results/urls_handcheck_labels.tsv (same paper, field and item) are copied in as a starting point.
 Sets
     A  30 random not-found mentions of the first run among the 222 (seed 20261221). Mention level.
     B  30 random distinct (paper, link) pairs of the 222 still not found once invisible characters are removed
        (seed 20261221). Distinct-link level.
 Output
-    results/urls_222.json and .md (counts by kind), results/urls_222_handcheck_cases.tsv, results/urls_222_handcheck.json and
+    results/urls_222.json and .md (counts by kind), results/urls_222_link_labels_cases.tsv, results/urls_222_link_labels.json and
     .md, and the keys u222.* in results/numbers_urls_222.tsv.
 Run
     python stats/urls_222.py
@@ -23,12 +23,12 @@ from collections import Counter, defaultdict
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
-from common import RESULTS, SEED, load_set, md_table, save
+from common import RESULTS, ROOT, SEED, load_set, md_table, save
 from urls import build_records, squash
 from urls_handcheck import CLASSES, GROUPS, UNSUPPORTED, N_SAMPLE, evidence, wilson
 
-LABELS = RESULTS / "urls_222_handcheck_labels.tsv"
-CASES = RESULTS / "urls_222_handcheck_cases.tsv"
+LABELS = RESULTS / "urls_222_link_labels.tsv"
+CASES = RESULTS / "urls_222_link_labels_cases.tsv"
 OLD = RESULTS / "urls_handcheck_cases.tsv"
 
 
@@ -68,7 +68,7 @@ def main():
             rows.append({"case_id": f"{tag}{i:02d}", "set": "222", "pmcid": r["pmcid"], "field": r["field"], "kind": r["kind"], "item": r["item"], **evidence(r, answers)})
     cases = pd.DataFrame(rows)
 
-    # labels: copy earlier hand labels of the same case as a start, if no labels file exists yet
+    # labels: copy earlier labels of the same case as a start, if no labels file exists yet
     if not LABELS.exists():
         old = pd.read_csv(OLD, sep="\t", dtype=str, keep_default_na=False)
         old = {(o.pmcid, o.field, o.item): (o.hand_class, o.hand_note) for o in old.itertuples() if o.hand_class}
@@ -79,12 +79,12 @@ def main():
                 w.writerow([c.case_id, cl, note])
     lab = pd.read_csv(LABELS, sep="\t", dtype=str, keep_default_na=False)
     assert set(lab.case_id) == set(cases.case_id) and lab.case_id.is_unique, "labels must cover every case once"
-    cases = cases.merge(lab.rename(columns={"class": "hand_class", "note": "hand_note"}), on="case_id", how="left")
+    cases = cases.merge(lab.rename(columns={"class": "label_class", "note": "label_note"}), on="case_id", how="left")
     cases.to_csv(CASES, sep="\t", index=False)
-    todo = cases[cases.hand_class == ""]
+    todo = cases[cases.label_class == ""]
     if len(todo):
-        print(f"{len(todo)} cases still need a hand label in {LABELS.name}: {', '.join(todo.case_id)}"); return
-    assert set(cases.hand_class) <= set(CLASSES), sorted(set(cases.hand_class) - set(CLASSES))
+        print(f"{len(todo)} cases still need a label in {LABELS.name}: {', '.join(todo.case_id)}"); return
+    assert set(cases.label_class) <= set(CLASSES), sorted(set(cases.label_class) - set(CLASSES))
 
     # ---- shares
     n_all = len(rec); n0 = sum(r["verbatim"] for r in rec); n1 = sum(r["clean"] for r in rec)
@@ -101,12 +101,12 @@ def main():
     for k, b in res["by_kind"].items():
         keys[f"u222.pct_{k}"] = f'{b["pct_verbatim"]:.1f}'
         keys[f"u222.pct_clean_{k}"] = f'{b["pct_clean"]:.1f}'
-    md = ["# Hand check of links not found in the paper text, 222 Registry papers", "",
+    md = ["# Links not found in the paper text, 222 Registry papers: labels by an AI assistant, not verified by hand", "",
           f"Mentions {n_all:,}; found word for word {n0:,} ({pct(n0, n_all):.1f}%); after removing invisible characters {n1:,} ({pct(n1, n_all):.1f}%); "
           f"distinct (paper, link) pairs {n_u:,}, of which {len(residual)} still not found. Largest paper among the mentions still not found: {top_pmcid} with {top_n} of {n_all - n1}.", ""]
     for tag, unit, not_found, denom, pre in (("A", "mentions", n_all - n0, n_all, "u222.a"), ("B", "distinct pairs", len(residual), n_u, "u222.b")):
         d = cases[cases.case_id.str.startswith(tag)]
-        cnt = Counter(d.hand_class); n = len(d)
+        cnt = Counter(d.label_class); n = len(d)
         k_un = sum(cnt.get(c, 0) for c in UNSUPPORTED)
         lo, hi = wilson(k_un, n)
         g4 = {g: sum(cnt.get(c, 0) for c in cs) for g, cs in GROUPS.items()}
@@ -124,13 +124,28 @@ def main():
                f"Unsupported: {k_un} of {n} ({100*k_un/n:.1f}%, Wilson {100*lo:.1f} to {100*hi:.1f}%) of {not_found:,} not-found {unit}; "
                f"scaled to all {denom:,}: {100*sh['point']:.1f}% ({100*sh['wilson95_scaled'][0]:.1f} to {100*sh['wilson95_scaled'][1]:.1f}%). "
                f"Cases come from {d.pmcid.nunique()} papers.", ""]
-    md += ["## All cases", "", md_table(["Case", "PMCID", "Field", "Item", "Rule", "Hand", "Note"],
-                                         [[r.case_id, r.pmcid, r.field, "`" + r.item[:70] + "`", r.rule_class, r.hand_class, r.hand_note] for r in cases.itertuples()]), ""]
-    save("urls_222_handcheck", out, "\n".join(md))
+    # ---- set B on the held-out papers: the 222 without the 30 development papers
+    dev = set(pd.read_csv(ROOT / "rerate" / "evaluation_results_30_corrected.tsv", sep="\t", dtype=str).PMCID)
+    assert len(dev) == 30, len(dev)
+    d = cases[cases.case_id.str.startswith("B") & ~cases.pmcid.isin(dev)]
+    ho_pairs = sum(k[0] not in dev for k in groups); ho_miss = sum(k[0] not in dev for k in residual)
+    k_un, n = int(d.label_class.isin(UNSUPPORTED).sum()), len(d)
+    lo, hi = wilson(k_un, n)
+    share = [100 * ho_miss * x / ho_pairs for x in (k_un / n, lo, hi)]
+    out["heldout_192"] = {"distinct_pairs": ho_pairs, "distinct_not_found": ho_miss, "n_cases": n, "unsupported_k": k_un,
+                          "unsupported_wilson95": [lo, hi], "share_of_all_pct": share[0], "share_of_all_pct_ci95": share[1:]}
+    keys.update({"u222.ho.pairs": ho_pairs, "u222.ho.pairs_residual": ho_miss, "u222.ho.n_cases": n, "u222.ho.unsup": k_un,
+                 "u222.ho.unsup_all": f"{share[0]:.1f}", "u222.ho.unsup_all_ci": f"{share[1]:.1f} to {share[2]:.1f}"})
+    md += ["## Set B on the 192 held-out papers", "",
+           f"Distinct pairs {ho_pairs:,}, of which {ho_miss} not found. Unsupported: {k_un} of the {n} sampled pairs; "
+           f"scaled to all {ho_pairs:,}: {share[0]:.1f}% ({share[1]:.1f} to {share[2]:.1f}%).", ""]
+    md += ["## All cases", "", md_table(["Case", "PMCID", "Field", "Item", "Rule", "Label", "Note"],
+                                         [[r.case_id, r.pmcid, r.field, "`" + r.item[:70] + "`", r.rule_class, r.label_class, r.label_note] for r in cases.itertuples()]), ""]
+    save("urls_222_link_labels", out, "\n".join(md))
     with (RESULTS / "numbers_urls_222.tsv").open("w") as f:
         f.write("key\tvalue\tscript\tresult_file\n")
         for k, v in keys.items():
-            f.write(f"{k}\t{v}\tstats/urls_222.py\turls_222_handcheck.json\n")
+            f.write(f"{k}\t{v}\tstats/urls_222.py\turls_222_link_labels.json\n")
     print(json.dumps(keys, indent=0))
 
 

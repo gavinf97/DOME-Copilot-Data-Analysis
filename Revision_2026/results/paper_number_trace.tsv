@@ -3,10 +3,7 @@ h.papers	30	derived:human30_corrected.paper_level.n_papers
 h.suff_pct	78.7	derived:cluster bootstrap point
 h.papers_pos	29	derived:human30_corrected.paper_level.papers_with_positive_mean
 h.W_p	1.87 x 10<sup>-6</sup>	derived:human30_corrected.paper_level.wilcoxon_p_two_sided
-j.kw_min	0.21	derived:numbers_judges v0_vs_gavin.*.both.kappa_linear_p30
-j.kw_max	0.28	derived:numbers_judges v0_vs_gavin.*.both.kappa_linear_p30
-j.ho_suff	75.4	derived:v2_rates.heldout.majority.sufficiency_rate
-r.rougel	0.72	derived:numbers_rerun rouge_l_f1_mean
+j.ho_suff	73.8	derived:v2_rates.heldout.majority.sufficiency_rate
 obs.total	367,348	derived:observatory_count.json
 obs.date	21 December 2026	derived:observatory_count.json
 obs.years_nonstop	42	derived:observatory_count.json
@@ -19,13 +16,14 @@ r.edit	0.32	derived:numbers_rerun edit_distance_mean
 r.n_pairs	45	derived:results/rerun/pairwise.csv, run pairs
 r.pair_edit_min	0.19	derived:results/rerun/pairwise.csv, lowest mean over fields of a run pair
 r.pair_edit_max	0.39	derived:results/rerun/pairwise.csv, highest mean over fields of a run pair
-j.calls_used	966	derived:distinct (stage, judge, comparison, paper, order) in verdicts.csv
-j.calls_superseded	24	derived:ledger ok rows minus calls used: replies replaced by a later call
-j.calls_redo_human	12	derived:ledger ok rows repeated in flash_stage1 (human text of two papers corrected)
-j.calls_redo_pdf	12	derived:ledger ok rows repeated in flash_gateoff (three drafts made again, main PDF skipped)
+j.calls_used	786	stats/judge_calls.py:judges/calls_by_stage.tsv
+j.calls_superseded	16	derived:ledger ok rows minus calls used: replies replaced by a later call
+j.calls_redo_human	8	derived:ledger ok rows repeated in flash_stage1 (human text of two papers corrected)
+j.calls_redo_pdf	8	derived:ledger ok rows repeated in flash_gateoff (three drafts made again, main PDF skipped)
 j.n_redo_pdf_papers	3	derived:papers with a repeated flash_gateoff call
-j.attempts	1,041	derived:ledger.csv rows, all statuses
-j.cost	4.50	derived:spend.flash_total
+j.attempts	829	stats/judge_calls.py:judges/calls_by_stage.tsv
+j.cost	4.90	stats/judge_calls.py:judges/calls_by_stage.tsv
+rr30.k	10	derived:numbers_repeat rep_k
 r.service_min	4.6	derived:numbers_rerun service_seconds_median / 60
 reg.entries	1,288	derived:ecosystem_facts.md 8.1 (live /api/review/total, 2026-12-21)
 h.nsig_t_bh	15	derived:human30_corrected.fields_significant
@@ -51,47 +49,50 @@ h28.suff_pct	78.7	derived:cluster bootstrap point
 h30.mean	0.489	derived:cluster bootstrap point
 h30.suff_pct	78.7	derived:cluster bootstrap point
 h.nonsig_bh	6	derived:human30_corrected.fields_significant
-j.kw_maj	0.33	derived:v0_panel.majority_vs_gavin_kappa_linear_p30
-j.raw_min	48	derived:v0_vs_gavin.*.both.raw_agreement_p30
+j.kw_min	0.21	derived:numbers_judges v0_vs_gavin.*.both.kappa_linear_p30
+j.kw_max	0.28	derived:numbers_judges v0_vs_gavin.*.both.kappa_linear_p30
+j.kw_maj	0.26	derived:v0_panel.majority_vs_gavin_kappa_linear_p30
+j.raw_min	51	derived:v0_vs_gavin.*.both.raw_agreement_p30
 j.raw_max	58	derived:v0_vs_gavin.*.both.raw_agreement_p30
 j.pref_cur	0.46	derived:rates.tsv v0_vs_human_p30 gavin
 j.pref_glmflash	0.36	derived:rates.tsv v0_vs_human_p30 glmflash
 j.pref_luna	0.25	derived:rates.tsv v0_vs_human_p30 luna
-j.pref_majority	0.30	derived:rates.tsv v0_vs_human_p30 majority
-j.pref_dsflash	0.05	derived:rates.tsv v0_vs_human_p30 dsflash
-j.pref_dsflash_ci	-0.12 to 0.23	derived:rates.tsv v0_vs_human_p30 dsflash
-j.fleiss_ho	0.37	derived:v2_panel.fleiss_kappa_3judges_heldout
-j.alpha_ho	0.37	derived:v2_panel.kripp_alpha_ordinal_3judges_heldout
-j.fleiss_proto	0.32	derived:v0_panel.fleiss_kappa_3judges_p30
-j.alpha_proto	0.35	derived:v0_panel.kripp_alpha_ordinal_3judges_p30
-j.maj_share_ho	92.5	derived:1 - v2_panel.no_majority_heldout / 4032
-j.order_min	65	derived:order_swap.*.consistency_p30
-j.order_max	85	derived:order_swap.*.consistency_p30
-j.ds_cons	65	derived:order_swap.tsv p30 dsflash v0 consistency
-j.ds_a	39.9	derived:order_swap.tsv p30 dsflash v0 raw_a_better
-j.ds_b	29.3	derived:order_swap.tsv p30 dsflash v0 raw_b_better
-j.ho_cb	59.2	derived:v2_rates.heldout.majority.copilot_win_rate
-j.ho_cb_ci	56.7 to 61.7	derived:v2_rates.heldout.majority.copilot_win_rate note
-j.ho_hb	22.1	derived:v2_rates.heldout.majority.human_win_rate
-j.ho_hb_ci	19.9 to 24.3	derived:v2_rates.heldout.majority.human_win_rate note
-j.ho_maj_n	3,730	derived:4032 - v2_panel.no_majority_heldout
-j.ho_suff_ci	73.1 to 77.6	derived:v2_rates.heldout.majority.sufficiency_rate note
-j.ho_nomaj	302	derived:v2_panel.no_majority_heldout
-j.ho_suff_all	69.7	derived:v2_rates.heldout.majority.sufficiency_rate_all_fields
-j.ho_suff_all_ci	67.5 to 71.9	derived:v2_rates.heldout.majority.sufficiency_rate_all_fields (CI from the note)
-j.ho_suff_vote	74.4	derived:v2_rates.heldout.majority.sufficiency_rate_vote
-j.ho_suff_vote_ci	72.2 to 76.5	derived:v2_rates.heldout.majority.sufficiency_rate_vote (CI from the note)
-j.ho_mean	0.372	derived:v2_rates.heldout.majority.mean_preference
-j.ho_mean_ci	0.327 to 0.414	derived:v2_rates.heldout.majority.mean_preference note
-j.ho_suff_min	65.6	derived:v2_rates.heldout.*.sufficiency_rate
+j.pref_majority	0.39	derived:rates.tsv v0_vs_human_p30 majority
+j.pref_deepseek	0.36	derived:rates.tsv v0_vs_human_p30 ds41low
+j.pref_deepseek_ci	0.27 to 0.46	derived:rates.tsv v0_vs_human_p30 ds41low
+j.fleiss_ho	0.55	derived:v2_panel.fleiss_kappa_3judges_heldout
+j.alpha_ho	0.57	derived:v2_panel.kripp_alpha_ordinal_3judges_heldout
+j.fleiss_proto	0.53	derived:v0_panel.fleiss_kappa_3judges_p30
+j.alpha_proto	0.56	derived:v0_panel.kripp_alpha_ordinal_3judges_p30
+j.maj_share_ho	95.9	derived:1 - v2_panel.no_majority_heldout / 4032
+j.order_min	75.2	derived:order_swap.*.v0_vs_human.consistency_p30
+j.order_max	84.1	derived:order_swap.*.v0_vs_human.consistency_p30
+j.ds_cons	75	derived:order_swap.tsv p30 v0 consistency of that judge
+j.ds_a	44.6	derived:order_swap.tsv p30 v0 raw_a_better of that judge
+j.ds_b	41.0	derived:order_swap.tsv p30 v0 raw_b_better of that judge
+j.ho_cb	59.9	derived:v2_rates.heldout.majority.copilot_win_rate
+j.ho_cb_ci	57.7 to 62.1	derived:v2_rates.heldout.majority.copilot_win_rate note
+j.ho_hb	23.1	derived:v2_rates.heldout.majority.human_win_rate
+j.ho_hb_ci	21.2 to 25.0	derived:v2_rates.heldout.majority.human_win_rate note
+j.ho_maj_n	3,865	derived:4032 - v2_panel.no_majority_heldout
+j.ho_suff_ci	71.9 to 75.8	derived:v2_rates.heldout.majority.sufficiency_rate note
+j.ho_nomaj	167	derived:v2_panel.no_majority_heldout
+j.ho_suff_all	70.8	derived:v2_rates.heldout.majority.sufficiency_rate_all_fields
+j.ho_suff_all_ci	68.8 to 72.7	derived:v2_rates.heldout.majority.sufficiency_rate_all_fields (CI from the note)
+j.ho_suff_vote	72.5	derived:v2_rates.heldout.majority.sufficiency_rate_vote
+j.ho_suff_vote_ci	70.7 to 74.5	derived:v2_rates.heldout.majority.sufficiency_rate_vote (CI from the note)
+j.ho_mean	0.368	derived:v2_rates.heldout.majority.mean_preference
+j.ho_mean_ci	0.330 to 0.407	derived:v2_rates.heldout.majority.mean_preference note
+j.ho_suff_min	70.5	derived:v2_rates.heldout.*.sufficiency_rate
 j.ho_suff_max	73.3	derived:v2_rates.heldout.*.sufficiency_rate
 j.ho_nsig	16	derived:v2_field_heldout.n_sig_copilot
-j.all_suff	75.2	derived:v2_rates.judged.majority.sufficiency_rate
-j.gateoff_maxdiff	1.4	derived:gateoff_sens.* all minus nogateoff, largest, in percentage points
+j.all_suff	73.7	derived:v2_rates.judged.majority.sufficiency_rate
+j.gateoff_maxdiff	0.7	derived:gateoff_sens.* all minus nogateoff, largest, in percentage points
 j.pvf_min	-0.03	derived:proto_vs_final.*.pref_diff_p30
 j.pvf_max	0.08	derived:proto_vs_final.*.pref_diff_p30
 r.ok	10	derived:numbers_rerun runs_successful
 r.call_min	9.0	derived:numbers_rerun seconds_median / 60
+r.rougel	0.72	derived:numbers_rerun rouge_l_f1_mean
 r.rougel_lo	0.32	derived:numbers_rerun rouge_l_f1_min_field
 r.rougel_hi	1.00	derived:numbers_rerun rouge_l_f1_max_field
 r.sub_union	254	derived:numbers_rerun sub_answers_union
@@ -101,36 +102,58 @@ r.abst_kappa	0.96	derived:numbers_rerun abstention_fleiss_kappa
 r.urls_all	92.5	derived:numbers_rerun urls_share_in_every_run
 r.nums_all	19.8	derived:numbers_rerun numbers_share_in_every_run
 r.exist_inside	19	derived:numbers_rerun existing_inside_cloud_fields
-rj.cb_min	7	Revision_2026/judges/rerun_scores.py:rerun_scores.md
-rj.cb_max	13	Revision_2026/judges/rerun_scores.py:rerun_scores.md
-rj.fields_same_8	13	Revision_2026/judges/rerun_scores.py:rerun_scores.md
-g.sens_pos	98.6	derived:gate.metrics.sensitivity_positives
-g.sens_pos_ci	97.7 to 99.2	derived:gate.metrics.sensitivity_positives.wilson95
-g.spec_neg	54.0	derived:gate.metrics.specificity_negatives
-g.spec_neg_ci	50.9 to 57.0	derived:gate.metrics.specificity_negatives.wilson95
+rj.cb_min	8	Revision_2026/judges/rerun_scores.py:rerun_scores.md
+rj.cb_max	12	Revision_2026/judges/rerun_scores.py:rerun_scores.md
+rj.fields_same_8	15	Revision_2026/judges/rerun_scores.py:rerun_scores.md
+rr30.papers	30	derived:numbers_repeat rep_papers
+rr30.runs_used	300	derived:numbers_repeat rep_runs_used
+rr30.min_median	6.8	derived:numbers_repeat rep_secs_median / 60
+rr30.lev_mean	0.24	derived:numbers_repeat rep_lev_mean
+rr30.lev_lo	0.23	derived:numbers_repeat rep_lev_lo
+rr30.lev_hi	0.25	derived:numbers_repeat rep_lev_hi
+rr30.rougel_mean	0.79	derived:numbers_repeat rep_rougel_mean
+rr30.rougel_lo	0.78	derived:numbers_repeat rep_rougel_lo
+rr30.rougel_hi	0.80	derived:numbers_repeat rep_rougel_hi
+rr30.lev_paper_min	0.16	derived:numbers_repeat rep_lev_paper_min
+rr30.lev_paper_max	0.30	derived:numbers_repeat rep_lev_paper_max
+rr30.items	630	derived:numbers_repeat rep_items
+rr30.identical	33	derived:numbers_repeat rep_identical
+rr30.most_stable	evaluation / availability	derived:numbers_repeat rep_most_stable
+rr30.least_stable	optimization / fitting	derived:numbers_repeat rep_least_stable
+rr30.kappa_field	0.90	derived:numbers_repeat rep_kappa_field
+rr30.kappa_unit	0.96	derived:numbers_repeat rep_kappa_unit
+rr30.url_share	58.8	derived:numbers_repeat rep_url_share
+rr30.num_share	29.9	derived:numbers_repeat rep_num_share
+rr30.march_lev	0.31	derived:numbers_repeat rep_march_lev
+rr30.within_same_lev	0.24	derived:numbers_repeat rep_within_same_lev
+rr30.gate_refused	30	derived:numbers_repeat rep_gate_refused
+rr30.gate_runs	300	derived:numbers_repeat rep_gate_runs
+rr30.gate_papers_all	3	derived:numbers_repeat rep_gate_papers_all
 g.rej222_n	24	derived:gate.counts.222.rejected
 g.rej222_pct	10.8	derived:gate.counts.222
-g.n_papers	2,246	derived:gate.counts
-g.mcc	0.58	derived:gate.metrics.mcc_pooled
-u.n_222	761	derived:urls.by_set.222.mentions
-u.pct_222	84.4	derived:urls.by_set.222.pct_verbatim
-u.pct_all	64.2	derived:urls.total.pct_verbatim
-u.n_all	3,031	derived:urls.total.mentions
-u.pct_gh	82.7	derived:urls.by_kind.github.pct_verbatim
-u.pct_other	45.2	derived:urls.by_kind.url_other.pct_verbatim
-u2.found_clean	2,425	derived:urls_handcheck.population.found_invisible_removed
-u2.found_clean_pct	80.0	derived:urls_handcheck.population
-u2.n_cases	30	derived:urls_handcheck.sets.A.n_cases
-u2.missed	20	derived:urls_handcheck.sets.A.groups
-u2.generic	4	derived:urls_handcheck.sets.A.groups
-u2.unsup	6	derived:urls_handcheck.sets.A.groups
-u2.unsup_all	7.2	derived:urls_handcheck.sets.A.unsupported.share_of_all.point
-u2.unsup_all_ci	3.4 to 13.4	derived:urls_handcheck.sets.A.unsupported.share_of_all
-u2.top_paper	331	derived:numbers_free urls.hc.largest_residual_paper_mentions
-u2.residual	606	derived:numbers_free urls.hc.not_found_invisible_removed
-u2.b_n_cases	30	derived:urls_handcheck.sets.B.n_cases
-u2.b_unsup_all	3.7	derived:urls_handcheck.sets.B.unsupported.share_of_all.point
-u2.b_unsup_all_ci	1.7 to 6.9	derived:urls_handcheck.sets.B.unsupported.share_of_all
+u222.mentions	761	stats/urls_222.py:urls_222_link_labels.json
+u222.papers	152	stats/urls_222.py:urls_222_link_labels.json
+u222.found_first_pct	84.4	stats/urls_222.py:urls_222_link_labels.json
+u222.found_clean_pct	87.5	stats/urls_222.py:urls_222_link_labels.json
+u222.pct_clean_github	97.4	stats/urls_222.py:urls_222_link_labels.json
+u222.pct_clean_url_other	79.1	stats/urls_222.py:urls_222_link_labels.json
+u222.b.n_cases	30	stats/urls_222.py:urls_222_link_labels.json
+u222.b.missed	5	stats/urls_222.py:urls_222_link_labels.json
+u222.b.generic	14	stats/urls_222.py:urls_222_link_labels.json
+u222.b.unsup	11	stats/urls_222.py:urls_222_link_labels.json
+u222.b.added	8	stats/urls_222.py:urls_222_link_labels.json
+u222.b.fab	3	stats/urls_222.py:urls_222_link_labels.json
+u222.b.unsup_all	6.3	stats/urls_222.py:urls_222_link_labels.json
+u222.b.unsup_all_ci	3.7 to 9.3	stats/urls_222.py:urls_222_link_labels.json
+u222.a.unsup_all	4.2	stats/urls_222.py:urls_222_link_labels.json
+u222.a.unsup_all_ci	2.2 to 7.0	stats/urls_222.py:urls_222_link_labels.json
+j.unsup_cop	28.9	derived:unsupported.mean3.v2_vs_human.copilot_heldout
+j.unsup_hum	30.2	derived:unsupported.mean3.v2_vs_human.human_heldout
+j.unsup_cop_min	22	derived:unsupported.*.v2_vs_human.copilot_heldout
+j.unsup_cop_max	34	derived:unsupported.*.v2_vs_human.copilot_heldout
+j.unsup_proto	39.5	derived:unsupported.mean3.v0_vs_human.copilot_p30
+j.unsup_proto_hum	24.5	derived:unsupported.mean3.v0_vs_human.human_p30
+p.nei_v2	53.9	derived:v0v2.222.overall.v2.pct_nei_text
 x.n_papers	30	derived:extraction.papers_used
 x.pypdf_tok	98.4	derived:extraction.summary.pypdf.token_recall.median
 x.pypdf_cells	100	derived:extraction.summary.pypdf.table_cell_recall.median
@@ -138,18 +161,15 @@ x.pypdf_sent	45.7	derived:extraction.summary.pypdf.sentence_intact.median
 x.pdftotext_sent	70.1	derived:extraction.summary.pdftotext.sentence_intact.median
 s.supp0_222_pct	51.4	derived:supplements.222.supp_0
 s.supp2_222_pct	33.3	derived:supplements.222.supp_2plus
-p.n_papers	198	derived:v0v2.222.n_papers
-p.len_v0	1,492	derived:v0v2.222.overall.v0.len_median
+p.n_papers	222	derived:v0v2.222.n_papers
+p.len_v0	1,504	derived:v0v2.222.overall.v0.len_median
 p.len_v2	277	derived:v0v2.222.overall.v2.len_median
-p.na_v0	2.8	derived:v0v2.222.overall.v0.pct_not_applicable
+p.na_v0	3.1	derived:v0v2.222.overall.v0.pct_not_applicable
 p.na_v2	0.0	derived:v0v2.222.overall.v2.pct_not_applicable
-p.lab_v0	0.7	derived:v0v2.222.overall.v0.pct_labelled
-p.lab_v2	91.8	derived:v0v2.222.overall.v2.pct_labelled
-p.len_p	9.29 x 10<sup>-33</sup>	derived:v0v2.222.wilcoxon_paper_mean_length.p
-p.nei_v0	10.2	derived:v0v2.222.overall.v0.pct_nei_text
-p.nei_v2	53.1	derived:v0v2.222.overall.v2.pct_nei_text
-j.unsup_cop	22.3	derived:unsupported.mean3.v2_vs_human.copilot_heldout
-j.unsup_hum	22.9	derived:unsupported.mean3.v2_vs_human.human_heldout
+p.lab_v0	0.8	derived:v0v2.222.overall.v0.pct_labelled
+p.lab_v2	91.6	derived:v0v2.222.overall.v2.pct_labelled
+p.len_p	1.01 x 10<sup>-36</sup>	derived:v0v2.222.wilcoxon_paper_mean_length.p
+p.nei_v0	9.9	derived:v0v2.222.overall.v0.pct_nei_text
 hc.match_1	0	derived:human_side_check.tsv PMC2752621
 hc.total_1	21	derived:human_side_check.tsv PMC2752621
 hc.match_2	2	derived:human_side_check.tsv PMC3967921
@@ -173,6 +193,24 @@ h.mm_typ	0.587	derived:human30_corrected.mixed_model
 h.mm_cop	0.573	derived:human30_corrected.mixed_model
 h.dz	2.10	derived:human30_corrected.power
 j.n_text_cut	52	derived:judged.n_text_cut
-u2.mentions	3,031	derived:urls_handcheck.population.mentions
-u2.b_unsup	6	derived:urls_handcheck.sets.B.groups
-u2.b_pairs	1,472	derived:numbers_free urls.unique_pairs
+rr30.runs_retried	98	derived:numbers_repeat rep_runs_retried
+rr30.runs_failed	6	derived:numbers_repeat rep_runs_failed
+rr30.pairs	45	derived:numbers_repeat rep_k choose 2
+rr30.lev_between_sd	0.03	derived:numbers_repeat rep_lev_between_sd
+rr30.lev_within_sd	0.19	derived:numbers_repeat rep_lev_within_sd
+rr30.identical_norm	71	derived:numbers_repeat rep_identical_norm
+rr30.distinct_mean	5.81	derived:numbers_repeat rep_distinct_mean
+rr30.split	86	derived:numbers_repeat rep_abstain_split
+rr30.units_union	5,621	derived:numbers_repeat rep_units_union
+rr30.units_common	1,106	derived:numbers_repeat rep_units_common
+rr30.units_same_status	94.7	derived:numbers_repeat rep_units_same_status
+rr30.march_rougel	0.72	derived:numbers_repeat rep_march_rougel
+u222.pairs	520	stats/urls_222.py:urls_222_link_labels.json
+u222.residual_a	119	stats/urls_222.py:urls_222_link_labels.json
+u222.pairs_residual	89	stats/urls_222.py:urls_222_link_labels.json
+u222.a.unsup	8	stats/urls_222.py:urls_222_link_labels.json
+h.suffnl_ci	84.7 to 90.1	derived:Wilson
+u222.ho.unsup_all	6.4	stats/urls_222.py:urls_222_link_labels.json
+u222.ho.unsup_all_ci	3.7 to 9.8	stats/urls_222.py:urls_222_link_labels.json
+u222.ho.unsup	10	stats/urls_222.py:urls_222_link_labels.json
+u222.ho.n_cases	29	stats/urls_222.py:urls_222_link_labels.json

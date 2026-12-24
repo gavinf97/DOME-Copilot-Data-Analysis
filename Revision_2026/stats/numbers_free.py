@@ -194,10 +194,11 @@ V0V2_METRICS = [("n_answers", "answers", int), ("len_median", "median length in 
 def v0v2():
     d = load("v0v2")
     f, s = "results/v0v2.json", "stats/v0v2.py"
-    for key, tag, label in (("222", "222", "222 registry papers that pass the gate"), ("1012_positive", "pos", "1,012 positives that pass the gate")):
+    for key, tag, label in (("222", "222", "all 222 registry papers"), ("1012_positive", "pos", "1,012 positives that pass the gate")):
         blk = d[key]
         add(f"v0v2.{tag}.n_papers", blk["n_papers"], f"{label}", s, f)
         add(f"v0v2.{tag}.n_rejected_v2_excluded", blk["n_rejected_v2_excluded"], "papers that the final system rejected and that are left out of this comparison", s, f)
+        add(f"v0v2.{tag}.n_gate_off_drafts", blk["n_gate_off_drafts"], "papers compared through a final-system draft made with the relevance gate off (results/gate_off)", s, f)
         for ver, vname in (("v0", "first development prototype"), ("v2", "final system")):
             for m, desc, fmt in V0V2_METRICS:
                 add(f"v0v2.{tag}.{ver}.{m}", fmt(blk["overall"][ver][m]), f"{vname}, {desc} ({label})", s, f)

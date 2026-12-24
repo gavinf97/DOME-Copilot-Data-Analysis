@@ -35,6 +35,9 @@ JUDGES = [("ds41low", "DeepSeek V4.1 Flash", "o", S.BLUE[700], "none"),
           ("luna", "GPT-5.6 Luna", "s", S.INK, S.INK),
           ("glmflash", "GLM 5.3 Flash", "^", S.GREEN, S.GREEN)]
 
+# small vertical offset per judge, so that equal values do not hide each other
+DODGE = {"o": 0.24, "s": 0.0, "^": -0.24}
+
 
 def suff(r, j):
     tot = sum(int(r[f"{j}_{c}"]) for c in COL.values())
@@ -71,7 +74,7 @@ for i, (label, fid) in enumerate(rows):
     v = int(r["majority_NO_MAJORITY"])
     ax.barh(y, v, left=left, height=0.72, color=S.SURFACE, edgecolor=S.AXIS, linewidth=0.6)
     for j, _, m, c, fc in JUDGES:
-        axb.plot([suff(r, j)], [y], marker=m, ms=3.6, mec=c, mfc=fc, mew=0.9, ls="none", zorder=3)
+        axb.plot([suff(r, j)], [y + DODGE[m]], marker=m, ms=3.6, mec=c, mfc=fc, mew=0.9, ls="none", zorder=3)
 
 ax.set_xlim(0, N)
 ax.set_ylim(-0.6, n_rows - 0.4)

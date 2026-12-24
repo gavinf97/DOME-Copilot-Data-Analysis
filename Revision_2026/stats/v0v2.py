@@ -2,8 +2,9 @@
 
 Input
     Processed JSON of the 222 registry papers and the 1,012 positives in both versions
-    (Copilot_Processed_Datasets_JSON/*_v0_* and *_v2_*). Only papers that pass the v2 relevance gate are used (v0 has no
-    gate), the same papers in both versions, 21 DOME fields (publication/* excluded).
+    (Copilot_Processed_Datasets_JSON/*_v0_* and *_v2_*), the same papers in both versions, 21 DOME fields (publication/*
+    excluded). All 222 registry papers are used: for the 24 that the v2 relevance gate refused, the v2 draft is the one
+    made with the gate off (results/gate_off/<PMCID>.json). Of the 1,012 positives, only papers that pass the gate.
 Output
     results/v0v2.md and results/v0v2.json
 Measures per answer
@@ -11,17 +12,18 @@ Measures per answer
     (anywhere in the answer, and as the whole answer); URLs; a URL on its own line; labelled sub-answers ("- Label: ...").
     Paired Wilcoxon signed-rank tests on per-paper mean length (overall) and on length per field.
 Backs in the paper
-    The objective prototype-to-final changes: median answer 1,492 to 277 characters (222), "Not applicable" 2.8% to 0%,
-    labelled sub-answers 0.7% to 91.8%, standard missing-information text 10.2% to 53.1%, standalone URLs.
+    The objective prototype-to-final changes: median answer 1,504 to 277 characters (222), "Not applicable" 3.1% to 0.0%,
+    labelled sub-answers 0.8% to 91.6%, standard missing-information text 9.9% to 53.9%, and the table by field
+    (Supplementary Section E.3 and Supplementary Table 17).
 Run
     python stats/v0v2.py
 """
-import re, sys
+import json, re, sys
 from pathlib import Path
 import numpy as np
 from scipy import stats
 sys.path.insert(0, str(Path(__file__).parent))
-from common import dome_fields, is_rejected, load_set, md_table, save
+from common import RESULTS, dome_fields, is_rejected, load_set, md_table, save
 
 URL = re.compile(r"(?:https?://|www\.)[^\s<>\)\]]+", re.I)
 NEI = re.compile(r"not enough information is available", re.I)
@@ -57,7 +59,7 @@ def summarise(rows):
             "pct_url_own_line_of_with_url": float(100 * a("url_own_line")[has].mean()) if has.any() else None,
             "pct_labelled": 100 * a("labelled").mean(), "pct_labelled_2plus": 100 * a("labelled2").mean()}
 
-FIELD_COLUMNS = (("pct_not_applicable", "{:.1f}"), ("pct_nei_text", "{:.1f}"), ("urls_per_answer", "{:.2f}"),
+FIELD_COLUMNS = (("pct_not_applicable", "{:.1f}"), ("pct_nei_text", "{:.1f}"), ("urls_per_answer", "{:.2f}"), ("pct_with_url", "{:.1f}"),
                  ("pct_url_own_line_of_all", "{:.1f}"), ("pct_labelled", "{:.1f}"))
 
 def field_row(name, by_version, p):
@@ -69,12 +71,18 @@ def field_row(name, by_version, p):
     return row + [f"{p:.2e}"]
 
 results, md = {}, ["# Prompt v0 vs v2 answer style", "",
-    "Papers: those that pass the v2 relevance gate (v0 has no gate), the same papers in v0 and v2; publication/* excluded. "
+    "Papers: all 222 registry papers, with the gate-off v2 drafts (results/gate_off) for the 24 that the v2 relevance gate refused; "
+    "of the 1,012 positives, those that pass the gate. The same papers in v0 and v2; publication/* excluded. "
     "Length is characters. 'Not applicable' and the standard text 'Not enough information is available' are matched case-insensitively "
     "anywhere in an answer ('NEI only' = the answer is just that sentence). URL on own line = a line holding only a URL, or a short 'Label: URL' ending the line. "
     "Labelled = a bulleted line starting 'Label:' ; 2+ = at least two such lines.", ""]
 for name, (s0, s2) in {"222": ("222_v0", "222_v2"), "1012_positive": ("pos_v0", "pos_v2")}.items():
     d0, d2 = load_set(s0), load_set(s2)
+    n_gate_off = 0
+    if name == "222":
+        for p in [p for p in d2 if is_rejected(d2[p])]:
+            d2[p] = json.loads((RESULTS / "gate_off" / f"{p}.json").read_text()); n_gate_off += 1
+        assert n_gate_off == 24 and len(d2) == 222, (n_gate_off, len(d2))
     keep = [p for p in d2 if not is_rejected(d2[p]) and p in d0]
     fields = dome_fields(d2[keep[0]])
     F = {v: {f: [feats(str(d[p][f])) for p in keep] for f in fields} for v, d in (("v0", d0), ("v2", d2))}
@@ -87,11 +95,11 @@ for name, (s0, s2) in {"222": ("222_v0", "222_v2"), "1012_positive": ("pos_v0", 
     for f in fields:
         x0 = [r["len"] for r in F["v0"][f]]; x2 = [r["len"] for r in F["v2"][f]]
         pf[f] = float(stats.wilcoxon(x0, x2).pvalue)
-    results[name] = {"n_papers": len(keep), "n_rejected_v2_excluded": len(d2) - len(keep), "overall": overall, "per_field": per_field,
+    results[name] = {"n_papers": len(keep), "n_rejected_v2_excluded": len(d2) - len(keep), "n_gate_off_drafts": n_gate_off, "overall": overall, "per_field": per_field,
                      "wilcoxon_paper_mean_length": {"W": float(w.statistic), "p": float(w.pvalue),
                          "median_paper_mean_v0": float(np.median(pm["v0"])), "median_paper_mean_v2": float(np.median(pm["v2"]))},
                      "wilcoxon_per_field_p": pf}
-    md += [f"## {name} ({len(keep)} papers, {len(d2)-len(keep)} gate-rejected excluded)", "",
+    md += [f"## {name} ({len(keep)} papers, {len(d2)-len(keep)} gate-rejected excluded, {n_gate_off} gate-off drafts used)", "",
            md_table(["Measure", "v0", "v2"], [
                ["Answers", overall["v0"]["n_answers"], overall["v2"]["n_answers"]],
                ["Length, median [IQR]"] + [f"{overall[v]['len_median']:.0f} [{overall[v]['len_q1']:.0f}, {overall[v]['len_q3']:.0f}]" for v in ("v0", "v2")],
@@ -107,7 +115,7 @@ for name, (s0, s2) in {"222": ("222_v0", "222_v2"), "1012_positive": ("pos_v0", 
            f"Paired Wilcoxon signed-rank on per-paper mean answer length (n = {len(keep)}): W = {w.statistic:.1f}, p = {w.pvalue:.3g}; "
            f"median of per-paper means v0 {np.median(pm['v0']):.0f}, v2 {np.median(pm['v2']):.0f}.", "",
            "Per field (v0 / v2):", "",
-           md_table(["Field", "Length median [IQR] v0", "v2", "N/A % v0", "v2", "NEI % v0", "v2", "URLs/ans v0", "v2", "URL own line % v0", "v2", "Labelled % v0", "v2", "Wilcoxon p (length)"],
+           md_table(["Field", "Length median [IQR] v0", "v2", "N/A % v0", "v2", "NEI % v0", "v2", "URLs/ans v0", "v2", "With URL % v0", "v2", "URL own line % v0", "v2", "Labelled % v0", "v2", "Wilcoxon p (length)"],
                     [field_row(f, per_field[f], pf[f]) for f in fields]), ""]
 save("v0v2", results, "\n".join(md))
 for k, v in results.items(): print(k, v["overall"]["v0"]["len_median"], v["overall"]["v2"]["len_median"], v["wilcoxon_paper_mean_length"])

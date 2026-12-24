@@ -3,8 +3,9 @@
 Figure 3: development and evaluation workflow of DOME Copilot (schematic).
 
 Reads no data. The numbers in the boxes are fixed by the study design: 222 publications in the benchmark dataset,
-of which 30 are development papers and 192 are held-out papers, 1,012 positive and 1,012 negative papers for the
-relevance check, 3 blind LLM judges, 10 repeated runs on one paper.
+of which 30 are development papers and 192 are held-out papers. The 30 development papers guided the refinement, so the
+curator and the 3 blind LLM judges rate only the prototype on them; the final system is rated on the 192 held-out papers
+only. The 10 repeated runs measure how much the text changes, and the pipeline checks do not rate quality.
 
 Writes Fig3.svg, Fig3.pdf and Fig3.png (300 dpi, 16 cm wide) to the paper figures folder, with a copy next to
 this script (see dome_style.save).
@@ -145,7 +146,7 @@ def seg(p0, p1, lw=0.9, z=6):
 HEADERS = [
     "Dataset",
     "DOME Copilot processing, first development prototype",
-    "Manual evaluation",
+    "Evaluation of the prototype",
     "DOME Copilot processing, final system",
     "Evaluation of the final system",
 ]
@@ -203,7 +204,7 @@ text_box(COLX[1], top2, COLW[1], "panel", body=b2, h=h2, center=True)
 
 # column 3: manual evaluation of 30 development papers, then the checks
 t3 = "30 papers"
-b3 = "Manual comparison of the prototype against human entries"
+b3 = "Manual review by the curator, prototype against human entries"
 tl3 = lines_for(t3, COLW[2] - 2 * PAD, TITLE, "bold")
 bl3 = lines_for(b3, COLW[2] - 2 * PAD, BODY)
 h3 = PAD + text_height_in(tl3, TITLE, "bold") + 0.035 + text_height_in(bl3, BODY) + PAD
@@ -211,13 +212,23 @@ top3 = Y_MID - h3 / 2
 text_box(COLX[2], top3, COLW[2], "dev", title=t3, body=b3, h=h3)
 bottom3 = top3 + h3
 
-b3b = "Qualitative and quantitative checks"
+b3b = "Qualitative and quantitative findings"
 bl3b = lines_for(b3b, COLW[2] - 2 * PAD, BODY)
 h3b = max(0.44, text_height_in(bl3b, BODY) + 2 * PAD)
 top3b = bottom3 + 0.26
 text_box(COLX[2], top3b, COLW[2], "panel", body=b3b, h=h3b, center=True)
 arrow((COLX[2] + COLW[2] / 2, bottom3), (COLX[2] + COLW[2] / 2, top3b))
 y_checks_mid = top3b + h3b / 2
+
+# the three blind LLM judges rate the same prototype answers; they did not guide the refinement, so this box is fed
+# by the prototype outputs only and has no arrow to the final system
+topj = top3b + h3b + 0.16
+hj = text_box(COLX[2], topj, COLW[2], "dev", title="Same 30 papers",
+              body="3 blind LLM judges, agreement with the curator")
+y_j = topj + hj / 2
+x_p = COLX[1] + COLW[1] / 2
+seg((x_p, top2 + h2), (x_p, y_j))
+arrow((x_p, y_j), (COLX[2], y_j))
 
 # column 4: final system
 b4 = "The 222 publications processed again"
@@ -274,11 +285,10 @@ def card(top, letter, title, subs=None, body=None):
 CARD_GAP = 0.085
 y = T0
 spec = [
-    ("a", "Blind LLM judges (3)", [("dev", None, "Development papers (30): prototype and final system"),
-                                   ("held", None, "Held-out papers (192): final system")], None),
-    ("b", "Reproducibility", None, "10 repeated runs on one paper"),
-    ("c", "Pipeline checks", None, "Relevance check (1,012 positive and 1,012 negative papers), links, text extraction, supplements"),
-    ("d", "Similarity metrics", [("held", None, "192 held-out papers (Supplementary Material 4)")], None),
+    ("a", "Blind LLM judges (3)", [("held", None, "192 held-out papers, against human entries")], None),
+    ("b", "Similarity metrics", [("held", None, "192 held-out papers, against human entries")], None),
+    ("c", "Reproducibility", None, "10 repeated runs on the AlphaFold 2 paper and on each of the 30 development papers"),
+    ("d", "Pipeline checks", None, "Answer format, links, text extraction and supplements"),
 ]
 for letter, title, subs, body in spec:
     h_ = card(y, letter, title, subs, body)

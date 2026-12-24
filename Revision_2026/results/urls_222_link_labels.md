@@ -1,4 +1,4 @@
-# Hand check of links not found in the paper text, 222 Registry papers
+# Links not found in the paper text, 222 Registry papers: labels by an AI assistant, not verified by hand
 
 Mentions 761; found word for word 642 (84.4%); after removing invisible characters 666 (87.5%); distinct (paper, link) pairs 520, of which 89 still not found. Largest paper among the mentions still not found: PMC10541796 with 10 of 95.
 
@@ -44,9 +44,13 @@ Unsupported: 8 of 30 (26.7%, Wilson 14.2 to 44.4%) of 119 not-found mentions; sc
 
 Unsupported: 11 of 30 (36.7%, Wilson 21.9 to 54.5%) of 89 not-found distinct pairs; scaled to all 520: 6.3% (3.7 to 9.3%). Cases come from 19 papers.
 
+## Set B on the 192 held-out papers
+
+Distinct pairs 462, of which 86 not found. Unsupported: 10 of the 29 sampled pairs; scaled to all 462: 6.4% (3.7 to 9.8%).
+
 ## All cases
 
-| Case | PMCID | Field | Item | Rule | Hand | Note |
+| Case | PMCID | Field | Item | Rule | Label | Note |
 |---|---|---|---|---|---|---|
 | A01 | PMC10483879 | model/availability | `https://doi.org/10.5281/zenodo.8190096` | check_artefact | built_from_identifier | doi.org link built from the Zenodo DOI 10.5281/zenodo.8190096 that the paper gives |
 | A02 | PMC6629660 | dataset/availability | `https://www.ebi.ac.uk/ega/home` | fabricated | generic_or_truncated | Home page of the European Genome-phenome Archive, which the paper names with EGA accessions |

@@ -53,9 +53,11 @@ Run in this order. Each script names its input and output at the top.
     python3 stats/human_copilot_version.py
     python3 stats/corpus_ids.py
     python3 stats/gate.py
-    python3 stats/v0v2.py
+    python3 stats/v0v2.py                   # all 222 papers (Supplementary Section E.3 and Table 17)
     python3 stats/urls.py
     python3 stats/urls_handcheck.py
+    python3 stats/urls_222.py               # links of the 222 papers and of the 192 held-out papers (Section E.4)
+    python3 stats/judge_calls.py            # judge calls and cost by stage (Section C.1 and Table 8)
     python3 stats/extraction.py             # Europe PMC XML, cached in raw/epmc after the first run
     python3 stats/supplements.py
     python3 stats/observatory_curation.py

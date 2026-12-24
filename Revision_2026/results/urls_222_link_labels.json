@@ -77,5 +77,20 @@
       "denominator": 520,
       "papers_in_sample": 19
     }
+  },
+  "heldout_192": {
+    "distinct_pairs": 462,
+    "distinct_not_found": 86,
+    "n_cases": 29,
+    "unsupported_k": 10,
+    "unsupported_wilson95": [
+      0.19940718526674997,
+      0.5265489590952387
+    ],
+    "share_of_all_pct": 6.418868487834006,
+    "share_of_all_pct_ci95": [
+      3.711908643493614,
+      9.80156071043085
+    ]
   }
 }
